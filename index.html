@@ -324,6 +324,481 @@
       .svms-nav-drawer-wrap .top-bar-row { display:grid !important; grid-template-columns:repeat(2, minmax(0, 1fr)) !important; gap:5px !important; margin-bottom:5px !important; }
       .svms-nav-drawer-wrap .btn-pill { flex:none !important; width:100% !important; min-width:0 !important; max-width:none !important; white-space:normal !important; word-break:keep-all; overflow:visible !important; text-overflow:clip !important; padding:7px 6px !important; font-size:.74rem !important; line-height:1.25 !important; }
     }
+
+    /* =====================================================================
+     * [SVMS-V22][IN-APP NOTIFICATION CENTER & 6-TAB CLEAN ADMIN STUDIO CSS]
+     * ===================================================================== */
+    /* Top-Bar Bell Button + Red Unread Count Badge (MyJio-style) */
+    .v22-bell-btn {
+      position: relative !important;
+      flex: 0 0 auto !important;
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 10px !important;
+      min-width: 36px !important;
+      background: rgba(255,215,0,.18) !important;
+      color: #ffd700 !important;
+      border: 1.5px solid #ffd700 !important;
+      border-radius: 999px !important;
+      font-size: .82rem !important;
+      overflow: visible !important;
+    }
+    .v22-bell-btn.active-nav {
+      background: linear-gradient(135deg,#ffd700,#d4af37) !important;
+      color: #2b0409 !important;
+    }
+    .v22-bell-badge {
+      position: absolute;
+      top: -6px;
+      right: -5px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: #e53935;
+      color: #ffffff;
+      font-size: .64rem;
+      font-weight: 800;
+      line-height: 18px;
+      text-align: center;
+      border: 1.5px solid #2b0409;
+      box-shadow: 0 2px 6px rgba(0,0,0,.45);
+      pointer-events: none;
+    }
+    @keyframes v22BadgePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.14); }
+    }
+    .v22-bell-badge.has-unread { animation: v22BadgePulse 2.2s ease-in-out infinite; }
+
+    /* In-App Notification Inbox Screen */
+    .v22-ntf-shell { max-width: 780px; margin: 0 auto; }
+    .v22-ntf-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: linear-gradient(90deg,#4e0711,#2b0409);
+      color: #ffd700;
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .v22-ntf-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: none;
+      color: #ffd700;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    .v22-ntf-push-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: #fff8e7;
+      border: 1.5px solid var(--gold);
+      border-radius: 12px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+      font-size: .8rem;
+      color: #3b1d0e;
+    }
+    .v22-ntf-filters {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .v22-ntf-pill {
+      flex: 0 0 auto;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid #c9a654;
+      background: #fffdf7;
+      color: #5e0814;
+      font-size: .78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .16s ease;
+    }
+    .v22-ntf-pill.active {
+      background: linear-gradient(135deg,#5e0814,#2b0409);
+      color: #ffd700;
+      border-color: var(--gold);
+      box-shadow: 0 2px 8px rgba(94,8,20,.25);
+    }
+    .v22-ntf-card {
+      position: relative;
+      background: #fffdf7;
+      border: 1.5px solid #e0ca96;
+      border-radius: 14px;
+      margin-bottom: 11px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+      box-shadow: 0 3px 10px rgba(59,29,14,.07);
+    }
+    .v22-ntf-card:hover {
+      transform: translateY(-1px);
+      border-color: var(--gold);
+      box-shadow: 0 6px 16px rgba(59,29,14,.12);
+    }
+    .v22-ntf-card.unread {
+      background: #fff9ec;
+      border-color: #d4af37;
+      box-shadow: 0 4px 14px rgba(212,175,55,.2);
+    }
+    .v22-ntf-unread-dot {
+      position: absolute;
+      top: 11px;
+      left: 11px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #e53935;
+      border: 1.5px solid #fff;
+      box-shadow: 0 0 6px rgba(229,57,53,.7);
+      z-index: 3;
+    }
+    .v22-ntf-poster {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid #e6d2a2;
+    }
+    .v22-ntf-body {
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+      padding: 12px 14px 12px 26px;
+    }
+    .v22-ntf-card.has-poster .v22-ntf-body {
+      padding-left: 14px;
+    }
+    .v22-ntf-ico-wrap {
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: #2b0409;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .v22-ntf-ico-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .v22-ntf-content { flex: 1; min-width: 0; }
+    .v22-ntf-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .v22-ntf-cat {
+      font-size: .68rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #f4e4bc;
+      color: #5e0814;
+    }
+    .v22-ntf-cat.panch { background: #e8f5e9; color: #1b5e20; }
+    .v22-ntf-time { font-size: .7rem; color: #7a6042; font-weight: 600; }
+    .v22-ntf-title { font-size: .92rem; font-weight: 700; color: #36030a; line-height: 1.38; margin-bottom: 3px; }
+    .v22-ntf-msg { font-size: .82rem; color: #4a2e1a; line-height: 1.55; white-space: pre-line; word-break: break-word; }
+    .v22-ntf-link-chip {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: .72rem;
+      font-weight: 700;
+      color: #5e0814;
+      background: #fff3cd;
+      border: 1px solid #d4af37;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .v22-ntf-empty {
+      text-align: center;
+      padding: 34px 16px;
+      background: #fffdf7;
+      border: 1.5px dashed #d4af37;
+      border-radius: 14px;
+      color: #6b4e31;
+      font-size: .88rem;
+    }
+
+    /* Night & Sepia Modes for Notification Inbox */
+    body.theme-sepia .v22-ntf-card, body.theme-sepia .v22-ntf-push-bar, body.theme-sepia .v22-ntf-empty { background: #f7efe0 !important; border-color: #b89c67 !important; color: #2b1e0e !important; }
+    body.theme-sepia .v22-ntf-card.unread { background: #f3e4c6 !important; }
+    body.theme-night .v22-ntf-card, body.theme-night .v22-ntf-push-bar, body.theme-night .v22-ntf-empty { background: #1f1410 !important; border-color: #8a6d1c !important; color: #f5e8cf !important; }
+    body.theme-night .v22-ntf-card.unread { background: #2c1611 !important; border-color: #ffd700 !important; }
+    body.theme-night .v22-ntf-title { color: #ffd700 !important; }
+    body.theme-night .v22-ntf-msg { color: #f2e6d0 !important; }
+    body.theme-night .v22-ntf-time { color: #d9c18c !important; }
+    body.theme-night .v22-ntf-pill { background: #1b110d !important; color: #ffd700 !important; border-color: #8a6d1c !important; }
+    body.theme-night .v22-ntf-pill.active { background: linear-gradient(135deg,#ffd700,#d4af37) !important; color: #2b0409 !important; }
+
+    /* =====================================================================
+     * [SVMS-V22][6-TAB CLEAN ADMIN STUDIO CSS]
+     * ===================================================================== */
+    .v22-legacy-savebar { display: none !important; }
+    #admin-editor-content { padding-bottom: 86px; }
+    .v22-studio-toolbar {
+      background: linear-gradient(180deg,#fffdf7,#f9eed5);
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 16px rgba(59,29,14,.1);
+    }
+    .v22-studio-search-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .v22-studio-search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 210px;
+    }
+    .v22-studio-search-wrap input {
+      width: 100%;
+      padding: 9px 34px 9px 14px;
+      border: 1.5px solid #c9a654;
+      border-radius: 999px;
+      font-size: .84rem;
+      background: #fff;
+      color: #2b0409;
+      outline: none;
+    }
+    .v22-studio-search-wrap input:focus {
+      border-color: #5e0814;
+      box-shadow: 0 0 0 3px rgba(212,175,55,.25);
+    }
+    .v22-search-clear {
+      position: absolute;
+      right: 9px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #d9c18c;
+      color: #2b0409;
+      border: none;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      font-size: .68rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+    }
+    .v22-studio-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .v22-tab-btn {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1.5px solid #d4af37;
+      background: #fffdf7;
+      color: #5e0814;
+      font-size: .78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .16s ease;
+      white-space: nowrap;
+    }
+    .v22-tab-btn:hover { background: #fff3cd; }
+    .v22-tab-btn.active {
+      background: linear-gradient(135deg,#5e0814,#2b0409);
+      color: #ffd700;
+      border-color: #ffd700;
+      box-shadow: 0 3px 10px rgba(94,8,20,.28);
+    }
+    .v22-tab-cnt {
+      font-size: .66rem;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(94,8,20,.12);
+      color: inherit;
+    }
+    .v22-tab-btn.active .v22-tab-cnt { background: rgba(255,215,0,.24); color: #ffd700; }
+
+    /* Uniform Collapsible Accordion Admin Cards */
+    #admin-editor-content .admin-section-box.v22-acc-card {
+      background: #fffdf7 !important;
+      border: 1.5px solid #d4af37 !important;
+      border-radius: 12px !important;
+      padding: 0 !important;
+      margin-bottom: 11px !important;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(59,29,14,.07);
+    }
+    .v22-acc-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      background: linear-gradient(90deg,#fff8e7,#f7ead0);
+      cursor: pointer;
+      user-select: none;
+      border-bottom: 1px solid transparent;
+      transition: background .16s ease;
+    }
+    .v22-acc-hdr:hover { background: linear-gradient(90deg,#fff3d4,#f2dfba); }
+    .v22-acc-card.open .v22-acc-hdr {
+      border-bottom-color: #e0c88c;
+      background: linear-gradient(90deg,#5e0814,#36030a);
+      color: #ffd700;
+    }
+    .v22-acc-title-wrap { min-width: 0; flex: 1; }
+    .v22-acc-title { font-size: .9rem; font-weight: 700; color: #5e0814; line-height: 1.3; }
+    .v22-acc-card.open .v22-acc-title { color: #ffd700; }
+    .v22-acc-sub { font-size: .72rem; color: #6e5235; margin-top: 2px; }
+    .v22-acc-card.open .v22-acc-sub { color: #f4e4bc; }
+    .v22-acc-chev {
+      flex: 0 0 auto;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(94,8,20,.1);
+      color: #5e0814;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .82rem;
+      font-weight: 700;
+      transition: transform .2s ease;
+    }
+    .v22-acc-card.open .v22-acc-chev {
+      background: rgba(255,215,0,.22);
+      color: #ffd700;
+      transform: rotate(180deg);
+    }
+    .v22-acc-body {
+      display: none;
+      padding: 14px;
+    }
+    .v22-acc-card.open .v22-acc-body { display: block; }
+    .v22-tab-hidden { display: none !important; }
+    .v22-search-banner {
+      display: none;
+      font-size: .78rem;
+      font-weight: 700;
+      color: #5e0814;
+      background: #fff3cd;
+      border: 1px solid #d4af37;
+      border-radius: 8px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+    }
+
+    /* Sticky Floating Save Bar */
+    .v22-admin-savebar {
+      display: none;
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 12px;
+      width: min(940px, calc(100% - 20px));
+      z-index: 980;
+      background: linear-gradient(90deg,#2b0409,#5e0814,#2b0409);
+      border: 2px solid #ffd700;
+      border-radius: 14px;
+      padding: 9px 14px;
+      box-shadow: 0 8px 26px rgba(0,0,0,.45);
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .v22-admin-savebar.visible { display: flex; }
+    .v22-save-status {
+      font-size: .78rem;
+      font-weight: 700;
+      color: #ffeaa7;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .v22-save-status.dirty { color: #ffeb3b; }
+    .v22-dirty-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #4caf50;
+      display: inline-block;
+    }
+    .v22-save-status.dirty .v22-dirty-dot {
+      background: #ff9800;
+      box-shadow: 0 0 8px #ff9800;
+    }
+    .v22-admin-inbox-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 8px 10px;
+      border-bottom: 1px solid #ead8b1;
+      font-size: .78rem;
+      background: #fffdf7;
+    }
+    .v22-admin-inbox-row.is-hidden { opacity: .58; background: #f3ece1; }
+
+    /* Night Mode Support for Admin Studio */
+    body.theme-night .v22-studio-toolbar { background: #1d120e !important; border-color: #8a6d1c !important; }
+    body.theme-night .v22-studio-search-wrap input { background: #120a07 !important; color: #fff5df !important; border-color: #8a6d1c !important; }
+    body.theme-night .v22-tab-btn { background: #160d0a !important; color: #ffd700 !important; border-color: #8a6d1c !important; }
+    body.theme-night .v22-tab-btn.active { background: linear-gradient(135deg,#ffd700,#d4af37) !important; color: #2b0409 !important; }
+    body.theme-night #admin-editor-content .admin-section-box.v22-acc-card { background: #1d120e !important; border-color: #8a6d1c !important; }
+    body.theme-night .v22-acc-hdr { background: #261611 !important; }
+    body.theme-night .v22-acc-title { color: #ffd700 !important; }
+    body.theme-night .v22-acc-sub { color: #d9c18c !important; }
+    body.theme-night .v22-admin-inbox-row { background: #19100c !important; color: #f5e8cf !important; border-color: #5c4316 !important; }
+
+    @media (max-width: 820px) {
+      .v22-studio-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .v22-tab-btn { flex: 0 0 auto; font-size: .74rem; padding: 7px 10px; }
+      .v22-admin-savebar {
+        bottom: 60px !important;
+        padding: 7px 10px;
+      }
+      #admin-editor-content { padding-bottom: 132px; }
+    }
+
   </style>
 </head>
 <body>
@@ -384,7 +859,7 @@
           <button type="button" id="theme-btn-classic" class="btn-pill active-nav" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('classic')" title="Classic Royal">☀️</button>
           <button type="button" id="theme-btn-sepia" class="btn-pill" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('sepia')" title="Sepia Comfort">📜</button>
           <button type="button" id="theme-btn-night" class="btn-pill" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('night')" title="Night Reading">🌙</button>
-          <button type="button" id="btn-push-alerts" class="btn-pill svms-alerts-btn" onclick="toggleSvmsPushAlerts(this)" data-lbl="pushAlertsBtn" title="Enable Festival & Daily Alerts">🔔 Alerts</button>
+          <button type="button" id="btn-svms-inbox-bell" class="btn-pill v22-bell-btn" onclick="openSvmsNotificationInbox()" title="Notifications">🔔<span id="svms-inbox-badge" class="v22-bell-badge" style="display:none;">0</span></button>
           <button type="button" id="btn-pwa-install" class="btn-pill" style="display:none;flex:0 0 auto;padding:3px 10px;font-size:.72rem;background:linear-gradient(135deg,#ffd700,#d4af37);color:#2b0409;font-weight:700;" onclick="triggerPwaInstall()" data-lbl="installAppBtn">📲 Install App</button>
           <button type="button" id="btn-mobile-menu-toggle" class="btn-pill" onclick="toggleSvmsMobileMenu()" aria-expanded="false">☰ Menu</button>
         </div>
@@ -1350,6 +1825,41 @@
       </div>
     </div>
 
+    <!-- [SVMS-V22][VIEW: PAGE-NOTIFICATIONS-INBOX] -->
+    <div id="page-notifications" class="page-view">
+      <div class="v22-ntf-shell">
+        <div class="v22-ntf-topbar">
+          <button type="button" class="v22-ntf-back" onclick="closeSvmsNotificationInbox()">
+            <span>←</span>
+            <span id="v22-ntf-title">Notifications</span>
+          </button>
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+            <button type="button" id="v22-ntf-markall-btn" class="back-home-btn" style="background:rgba(255,215,0,.18);color:#ffd700;border:1px solid #ffd700;" onclick="markAllSvmsNotificationsRead()">✓ Mark All Read</button>
+            <button type="button" class="back-home-btn" style="padding:6px 10px;" onclick="fetchSvmsNotificationInbox(true)" title="Refresh">🔄</button>
+          </div>
+        </div>
+
+        <div class="v22-ntf-push-bar">
+          <div>
+            <strong id="v22-ntf-push-hdr" style="color:var(--red);">📲 Phone Push Alerts (5:30 AM & Festivals)</strong>
+            <div id="v22-ntf-push-sub" style="font-size:.73rem;opacity:.85;">Receive instant notifications on your phone top bar.</div>
+          </div>
+          <button type="button" id="btn-push-alerts" class="btn-pill svms-alerts-btn" onclick="toggleSvmsPushAlerts(this)" data-lbl="pushAlertsBtn" title="Enable Festival & Daily Alerts">🔔 Alerts</button>
+        </div>
+
+        <div class="v22-ntf-filters" id="v22-ntf-filters">
+          <button type="button" id="v22-ntf-f-all" class="v22-ntf-pill active" onclick="setSvmsNotifFilter('all')">All</button>
+          <button type="button" id="v22-ntf-f-panchangam" class="v22-ntf-pill" onclick="setSvmsNotifFilter('panchangam')">🌅 Panchangam (5:30 AM)</button>
+          <button type="button" id="v22-ntf-f-festival" class="v22-ntf-pill" onclick="setSvmsNotifFilter('festival')">🪔 Festivals & Alerts</button>
+          <button type="button" id="v22-ntf-f-unread" class="v22-ntf-pill" onclick="setSvmsNotifFilter('unread')">🔴 Unread</button>
+        </div>
+
+        <div id="svms-notif-feed">
+          <div class="v22-ntf-empty">🔄 Loading notifications...</div>
+        </div>
+      </div>
+    </div>
+
     <!-- [SVMS-STEP-06][VIEW: PAGE-ADMIN-CONTROL] -->
     <div id="page-admin" class="page-view">
       <div class="page-header-bar">
@@ -1367,10 +1877,30 @@
 
       <!-- [SVMS-STEP-06][BLOCK: ADMIN-EDITOR-CONTENT] -->
       <div id="admin-editor-content" style="display:none;">
-        <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;position:sticky;top:64px;z-index:120;background:rgba(255,253,247,.95);padding:8px;border:2px solid var(--gold);border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.15);">
+        <div class="v22-legacy-savebar">
           <button class="btn-pill" style="background:#1b5e20;color:#fff;padding:10px;" onclick="saveEditedText(this)" data-lbl="adminSaveAllBtn">💾 Save All Changes</button>
           <button class="btn-pill" style="background:#7f0000;color:#fff;padding:10px;" onclick="lockAdminEditor()" data-lbl="adminLockBtn">🔒 Lock & Exit Admin</button>
         </div>
+
+        <!-- [SVMS-V22][ADMIN-STUDIO-TOOLBAR: QUICK SEARCH + 6 CLEAN TABS] -->
+        <div id="v22-admin-studio-bar" class="v22-studio-toolbar">
+          <div class="v22-studio-search-row">
+            <div class="v22-studio-search-wrap">
+              <input type="text" id="v22-admin-search" placeholder="🔍 Search any setting (e.g., Push, UPI, Festival, Marquee, Subhashita, Yatra, City)..." oninput="filterV22AdminSearch()">
+              <button type="button" id="v22-search-clear-btn" class="v22-search-clear" onclick="clearV22AdminSearch()">✖</button>
+            </div>
+            <button type="button" id="v22-expand-all-btn" class="btn-pill" style="flex:0 0 auto;background:#5e0814;color:#ffd700;padding:7px 12px;" onclick="toggleV22ExpandAll()">📂 Expand All</button>
+          </div>
+          <div id="v22-studio-tabs" class="v22-studio-tabs">
+            <button type="button" class="v22-tab-btn active" data-v22-tab="dashboard" onclick="switchV22AdminTab('dashboard')">📊 Dashboard & Alerts <span class="v22-tab-cnt" id="v22-cnt-dashboard">0</span></button>
+            <button type="button" class="v22-tab-btn" data-v22-tab="seva" onclick="switchV22AdminTab('seva')">🕉️ Seva, Yajna & Q&A <span class="v22-tab-cnt" id="v22-cnt-seva">0</span></button>
+            <button type="button" class="v22-tab-btn" data-v22-tab="panchangam" onclick="switchV22AdminTab('panchangam')">📅 Panchangam & Astro <span class="v22-tab-cnt" id="v22-cnt-panchangam">0</span></button>
+            <button type="button" class="v22-tab-btn" data-v22-tab="content" onclick="switchV22AdminTab('content')">📚 Content & Bhakti <span class="v22-tab-cnt" id="v22-cnt-content">0</span></button>
+            <button type="button" class="v22-tab-btn" data-v22-tab="media" onclick="switchV22AdminTab('media')">🏷️ Media & 3-Lang UI <span class="v22-tab-cnt" id="v22-cnt-media">0</span></button>
+            <button type="button" class="v22-tab-btn" data-v22-tab="keys" onclick="switchV22AdminTab('keys')">⚙️ Backup & Keys <span class="v22-tab-cnt" id="v22-cnt-keys">0</span></button>
+          </div>
+        </div>
+        <div id="v22-search-banner" class="v22-search-banner"></div>
 
         <!-- [SVMS-V20][ADMIN-SECTION: LIVE-ANALYTICS-AND-FULL-BACKUP-RESTORE] -->
         <div class="admin-section-box" style="border-color:#0d47a1;background:#fffdf7;">
@@ -1409,20 +1939,43 @@
 
           <div class="admin-labels-grid">
             <div class="admin-lbl-item" style="grid-column:span 2;"><label>Notification Title *</label><input type="text" id="adm-push-title" placeholder="e.g., 🌙 రేపు సర్వేషామేకాదశి — SVMS"></div>
-            <div class="admin-lbl-item"><label>Click URL (Optional)</label><input type="text" id="adm-push-url" placeholder="https://smvseva.github.io/SVMS/"></div>
+            <div class="admin-lbl-item"><label>Inbox Category</label>
+              <select id="adm-push-cat">
+                <option value="festival">🪔 Festivals & Alerts</option>
+                <option value="panchangam">🌅 Daily Panchangam (5:30 AM)</option>
+              </select>
+            </div>
             <div class="admin-lbl-item" style="grid-column:span 2;"><label>Notification Message *</label><textarea id="adm-push-msg" rows="2" placeholder="Write festival / tithi / parana timing alert message..."></textarea></div>
-            <div class="admin-lbl-item"><label>Optional Poster Image URL</label><input type="text" id="adm-push-img" placeholder="Optional Drive / image link"></div>
+            <div class="admin-lbl-item"><label>Click URL (Optional)</label><input type="text" id="adm-push-url" placeholder="https://smvseva.github.io/SVMS/"></div>
+            <div class="admin-lbl-item" style="grid-column:span 2;"><label>Optional Poster Image URL (Shows as Full Banner in 🔔 Inbox!)</label><input type="text" id="adm-push-img" placeholder="Optional Drive / image link"></div>
           </div>
 
-          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
-            <button type="button" class="btn-pill" style="background:#6a1b9a;color:#fff;flex:0 0 auto;padding:7px 16px;" onclick="adminSendInstantPush(this)">🚀 Send Instant Push Now</button>
-            <button type="button" class="btn-pill" style="background:#00695c;color:#fff;flex:0 0 auto;padding:7px 16px;" onclick="adminSendTestMorningPush(this)">🧪 Test 5:30 AM Auto-Alert Now</button>
+          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="btn-pill" style="background:#6a1b9a;color:#fff;flex:0 0 auto;padding:7px 16px;" onclick="adminSendInstantPush(this)">🚀 Send Push + Inbox</button>
+            <button type="button" class="btn-pill" style="background:#00695c;color:#fff;flex:0 0 auto;padding:7px 16px;" onclick="adminSendTestMorningPush(this)">🧪 Test 5:30 AM Auto-Alert</button>
+            <button type="button" class="btn-pill" style="background:#5e0814;color:#ffd700;flex:0 0 auto;padding:7px 14px;" onclick="adminPostInboxOnly(this)">📥 Inbox Only (Silent)</button>
+            <button type="button" class="btn-pill" style="background:#fff3cd;color:#5e0814;border-color:#d4af37;flex:0 0 auto;padding:6px 12px;" onclick="switchV22AdminTab('keys')">⚙️ API Keys →</button>
           </div>
           <div id="adm-push-status" style="font-size:.78rem;font-weight:700;margin-top:6px;color:#5e0814;"></div>
 
           <hr style="margin:12px 0;border:0;border-top:1px dashed #c9a654;">
-          <strong style="font-size:.82rem;color:#5e0814;">⚙️ Zero-Code-Touch OneSignal Configuration (Saved via "Save All Changes"):</strong>
-          <div class="admin-labels-grid" style="margin-top:6px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <strong style="font-size:.84rem;color:#5e0814;">📬 Manage In-App Notification Inbox (Hide / Restore / Delete):</strong>
+            <button type="button" class="btn-pill" style="background:#5e0814;color:#ffd700;flex:0 0 auto;padding:4px 12px;" onclick="loadAdminNotificationInbox(this)">🔄 Load Inbox Log</button>
+          </div>
+          <div id="admin-inbox-manager-list" style="margin-top:8px;max-height:280px;overflow-y:auto;border:1px solid #e6d2a2;border-radius:8px;">
+            <div style="padding:10px;font-size:.78rem;color:#666;">Click "Load Inbox Log" to manage past notifications shown in devotees' 🔔 Inbox.</div>
+          </div>
+        </div>
+
+        <!-- [SVMS-V22][ADMIN-SECTION: ONESIGNAL-API-KEYS-AND-AUTO-PUSH-CONFIG] -->
+        <div class="admin-section-box" id="v22-box-os-keys">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <strong style="color:#5e0814;">🔑 OneSignal Push Keys & 5:30 AM Auto-Push Configuration:</strong>
+            <span id="v22-keys-os-status" style="font-size:.74rem;font-weight:700;padding:3px 9px;border-radius:12px;background:#fff3cd;color:#5e0814;border:1px solid #d4af37;">Checking Key...</span>
+          </div>
+          <div style="font-size:.74rem;color:#555;margin:4px 0 8px;">Your REST API Key is stored privately in Google Sheets Settings and never exposed to devotees.</div>
+          <div class="admin-labels-grid">
             <div class="admin-lbl-item"><label>OneSignal App ID</label><input type="text" id="ed-os-appid" placeholder="00070cf3-73dc-4a68-bf93-eabf177e92fe"></div>
             <div class="admin-lbl-item"><label>OneSignal REST API Key (Private)</label><input type="password" id="ed-os-apikey" placeholder="Paste os_v2_app_... (leave blank to keep saved)"></div>
             <div class="admin-lbl-item"><label>5:30 AM Daily Auto-Push</label>
@@ -1439,6 +1992,22 @@
               </select>
             </div>
             <div class="admin-lbl-item" style="grid-column:span 2;"><label>Default App URL (on Notification Tap)</label><input type="text" id="ed-os-url" placeholder="https://smvseva.github.io/SVMS/"></div>
+          </div>
+        </div>
+
+        <!-- [SVMS-V22][ADMIN-SECTION: BACKUP-RESTORE-AND-SYSTEM-HEALTH] -->
+        <div class="admin-section-box" id="v22-box-backup-health">
+          <strong style="color:#5e0814;">💾 Full Portal Backup, Restore & System Diagnostics:</strong>
+          <div style="font-size:.76rem;color:#555;margin:4px 0 10px;">Export all Settings, CMS texts, Sevas, Festivals, Subhashitas & Cities as a safe JSON backup (private keys & Admin PIN are never exported).</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+            <button type="button" class="btn-pill" style="background:#1b5e20;color:#fff;flex:0 0 auto;padding:8px 16px;" onclick="adminExportFullPortalBackup(this)">⬇️ Download Full Site Backup (JSON)</button>
+            <button type="button" class="btn-pill" style="background:#e65100;color:#fff;flex:0 0 auto;padding:8px 16px;" onclick="document.getElementById('adm-restore-file').click()">⬆️ Restore from JSON Backup</button>
+            <button type="button" class="btn-pill" style="background:#4a148c;color:#fff;flex:0 0 auto;padding:8px 14px;" onclick="v22JumpToGeminiKey()">✨ Gemini AI Key →</button>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;font-size:.78rem;">
+            <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>📦 Portal Version:</strong> SVMS V22 Final</div>
+            <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>🎯 Push Segment:</strong> Total Users</div>
+            <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>✨ Gemini AI Key:</strong> <span id="v22-keys-gemini-status">Checking...</span></div>
           </div>
         </div>
 
@@ -2303,11 +2872,20 @@
           <button type="button" class="btn-pill" style="background:#8a6d1c;color:#fff;margin-top:6px;width:auto;" onclick="stageAdminQuickPreset()">✅ Update Preset Template</button>
         </div>
 
-        <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;">
-          <button class="btn-pill" style="background:#1b5e20;color:#fff;padding:10px;" onclick="saveEditedText(this)" data-lbl="adminSaveAllBtn">💾 Save All Changes</button>
-          <button class="btn-pill" style="background:#7f0000;color:#fff;padding:10px;" onclick="lockAdminEditor()" data-lbl="adminLockBtn">🔒 Lock & Exit Admin</button>
-        </div>
+<div class="v22-legacy-savebar"></div>
       </div>
+    </div>
+  </div>
+
+  <!-- [SVMS-V22][ADMIN-FLOATING-STICKY-SAVE-BAR] -->
+  <div id="v22-admin-savebar" class="v22-admin-savebar">
+    <div id="v22-save-status" class="v22-save-status">
+      <span class="v22-dirty-dot"></span>
+      <span id="v22-save-status-txt">Ready — All Saved</span>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button type="button" id="v22-sticky-save-btn" class="btn-pill" style="background:#1b5e20;color:#fff;border-color:#81c784;flex:0 0 auto;padding:8px 18px;" onclick="v22HandleStickySave(this)" data-lbl="adminSaveAllBtn">💾 Save All Changes</button>
+      <button type="button" class="btn-pill" style="background:#7f0000;color:#fff;border-color:#ef9a9a;flex:0 0 auto;padding:8px 14px;" onclick="lockAdminEditor()" data-lbl="adminLockBtn">🔒 Lock</button>
     </div>
   </div>
 
@@ -17389,6 +17967,740 @@
       mBtn.innerText = V21_PUSH_I18N[l].mobileMenuBtn || '☰ Menu';
     }
   });
+
+  /* =====================================================================
+   * [SVMS-V22-FINAL][IN-APP NOTIFICATION CENTER + 6-TAB CLEAN ADMIN STUDIO]
+   * Zero-Regression Additive Engine — 3 Languages (EN/TE/KN) & 3 Themes
+   * ===================================================================== */
+  const V22_INBOX_CACHE_KEY = 'svms_v22_inbox_cache_v1';
+  const V22_READ_IDS_KEY = 'svms_v22_read_ids_v1';
+  const V22_DEFAULT_ICON = 'icon-192.png';
+
+  const V22_I18N = {
+    en: {
+      ntfTitle: 'Notifications',
+      markAllRead: '✓ Mark All Read',
+      pushBarHdr: '📲 Phone Push Alerts (5:30 AM & Festivals)',
+      pushBarSub: 'Enable instant alerts in your phone notification bar.',
+      fAll: 'All',
+      fPanch: '🌅 Panchangam (5:30 AM)',
+      fFest: '🪔 Festivals & Alerts',
+      fUnread: '🔴 Unread',
+      catPanch: '🌅 5:30 AM Panchangam',
+      catFest: '🪔 Festival / Admin Alert',
+      openLink: 'Open Link ↗',
+      emptyAll: '🔔 No notifications yet. Daily 5:30 AM Panchangam & Festival alerts will appear here!',
+      emptyUnread: '✅ All caught up! You have read every notification.',
+      emptyFilter: '📭 No notifications in this category yet.',
+      markedAll: '✅ All notifications marked as read!',
+      allSaved: 'Ready — All Saved',
+      unsaved: 'Unsaved changes — Click Save',
+      saving: 'Saving to Google Sheets...',
+      expandAll: '📂 Expand All',
+      collapseAll: '📁 Collapse All'
+    },
+    te: {
+      ntfTitle: 'నోటిఫికేషన్లు',
+      markAllRead: '✓ అన్నీ చదివినట్లు',
+      pushBarHdr: '📲 ఫోన్ పుష్ అలర్ట్స్ (ఉదయం 5:30 AM & పండుగలు)',
+      pushBarSub: 'మీ ఫోన్ పైభాగంలో వెంటనే అలర్ట్స్ పొందడానికి ఆన్ చేయండి.',
+      fAll: 'అన్నీ',
+      fPanch: '🌅 పంచాంగం (5:30 AM)',
+      fFest: '🪔 విశేషాలు & అడ్మిన్',
+      fUnread: '🔴 చదవనివి',
+      catPanch: '🌅 5:30 AM పంచాంగం',
+      catFest: '🪔 విశేషం / అడ్మిన్ అలర్ట్',
+      openLink: 'వివరాలు చూడండి ↗',
+      emptyAll: '🔔 ఇంకా నోటిఫికేషన్లు లేవు. ఉదయం 5:30 AM పంచాంగం & పండుగ అలర్ట్స్ ఇక్కడ కనిపిస్తాయి!',
+      emptyUnread: '✅ మీరు అన్ని నోటిఫికేషన్లు చదివేశారు!',
+      emptyFilter: '📭 ఈ విభాగంలో నోటిఫికేషన్లు లేవు.',
+      markedAll: '✅ అన్ని నోటిఫికేషన్లు చదివినట్లు గుర్తించబడ్డాయి!',
+      allSaved: 'సిద్ధం — అన్నీ సేవ్ అయ్యాయి',
+      unsaved: 'మార్పులు సేవ్ చేయలేదు — Save నొక్కండి',
+      saving: 'సేవ్ అవుతోంది...',
+      expandAll: '📂 అన్నీ తెరువు',
+      collapseAll: '📁 అన్నీ మూయి'
+    },
+    kn: {
+      ntfTitle: 'ಅಧಿಸೂಚನೆಗಳು',
+      markAllRead: '✓ ಎಲ್ಲಾ ಓದಿದ್ದೇನೆ',
+      pushBarHdr: '📲 ಫೋನ್ ಪುಶ್ ಅಲರ್ಟ್ಸ್ (ಬೆಳಗ್ಗೆ 5:30 AM & ಹಬ್ಬಗಳು)',
+      pushBarSub: 'ನಿಮ್ಮ ಫೋನ್ ಮೇಲ್ಭಾಗದಲ್ಲಿ ತಕ್ಷಣ ಅಲರ್ಟ್ ಪಡೆಯಲು ಆನ್ ಮಾಡಿ.',
+      fAll: 'ಎಲ್ಲಾ',
+      fPanch: '🌅 ಪಂಚಾಂಗ (5:30 AM)',
+      fFest: '🪔 ವಿಶೇಷ & ಅಡ್ಮಿನ್',
+      fUnread: '🔴 ಓದದಿರುವುದು',
+      catPanch: '🌅 5:30 AM ಪಂಚಾಂಗ',
+      catFest: '🪔 ಹಬ್ಬ / ಅಡ್ಮಿನ್ ಅಲರ್ಟ್',
+      openLink: 'ವಿವರ ನೋಡಿ ↗',
+      emptyAll: '🔔 ಇನ್ನೂ ಅಧಿಸೂಚನೆಗಳಿಲ್ಲ. ಪ್ರತಿದಿನ ಬೆಳಗ್ಗೆ 5:30 AM ಪಂಚಾಂಗ ಮತ್ತು ಹಬ್ಬದ ಅಲರ್ಟ್ಸ್ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ!',
+      emptyUnread: '✅ ನೀವು ಎಲ್ಲಾ ಅಧಿಸೂಚನೆಗಳನ್ನು ಓದಿದ್ದೀರಿ!',
+      emptyFilter: '📭 ಈ ವಿಭಾಗದಲ್ಲಿ ಅಧಿಸೂಚನೆಗಳಿಲ್ಲ.',
+      markedAll: '✅ ಎಲ್ಲಾ ಅಧಿಸೂಚನೆಗಳನ್ನು ಓದಿದಂತೆ ಗುರುತಿಸಲಾಗಿದೆ!',
+      allSaved: 'ಸಿದ್ಧ — ಎಲ್ಲಾ ಸೇವ್ ಆಗಿದೆ',
+      unsaved: 'ಬದಲಾವಣೆಗಳು ಸೇವ್ ಆಗಿಲ್ಲ — Save ಒತ್ತಿ',
+      saving: 'ಸೇವ್ ಆಗುತ್ತಿದೆ...',
+      expandAll: '📂 ಎಲ್ಲಾ ತೆರೆಯಿರಿ',
+      collapseAll: '📁 ಎಲ್ಲಾ ಮುಚ್ಚಿ'
+    }
+  };
+
+  let v22InboxItems = [];
+  let v22NotifFilter = 'all';
+  let v22PrevPageId = 'home';
+  let v22ActiveAdminTab = 'dashboard';
+  let v22AdminInitialized = false;
+  let v22AdminDirty = false;
+  let v22AllExpanded = false;
+
+  function v22GetLang_() {
+    try {
+      if (typeof getPortalLang === 'function') return getPortalLang() || 'en';
+    } catch (e) {}
+    return currentPanchangamLang || 'en';
+  }
+
+  function v22T_(key) {
+    const l = v22GetLang_();
+    return (V22_I18N[l] && V22_I18N[l][key]) || V22_I18N.en[key] || key;
+  }
+
+  /* ---------- PART A: IN-APP NOTIFICATION CENTER (INBOX + UNREAD BADGE) ---------- */
+  function v22GetReadMap_() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(V22_READ_IDS_KEY) || '{}');
+      return (raw && typeof raw === 'object' && !Array.isArray(raw)) ? raw : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function v22SaveReadMap_(mapObj) {
+    try {
+      // Prune to latest 250 keys to keep localStorage lightweight
+      const keys = Object.keys(mapObj || {});
+      if (keys.length > 250) {
+        const trimmed = {};
+        keys.slice(keys.length - 200).forEach(k => { trimmed[k] = mapObj[k]; });
+        localStorage.setItem(V22_READ_IDS_KEY, JSON.stringify(trimmed));
+      } else {
+        localStorage.setItem(V22_READ_IDS_KEY, JSON.stringify(mapObj || {}));
+      }
+    } catch (e) {}
+  }
+
+  function v22LoadCachedInbox_() {
+    try {
+      const cached = JSON.parse(localStorage.getItem(V22_INBOX_CACHE_KEY) || '[]');
+      if (Array.isArray(cached) && cached.length) v22InboxItems = cached;
+    } catch (e) {}
+  }
+
+  function v22GetUnreadCount_() {
+    const readMap = v22GetReadMap_();
+    let cnt = 0;
+    (v22InboxItems || []).forEach(it => {
+      if (it && it.id && !readMap[it.id]) cnt++;
+    });
+    return cnt;
+  }
+
+  function updateSvmsInboxBadge() {
+    const badge = document.getElementById('svms-inbox-badge');
+    const unread = v22GetUnreadCount_();
+    if (badge) {
+      if (unread > 0) {
+        badge.style.display = 'inline-block';
+        badge.innerText = unread > 99 ? '99+' : String(unread);
+        badge.classList.add('has-unread');
+      } else {
+        badge.style.display = 'none';
+        badge.innerText = '0';
+        badge.classList.remove('has-unread');
+      }
+    }
+    const fUnread = document.getElementById('v22-ntf-f-unread');
+    if (fUnread) {
+      fUnread.innerText = v22T_('fUnread') + (unread > 0 ? ' (' + unread + ')' : '');
+    }
+  }
+
+  function v22FormatRelativeTime_(item) {
+    if (!item) return '';
+    if (item.timestamp) {
+      try {
+        const dt = new Date(item.timestamp);
+        if (!isNaN(dt.getTime())) {
+          const diffMin = Math.floor((Date.now() - dt.getTime()) / 60000);
+          const l = v22GetLang_();
+          if (diffMin < 1) return l === 'te' ? 'ఇప్పుడే' : (l === 'kn' ? 'ಈಗಷ್ಟೇ' : 'Just now');
+          if (diffMin < 60) return diffMin + (l === 'te' ? ' ని. క్రితం' : (l === 'kn' ? ' ನಿ. ಹಿಂದೆ' : 'm ago'));
+          if (diffMin < 1440) {
+            const hrs = Math.floor(diffMin / 60);
+            return hrs + (l === 'te' ? ' గం. క్రితం' : (l === 'kn' ? ' ಗಂ. ಹಿಂದೆ' : 'h ago'));
+          }
+        }
+      } catch (e) {}
+    }
+    return item.displayTime || '';
+  }
+
+  function v22IsCustomExternalUrl_(urlStr) {
+    const u = String(urlStr || '').trim();
+    if (!u) return false;
+    const norm = u.replace(/\/+$/, '').toLowerCase();
+    const base = String(V21_DEFAULT_PWA_URL || 'https://smvseva.github.io/SVMS/').replace(/\/+$/, '').toLowerCase();
+    return norm !== base && /^https?:\/\//i.test(u);
+  }
+
+  function updateV22InboxChromeLang_() {
+    const setT = (id, key) => { const el = document.getElementById(id); if (el) el.innerText = v22T_(key); };
+    setT('v22-ntf-title', 'ntfTitle');
+    setT('v22-ntf-markall-btn', 'markAllRead');
+    setT('v22-ntf-push-hdr', 'pushBarHdr');
+    setT('v22-ntf-push-sub', 'pushBarSub');
+    setT('v22-ntf-f-all', 'fAll');
+    setT('v22-ntf-f-panchangam', 'fPanch');
+    setT('v22-ntf-f-festival', 'fFest');
+    updateSvmsInboxBadge();
+  }
+
+  function renderSvmsNotificationInbox() {
+    updateV22InboxChromeLang_();
+    const feed = document.getElementById('svms-notif-feed');
+    if (!feed) return;
+    const readMap = v22GetReadMap_();
+    const allItems = Array.isArray(v22InboxItems) ? v22InboxItems : [];
+
+    const filtered = allItems.filter(it => {
+      if (!it) return false;
+      if (v22NotifFilter === 'unread') return !readMap[it.id];
+      if (v22NotifFilter === 'panchangam') return it.category === 'panchangam';
+      if (v22NotifFilter === 'festival') return it.category !== 'panchangam';
+      return true;
+    });
+
+    if (!filtered.length) {
+      const emptyMsg = v22NotifFilter === 'unread'
+        ? v22T_('emptyUnread')
+        : (allItems.length ? v22T_('emptyFilter') : v22T_('emptyAll'));
+      feed.innerHTML = `<div class="v22-ntf-empty">${escapeAttr(emptyMsg)}</div>`;
+      return;
+    }
+
+    feed.innerHTML = filtered.map(it => {
+      const isUnread = !readMap[it.id];
+      const hasPoster = !!it.imageUrl;
+      const catCls = it.category === 'panchangam' ? 'v22-ntf-cat panch' : 'v22-ntf-cat';
+      const catLbl = it.category === 'panchangam' ? v22T_('catPanch') : v22T_('catFest');
+      const timeStr = v22FormatRelativeTime_(it);
+      const hasExtLink = v22IsCustomExternalUrl_(it.url);
+
+      return `<div class="v22-ntf-card ${isUnread ? 'unread' : ''} ${hasPoster ? 'has-poster' : ''}" onclick="onSvmsNotifCardTap('${escapeAttr(it.id)}')">
+        ${isUnread ? '<span class="v22-ntf-unread-dot" title="Unread"></span>' : ''}
+        ${hasPoster ? `<img class="v22-ntf-poster" src="${escapeAttr(it.imageUrl)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+        <div class="v22-ntf-body">
+          ${!hasPoster ? `<div class="v22-ntf-ico-wrap"><img src="${V22_DEFAULT_ICON}" alt="SVMS" onerror="this.style.display='none'"></div>` : ''}
+          <div class="v22-ntf-content">
+            <div class="v22-ntf-meta">
+              <span class="${catCls}">${escapeAttr(catLbl)}</span>
+              <span class="v22-ntf-time">${escapeAttr(timeStr)}</span>
+            </div>
+            <div class="v22-ntf-title">${escapeAttr(it.title)}</div>
+            <div class="v22-ntf-msg">${escapeAttr(it.message)}</div>
+            ${hasExtLink ? `<span class="v22-ntf-link-chip">${escapeAttr(v22T_('openLink'))}</span>` : ''}
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  async function fetchSvmsNotificationInbox(showFeedback) {
+    try {
+      const resp = await fetch(SCRIPT_URL + '?action=getNotificationInbox&limit=35');
+      const data = await resp.json();
+      if (data && data.success && Array.isArray(data.items)) {
+        v22InboxItems = data.items;
+        try { localStorage.setItem(V22_INBOX_CACHE_KEY, JSON.stringify(v22InboxItems)); } catch (e) {}
+        updateSvmsInboxBadge();
+        const pg = document.getElementById('page-notifications');
+        if (pg && pg.classList.contains('active-page')) renderSvmsNotificationInbox();
+        if (showFeedback) showToast('🔄 Notifications updated');
+      }
+    } catch (e) {
+      if (showFeedback) showToast('⚠️ Could not refresh notifications');
+    }
+  }
+
+  function openSvmsNotificationInbox() {
+    const curActive = document.querySelector('.page-view.active-page');
+    if (curActive && curActive.id && curActive.id !== 'page-notifications') {
+      v22PrevPageId = curActive.id.replace(/^page-/, '') || 'home';
+    }
+    showPage('notifications');
+  }
+
+  function closeSvmsNotificationInbox() {
+    showPage(v22PrevPageId && v22PrevPageId !== 'notifications' ? v22PrevPageId : 'home');
+  }
+
+  function setSvmsNotifFilter(f) {
+    v22NotifFilter = f || 'all';
+    ['all', 'panchangam', 'festival', 'unread'].forEach(k => {
+      const el = document.getElementById('v22-ntf-f-' + k);
+      if (el) el.classList.toggle('active', k === v22NotifFilter);
+    });
+    renderSvmsNotificationInbox();
+  }
+
+  function onSvmsNotifCardTap(notifId) {
+    const item = (v22InboxItems || []).find(x => x && x.id === notifId);
+    const readMap = v22GetReadMap_();
+    if (!readMap[notifId]) {
+      readMap[notifId] = Date.now();
+      v22SaveReadMap_(readMap);
+      updateSvmsInboxBadge();
+      renderSvmsNotificationInbox();
+    }
+    if (item && v22IsCustomExternalUrl_(item.url)) {
+      window.open(item.url, '_blank', 'noopener');
+    }
+  }
+
+  function markAllSvmsNotificationsRead() {
+    const readMap = v22GetReadMap_();
+    const now = Date.now();
+    (v22InboxItems || []).forEach(it => {
+      if (it && it.id) readMap[it.id] = now;
+    });
+    v22SaveReadMap_(readMap);
+    updateSvmsInboxBadge();
+    renderSvmsNotificationInbox();
+    showToast(v22T_('markedAll'));
+  }
+
+  /* ---------- ADMIN PUSH + INBOX MANAGER ENHANCEMENTS ---------- */
+  adminSendInstantPush = async function(btn) {
+    const title = (document.getElementById('adm-push-title') ? document.getElementById('adm-push-title').value : '').trim();
+    const message = (document.getElementById('adm-push-msg') ? document.getElementById('adm-push-msg').value : '').trim();
+    const url = (document.getElementById('adm-push-url') ? document.getElementById('adm-push-url').value : '').trim() || v21PushCfg.siteUrl || V21_DEFAULT_PWA_URL;
+    const imageUrl = (document.getElementById('adm-push-img') ? document.getElementById('adm-push-img').value : '').trim();
+    const category = (document.getElementById('adm-push-cat') ? document.getElementById('adm-push-cat').value : 'festival') || 'festival';
+    const st = document.getElementById('adm-push-status');
+    if (!title || !message) { showToast('Enter Notification Title & Message'); return; }
+    const res = await postToScript({ action: 'sendAdminPushNotification', pin: verifiedAdminPin, title, message, url, imageUrl, category }, btn, 'Sending Push...');
+    if (st) st.innerText = res.message || '';
+    showToast(res.message || 'Done');
+    if (res && res.success) {
+      fetchSvmsNotificationInbox(false);
+      loadAdminNotificationInbox();
+    }
+  };
+
+  const _origTestMorningPushV21 = adminSendTestMorningPush;
+  adminSendTestMorningPush = async function(btn) {
+    await _origTestMorningPushV21(btn);
+    fetchSvmsNotificationInbox(false);
+    loadAdminNotificationInbox();
+  };
+
+  async function adminPostInboxOnly(btn) {
+    const title = (document.getElementById('adm-push-title') ? document.getElementById('adm-push-title').value : '').trim();
+    const message = (document.getElementById('adm-push-msg') ? document.getElementById('adm-push-msg').value : '').trim();
+    const url = (document.getElementById('adm-push-url') ? document.getElementById('adm-push-url').value : '').trim() || v21PushCfg.siteUrl || V21_DEFAULT_PWA_URL;
+    const imageUrl = (document.getElementById('adm-push-img') ? document.getElementById('adm-push-img').value : '').trim();
+    const category = (document.getElementById('adm-push-cat') ? document.getElementById('adm-push-cat').value : 'festival') || 'festival';
+    const st = document.getElementById('adm-push-status');
+    if (!title || !message) { showToast('Enter Notification Title & Message'); return; }
+    const res = await postToScript({ action: 'postInboxOnlyNotification', pin: verifiedAdminPin, title, message, url, imageUrl, category }, btn, 'Posting...');
+    if (st) st.innerText = res.message || '';
+    showToast(res.message || 'Done');
+    if (res && res.success) {
+      fetchSvmsNotificationInbox(false);
+      loadAdminNotificationInbox();
+    }
+  }
+
+  function renderAdminInboxManagerList_(items) {
+    const box = document.getElementById('admin-inbox-manager-list');
+    if (!box) return;
+    if (!Array.isArray(items) || !items.length) {
+      box.innerHTML = '<div style="padding:10px;font-size:.78rem;color:#666;">No notifications logged in Inbox yet.</div>';
+      return;
+    }
+    box.innerHTML = items.map(it => {
+      const hidden = !!it.hidden;
+      const badge = it.category === 'panchangam' ? '🌅 5:30 AM' : '🪔 Alert';
+      return `<div class="v22-admin-inbox-row ${hidden ? 'is-hidden' : ''}">
+        <div style="flex:1;min-width:0;">
+          <div style="font-weight:700;color:#5e0814;">${hidden ? '🙈 [HIDDEN] ' : ''}${escapeAttr(it.title)}</div>
+          <div style="color:#4a2e1a;margin:2px 0;">${escapeAttr((it.message || '').slice(0, 140))}${(it.message || '').length > 140 ? '…' : ''}</div>
+          <div style="font-size:.7rem;color:#7a6042;">${badge} • ${escapeAttr(it.displayTime || '')}${it.imageUrl ? ' • 🖼️ Poster' : ''}</div>
+        </div>
+        <div style="display:flex;gap:4px;flex-shrink:0;">
+          <button type="button" class="btn-pill" style="flex:0 0 auto;padding:4px 8px;font-size:.7rem;background:${hidden ? '#1b5e20' : '#8a6d1c'};color:#fff;" onclick="adminToggleHideNotif('${escapeAttr(it.id)}', ${hidden ? 'false' : 'true'}, this)">${hidden ? '👁️ Show' : '🙈 Hide'}</button>
+          <button type="button" class="del-btn" style="padding:4px 8px;font-size:.72rem;" onclick="adminDeleteNotif('${escapeAttr(it.id)}', this)">🗑️</button>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  async function loadAdminNotificationInbox(btn) {
+    if (!verifiedAdminPin) return;
+    const res = await postToScript({ action: 'getAdminNotificationInbox', pin: verifiedAdminPin, limit: 50 }, btn, 'Loading...');
+    if (res && res.success) {
+      renderAdminInboxManagerList_(res.items || []);
+    } else if (res && res.message) {
+      showToast(res.message);
+    }
+  }
+
+  async function adminToggleHideNotif(notifId, shouldHide, btn) {
+    const res = await postToScript({ action: 'toggleHideNotification', pin: verifiedAdminPin, notifId, hidden: shouldHide }, btn, '...');
+    showToast(res.message || 'Updated');
+    if (res && res.success) {
+      renderAdminInboxManagerList_(res.items || []);
+      fetchSvmsNotificationInbox(false);
+    }
+  }
+
+  async function adminDeleteNotif(notifId, btn) {
+    if (!confirm('Delete this notification permanently from Inbox?')) return;
+    const res = await postToScript({ action: 'deleteNotificationItem', pin: verifiedAdminPin, notifId }, btn, '...');
+    showToast(res.message || 'Deleted');
+    if (res && res.success) {
+      renderAdminInboxManagerList_(res.items || []);
+      fetchSvmsNotificationInbox(false);
+    }
+  }
+
+  /* ---------- PART B: 6-TAB CLEAN ADMIN STUDIO ENGINE ---------- */
+  const V22_ADMIN_SECTION_RULES = [
+    { matchId: 'admin-analytics-grid', tab: 'dashboard', title: '📊 Portal Analytics Dashboard', sub: 'Live KPIs: Devotees, Sevas, Yajna, Q&A, Subscribers & Cities', kw: 'analytics kpi stats devotees backup restore dashboard' },
+    { matchId: 'adm-push-title', tab: 'dashboard', title: '🔔 Mobile Push & In-App Notification Inbox', sub: 'Send instant festival/Ekadashi pushes, 5:30 AM test & manage Inbox log', kw: 'push notification onesignal inbox alert broadcast 530am' },
+    { matchId: 'ed-disp-date', tab: 'dashboard', title: '📜 Daily Panchangam Email Preview & 5:30 AM Approval', sub: 'Send preview email & approve morning dispatch for any date', kw: 'email preview approve 530am dispatch panchangam mail' },
+    { matchId: 'ed-qp-sel', tab: 'dashboard', title: '⚡ Admin Quick Presets (1-Click Marquee Templates)', sub: 'Apply or edit Ekadashi, Aradhana, Yatra & Festival marquee presets', kw: 'quick preset marquee template ekadashi aradhana' },
+
+    { matchId: 'admin-sankalpams-list', tab: 'seva', title: '🕉️ Devotee Sankalpams, Japa Progress & Priest List', sub: 'Track bookings, log +108/+1008 Japa, mark Completed & print Priest list', kw: 'sankalpam seva booking japa priest reading list whatsapp' },
+    { matchId: 'admin-seva-list', tab: 'seva', title: '🕉️ Manage Seva List (ON/OFF + 3 Languages)', sub: 'Add, edit, toggle or delete Sevas, amounts, Rishi, Chandas & Devata', kw: 'seva list price amount rishi chandas devata' },
+    { matchId: 'ed-ng-target', tab: 'seva', title: '🪐 Navagraha Japam Defaults & 9-Graha Editor', sub: 'Default target/step, Acharya email & all 9 Grahas in 3 languages', kw: 'navagraha japam surya chandra kuja shani rahu ketu acharya email' },
+    { matchId: 'ed-yj-title', tab: 'seva', title: '🔥 Community Yajna, Ask Acharya Q&A, FAQs & Kshetras', sub: 'Yajna target/mantras/certificate, Q&A moderation, Portal FAQs & Madhva Kshetras', kw: 'yajna certificate ask acharya qa faq kshetra temple' },
+
+    { matchId: 'admin-pitru-list', tab: 'panchangam', title: '🪔 Admin Pitru Directory & Custom Panchangam Events', sub: '3-day Shraddha email reminders & date-specific custom events', kw: 'pitru shraddha tarpana custom panchangam events' },
+    { matchId: 'admin-yati-aradhana-list', tab: 'panchangam', title: '🙏 Manage Yati Aradhana List (3 Languages)', sub: 'Add, edit or delete Madhva Yati Aradhana tithis & names', kw: 'yati aradhana swamiji raghavendra vadiraja' },
+    { matchId: 'admin-festivals-list', tab: 'panchangam', title: '🎉 Manage Tithi-Based Festivals List (3 Languages)', sub: 'Automatic Panchangam, Calendar & Annual PDF festivals', kw: 'festival utsava ugadi ekadashi navami tithi' },
+    { matchId: 'ed-cm-vrata', tab: 'panchangam', title: '🪔 Chaturmasya 4 Vratas Guide (3 Languages)', sub: 'Edit Shaka, Dadhi, Ksheera & Dwidala Vrata rules', kw: 'chaturmasya shaka dadhi ksheera dwidala vrata diet' },
+    { matchId: 'ed-yr-override-year', tab: 'panchangam', title: '🗓️ Yearly Panchangam & Rashi Phalalu Override', sub: 'Custom notes & overrides for any year (1926–2126)', kw: 'yearly override samvatsara rashi phalalu notes' },
+    { matchId: 'ed-av-year', tab: 'panchangam', title: '📊 ఆదాయ–వ్యయ & రాజపూజ్య–అవమాన Override', sub: 'Year-wise & Rashi-wise Aaya, Vyaya, Rajapujya & Avamana values', kw: 'aaya vyaya rajapujya avamana rashi override' },
+    { matchId: 'ed-astro-enabled', tab: 'panchangam', title: '🪐 Personal Blinking Astro Alerts & Madhva Remedies', sub: 'Sade Sati, Kuja Dosha, Chandrashtama & Tarabalam remedies in 3 languages', kw: 'astro sade sati kuja dosha chandrashtama remedy' },
+    { matchId: 'admin-cities-list', tab: 'panchangam', title: '🌍 Cities, Muhurta, Baby Naming, Shishu, Special Days & Packing', sub: 'Global cities auto-fetch, Muhurta occasions, 27 Nakshatra naming, packing & Japa default', kw: 'city timezone muhurta baby naming shishu special days packing japa' },
+
+    { matchId: 'ed-palm-text', tab: 'content', title: '📜 Home Palm Leaf Scroll & Top Marquees (3 Languages)', sub: 'Edit main home sacred scroll and dual marquee banners', kw: 'home palm leaf scroll marquee banner text' },
+    { matchId: 'admin-subhashitas-list', tab: 'content', title: '✨ Daily Subhashitas, Bulk 3-Lang Converter & Parayana Reader', sub: 'Manage Subhashitas, bulk convert up to 30 with AI/Free mode & Parayana chapters', kw: 'subhashita dasa pada bulk upload gemini ai parayana stotra' },
+    { matchId: 'admin-books-list', tab: 'content', title: '📚 Manage Books Library (3 Languages)', sub: 'Add/edit Drive PDFs or Google Books links', kw: 'books library pdf grantha stotra' },
+    { matchId: 'ed-yt-channel-name', tab: 'content', title: '📺 YouTube Channel Live & Video Archive', sub: 'Channel URL, Live stream embed & video archive list', kw: 'youtube channel live video archive' },
+    { matchId: 'admin-yatra-list', tab: 'content', title: '🛕 Manage Teertha Yatra Packages (3 Languages)', sub: 'Tour dates, prices, posters, itineraries & WhatsApp booking', kw: 'teertha yatra tour pilgrimage package poster' },
+    { matchId: 'ed-ask-wa-on', tab: 'content', title: '💬 Ask Channels, Festival Pop-up, Naivedya, Quiz & Guru Parampara', sub: 'WhatsApp/Telegram buttons, emergency pop-up, Sattvik Naivedya, Bhakti Quiz & Yatis', kw: 'whatsapp telegram popup notice naivedya quiz guru parampara yati' },
+
+    { matchId: 'ed-panchangam-gadyas', tab: 'media', title: '📜 Gadyas, Shlokas, Tarpana Vidhi, Banners, Bell Audio & UPI', sub: 'All Drive banners, bell MP3, Admin WhatsApp, Dakshina UPI & Sanskrit texts', kw: 'gadya shloka tarpana vidhi banner bell audio upi dakshina whatsapp' },
+    { matchId: 'dynamic-labels-editor-grid', tab: 'media', title: '🏷️ Dynamic UI Labels Editor (EN / తెలుగు / ಕನ್ನಡ)', sub: 'Customize every button, heading & form label per language', kw: 'ui labels button heading translation english telugu kannada' },
+
+    { matchId: 'v22-box-os-keys', tab: 'keys', title: '🔑 OneSignal Push Keys & 5:30 AM Auto-Push Settings', sub: 'App ID, private REST API Key, daily 5:30 AM toggle & language', kw: 'onesignal api key app id 530am auto push config' },
+    { matchId: 'v22-box-backup-health', tab: 'keys', title: '💾 Full Portal Backup, Restore & System Diagnostics', sub: 'Download/restore full site JSON backup & view live key status', kw: 'backup restore json export import keys status diagnostics' }
+  ];
+
+  function setV22AdminDirty_(isDirty) {
+    v22AdminDirty = !!isDirty;
+    const st = document.getElementById('v22-save-status');
+    const txt = document.getElementById('v22-save-status-txt');
+    if (st) st.classList.toggle('dirty', v22AdminDirty);
+    if (txt) txt.innerText = v22AdminDirty ? v22T_('unsaved') : v22T_('allSaved');
+  }
+
+  function updateV22AdminSavebarVisibility_() {
+    const bar = document.getElementById('v22-admin-savebar');
+    const pg = document.getElementById('page-admin');
+    const ed = document.getElementById('admin-editor-content');
+    if (!bar) return;
+    const show = !!(pg && pg.classList.contains('active-page') && ed && ed.style.display !== 'none' && verifiedAdminPin);
+    bar.classList.toggle('visible', show);
+  }
+
+  function initV22AdminStudio_() {
+    const editor = document.getElementById('admin-editor-content');
+    if (!editor || v22AdminInitialized) return;
+
+    const boxes = Array.from(editor.querySelectorAll(':scope > .admin-section-box'));
+    const tabCounts = { dashboard: 0, seva: 0, panchangam: 0, content: 0, media: 0, keys: 0 };
+
+    boxes.forEach((box, idx) => {
+      let matched = null;
+      for (let i = 0; i < V22_ADMIN_SECTION_RULES.length; i++) {
+        const rule = V22_ADMIN_SECTION_RULES[i];
+        if (box.id === rule.matchId || box.querySelector('#' + rule.matchId)) {
+          matched = rule;
+          break;
+        }
+      }
+      if (!matched) {
+        const firstStrong = box.querySelector('strong');
+        matched = {
+          tab: 'content',
+          title: firstStrong ? firstStrong.innerText.replace(/:$/, '').trim() : ('Section ' + (idx + 1)),
+          sub: 'Expand to edit settings',
+          kw: ''
+        };
+      }
+
+      tabCounts[matched.tab] = (tabCounts[matched.tab] || 0) + 1;
+
+      // Wrap all existing child nodes intact inside .v22-acc-body (zero broken IDs or handlers!)
+      const bodyWrap = document.createElement('div');
+      bodyWrap.className = 'v22-acc-body';
+      while (box.firstChild) {
+        bodyWrap.appendChild(box.firstChild);
+      }
+
+      const hdr = document.createElement('div');
+      hdr.className = 'v22-acc-hdr';
+      hdr.innerHTML = `<div class="v22-acc-title-wrap">
+          <div class="v22-acc-title">${escapeAttr(matched.title)}</div>
+          <div class="v22-acc-sub">${escapeAttr(matched.sub)}</div>
+        </div>
+        <div class="v22-acc-chev">▾</div>`;
+      hdr.addEventListener('click', function() {
+        box.classList.toggle('open');
+      });
+
+      box.classList.add('v22-acc-card');
+      box.setAttribute('data-v22-tab', matched.tab);
+      box.setAttribute('data-v22-kw', (matched.title + ' ' + matched.sub + ' ' + matched.kw).toLowerCase());
+      box.appendChild(hdr);
+      box.appendChild(bodyWrap);
+    });
+
+    Object.keys(tabCounts).forEach(t => {
+      const cEl = document.getElementById('v22-cnt-' + t);
+      if (cEl) cEl.innerText = String(tabCounts[t]);
+    });
+
+    // Track unsaved edits inside Admin Studio cleanly
+    const onFieldEdit = function(ev) {
+      const tgt = ev && ev.target;
+      if (!tgt || !tgt.id) return;
+      if (tgt.id === 'v22-admin-search' || tgt.id.indexOf('adm-push-') === 0 || tgt.id === 'adm-lbl-search' || tgt.id === 'bulk-sub-raw' || tgt.id === 'ed-disp-date' || tgt.id === 'ed-disp-note') return;
+      setV22AdminDirty_(true);
+    };
+    editor.addEventListener('input', onFieldEdit);
+    editor.addEventListener('change', onFieldEdit);
+    editor.addEventListener('click', function(ev) {
+      const b = ev && ev.target && ev.target.closest ? ev.target.closest('button') : null;
+      if (!b) return;
+      const oc = b.getAttribute('onclick') || '';
+      if (b.classList.contains('del-btn') || /add|Update|Stage|stage|reset|Reset|splice|Preset|commit/i.test(oc)) {
+        if (!/adminSend|adminPost|adminToggle|adminDelete|loadAdmin|export|Restore/i.test(oc)) {
+          setV22AdminDirty_(true);
+        }
+      }
+    });
+
+    v22AdminInitialized = true;
+    switchV22AdminTab('dashboard');
+  }
+
+  function switchV22AdminTab(tabName) {
+    v22ActiveAdminTab = tabName || 'dashboard';
+    const searchEl = document.getElementById('v22-admin-search');
+    if (searchEl && searchEl.value) {
+      searchEl.value = '';
+      const clr = document.getElementById('v22-search-clear-btn');
+      if (clr) clr.style.display = 'none';
+      const ban = document.getElementById('v22-search-banner');
+      if (ban) ban.style.display = 'none';
+    }
+
+    document.querySelectorAll('#v22-studio-tabs .v22-tab-btn').forEach(b => {
+      b.classList.toggle('active', b.getAttribute('data-v22-tab') === v22ActiveAdminTab);
+    });
+
+    const cards = Array.from(document.querySelectorAll('#admin-editor-content .v22-acc-card'));
+    let firstInTabOpened = false;
+    cards.forEach(c => {
+      const match = c.getAttribute('data-v22-tab') === v22ActiveAdminTab;
+      c.classList.toggle('v22-tab-hidden', !match);
+      if (match) {
+        if (!firstInTabOpened) {
+          c.classList.add('open');
+          firstInTabOpened = true;
+        } else {
+          c.classList.remove('open');
+        }
+      }
+    });
+    v22AllExpanded = false;
+    const expBtn = document.getElementById('v22-expand-all-btn');
+    if (expBtn) expBtn.innerText = v22T_('expandAll');
+    syncV22KeyDiagnosticBadges_();
+  }
+
+  function filterV22AdminSearch() {
+    const inp = document.getElementById('v22-admin-search');
+    const q = (inp ? inp.value : '').trim().toLowerCase();
+    const clr = document.getElementById('v22-search-clear-btn');
+    const ban = document.getElementById('v22-search-banner');
+    if (clr) clr.style.display = q ? 'inline-block' : 'none';
+    if (!q) {
+      if (ban) ban.style.display = 'none';
+      switchV22AdminTab(v22ActiveAdminTab);
+      return;
+    }
+
+    const cards = Array.from(document.querySelectorAll('#admin-editor-content .v22-acc-card'));
+    let hits = 0;
+    cards.forEach(c => {
+      const kw = c.getAttribute('data-v22-kw') || '';
+      const txt = (c.innerText || '').toLowerCase();
+      const matched = kw.indexOf(q) !== -1 || txt.indexOf(q) !== -1;
+      c.classList.toggle('v22-tab-hidden', !matched);
+      if (matched) {
+        c.classList.add('open');
+        hits++;
+      }
+    });
+    if (ban) {
+      ban.style.display = 'block';
+      ban.innerText = hits
+        ? `🔍 Found ${hits} matching admin section${hits === 1 ? '' : 's'} for "${inp.value.trim()}" across all 6 tabs.`
+        : `🔍 No admin sections matched "${inp.value.trim()}". Try another keyword.`;
+    }
+  }
+
+  function clearV22AdminSearch() {
+    const inp = document.getElementById('v22-admin-search');
+    if (inp) inp.value = '';
+    filterV22AdminSearch();
+  }
+
+  function toggleV22ExpandAll() {
+    v22AllExpanded = !v22AllExpanded;
+    const visibleCards = Array.from(document.querySelectorAll('#admin-editor-content .v22-acc-card:not(.v22-tab-hidden)'));
+    visibleCards.forEach(c => c.classList.toggle('open', v22AllExpanded));
+    const btn = document.getElementById('v22-expand-all-btn');
+    if (btn) btn.innerText = v22AllExpanded ? v22T_('collapseAll') : v22T_('expandAll');
+  }
+
+  function v22JumpToGeminiKey() {
+    switchV22AdminTab('content');
+    const gEl = document.getElementById('ed-gemini-key');
+    if (gEl) {
+      const card = gEl.closest('.v22-acc-card');
+      if (card) card.classList.add('open');
+      setTimeout(() => { gEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); gEl.focus(); }, 120);
+    }
+  }
+
+  function syncV22KeyDiagnosticBadges_() {
+    const osBadge = document.getElementById('v22-keys-os-status');
+    if (osBadge) {
+      const hasOs = !!(v21PushCfg && v21PushCfg.hasOneSignalKey);
+      osBadge.innerText = hasOs ? '✅ OneSignal Key Saved (Ready)' : '⚠️ Paste REST API Key & Save';
+      osBadge.style.background = hasOs ? '#e8f5e9' : '#fff3cd';
+      osBadge.style.color = hasOs ? '#1b5e20' : '#b71c1c';
+    }
+    const gemBadge = document.getElementById('v22-keys-gemini-status');
+    const origGem = document.getElementById('ed-gemini-key-status');
+    if (gemBadge && origGem) {
+      gemBadge.innerText = origGem.innerText || 'Free LanguageApp Mode';
+    }
+  }
+
+  async function v22HandleStickySave(btn) {
+    const txt = document.getElementById('v22-save-status-txt');
+    if (txt) txt.innerText = v22T_('saving');
+    await saveEditedText(btn);
+    setV22AdminDirty_(false);
+    syncV22KeyDiagnosticBadges_();
+  }
+
+  /* ---------- HOOKS: showPage, verifyAndUnlockAdmin, lockAdminEditor, saveEditedText, populateAdminEditorFields, applyGlobalPortalLang ---------- */
+  const _origShowPageV22 = showPage;
+  showPage = function(pageId) {
+    if (pageId === 'notifications') {
+      document.querySelectorAll('.page-view').forEach(el => el.classList.remove('active-page'));
+      const np = document.getElementById('page-notifications');
+      if (np) np.classList.add('active-page');
+      toggleSvmsMobileMenu(false);
+      document.querySelectorAll('.v20-mb-btn').forEach(b => b.classList.remove('active'));
+      const bellBtn = document.getElementById('btn-svms-inbox-bell');
+      if (bellBtn) bellBtn.classList.add('active-nav');
+      updateV22AdminSavebarVisibility_();
+      renderSvmsNotificationInbox();
+      fetchSvmsNotificationInbox(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    const bellBtn = document.getElementById('btn-svms-inbox-bell');
+    if (bellBtn) bellBtn.classList.remove('active-nav');
+    _origShowPageV22(pageId);
+    if (pageId === 'admin' && verifiedAdminPin) {
+      initV22AdminStudio_();
+      syncV22KeyDiagnosticBadges_();
+    }
+    updateV22AdminSavebarVisibility_();
+  };
+
+  const _origVerifyAdminV22 = verifyAndUnlockAdmin;
+  verifyAndUnlockAdmin = async function(btn) {
+    await _origVerifyAdminV22(btn);
+    if (verifiedAdminPin) {
+      initV22AdminStudio_();
+      setV22AdminDirty_(false);
+      syncV22KeyDiagnosticBadges_();
+      updateV22AdminSavebarVisibility_();
+      loadAdminNotificationInbox();
+    }
+  };
+
+  const _origLockAdminV22 = lockAdminEditor;
+  lockAdminEditor = function() {
+    setV22AdminDirty_(false);
+    _origLockAdminV22();
+    updateV22AdminSavebarVisibility_();
+  };
+
+  const _origPopAdminV22 = populateAdminEditorFields;
+  populateAdminEditorFields = function() {
+    _origPopAdminV22();
+    initV22AdminStudio_();
+    syncV22KeyDiagnosticBadges_();
+    setV22AdminDirty_(false);
+  };
+
+  const _origSaveV22 = saveEditedText;
+  saveEditedText = async function(btn) {
+    const res = await _origSaveV22(btn);
+    setV22AdminDirty_(false);
+    syncV22KeyDiagnosticBadges_();
+    return res;
+  };
+
+  const _origApplyGlobalV22 = applyGlobalPortalLang;
+  applyGlobalPortalLang = function(lang) {
+    _origApplyGlobalV22(lang);
+    updateV22InboxChromeLang_();
+    const pg = document.getElementById('page-notifications');
+    if (pg && pg.classList.contains('active-page')) renderSvmsNotificationInbox();
+    setV22AdminDirty_(v22AdminDirty);
+  };
+
+  window.addEventListener('load', function() {
+    v22LoadCachedInbox_();
+    updateSvmsInboxBadge();
+    fetchSvmsNotificationInbox(false);
+    // Periodic quiet refresh every 5 minutes so unread badge stays live
+    setInterval(function() { fetchSvmsNotificationInbox(false); }, 300000);
+  });
+
 </script>
 </body>
 
