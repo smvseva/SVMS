@@ -14,6 +14,7 @@
   <title>SVMS</title>
   <link rel="preconnect" href="https://lh3.googleusercontent.com">
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Noto+Serif+Devanagari:wght@600;700&family=Noto+Serif+Telugu:wght@500;700&family=Noto+Serif+Kannada:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
   <style>
     :root { --red:#5e0814; --maroon:#36030a; --gold:#d4af37; --bgold:#ffd700; --parch:#f4e4bc; --parchd:#d9c18c; --wa:#25D366; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -304,6 +305,25 @@
       .v20-mb-btn.active { background:rgba(255,215,0,.22); color:#ffd700; }
       #toast { bottom:74px !important; }
     }
+
+    /* [SVMS-V21][MOBILE-UI-POLISH & PUSH-ALERTS-CSS] */
+    .btn-pill { max-width:none !important; overflow:visible; }
+    .svms-alerts-btn { flex:0 0 auto !important; padding:3px 10px !important; font-size:.72rem !important; background:rgba(255,215,0,.18) !important; color:#ffd700 !important; border:1.5px solid #ffd700 !important; font-weight:700 !important; }
+    .svms-alerts-btn.alerts-on { background:#1b5e20 !important; color:#fff !important; border-color:#81c784 !important; }
+    #btn-mobile-menu-toggle { display:none; flex:0 0 auto !important; padding:4px 10px !important; font-size:.74rem !important; background:linear-gradient(135deg,#ffd700,#d4af37) !important; color:#2b0409 !important; border:1.5px solid #fff3b0 !important; font-weight:700 !important; }
+    .svms-nav-drawer-wrap { display:block; }
+
+    @media (max-width:820px) {
+      .top-bar { padding:5px 6px !important; }
+      .top-bar-utility-row { justify-content:space-between !important; gap:4px !important; margin-bottom:0 !important; flex-wrap:wrap; }
+      .top-bar-utility-row .top-util-lbl { display:none !important; }
+      .top-bar-utility-row .btn-pill { min-width:auto !important; padding:4px 7px !important; font-size:.7rem !important; }
+      #btn-mobile-menu-toggle { display:inline-flex !important; align-items:center; gap:4px; }
+      .svms-nav-drawer-wrap { display:none; margin-top:6px; padding-top:6px; border-top:1px dashed rgba(212,175,55,.45); max-height:66vh; overflow-y:auto; }
+      .svms-nav-drawer-wrap.open { display:block !important; }
+      .svms-nav-drawer-wrap .top-bar-row { display:grid !important; grid-template-columns:repeat(2, minmax(0, 1fr)) !important; gap:5px !important; margin-bottom:5px !important; }
+      .svms-nav-drawer-wrap .btn-pill { flex:none !important; width:100% !important; min-width:0 !important; max-width:none !important; white-space:normal !important; word-break:keep-all; overflow:visible !important; text-overflow:clip !important; padding:7px 6px !important; font-size:.74rem !important; line-height:1.25 !important; }
+    }
   </style>
 </head>
 <body>
@@ -352,36 +372,44 @@
   <div id="main-page">
     <!-- [SVMS-STEP-02][BLOCK: TOP-NAVIGATION-BAR] -->
     <div class="top-bar">
-      <div class="top-bar-row" style="justify-content:flex-end;gap:4px;margin-bottom:4px;">
-        <span style="font-size:.72rem;color:#ffe082;align-self:center;margin-right:4px;" data-lbl="topLangLbl">🌐 Language:</span>
-        <button type="button" id="global-lang-en" class="btn-pill" style="flex:0 0 auto;padding:3px 9px;font-size:.72rem;" onclick="setPortalLang('en')">English</button>
-        <button type="button" id="global-lang-te" class="btn-pill" style="flex:0 0 auto;padding:3px 9px;font-size:.72rem;" onclick="setPortalLang('te')">తెలుగు</button>
-        <button type="button" id="global-lang-kn" class="btn-pill" style="flex:0 0 auto;padding:3px 9px;font-size:.72rem;" onclick="setPortalLang('kn')">ಕನ್ನಡ</button>
-        <span style="font-size:.72rem;color:#ffe082;align-self:center;margin-left:8px;margin-right:2px;" data-lbl="topModeLbl">👁️ Mode:</span>
-        <button type="button" id="theme-btn-classic" class="btn-pill active-nav" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('classic')" title="Classic Royal">☀️</button>
-        <button type="button" id="theme-btn-sepia" class="btn-pill" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('sepia')" title="Sepia Comfort">📜</button>
-        <button type="button" id="theme-btn-night" class="btn-pill" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('night')" title="Night Reading">🌙</button>
-        <button type="button" id="btn-pwa-install" class="btn-pill" style="display:none;flex:0 0 auto;padding:3px 10px;font-size:.72rem;background:linear-gradient(135deg,#ffd700,#d4af37);color:#2b0409;font-weight:700;" onclick="triggerPwaInstall()" data-lbl="installAppBtn">📲 Install App</button>
+      <div class="top-bar-row top-bar-utility-row" style="justify-content:flex-end;gap:4px;margin-bottom:4px;">
+        <div style="display:flex;align-items:center;gap:3px;flex-wrap:wrap;">
+          <span class="top-util-lbl" style="font-size:.72rem;color:#ffe082;align-self:center;margin-right:3px;" data-lbl="topLangLbl">🌐 Language:</span>
+          <button type="button" id="global-lang-en" class="btn-pill" style="flex:0 0 auto;padding:3px 9px;font-size:.72rem;" onclick="setPortalLang('en')">English</button>
+          <button type="button" id="global-lang-te" class="btn-pill" style="flex:0 0 auto;padding:3px 9px;font-size:.72rem;" onclick="setPortalLang('te')">తెలుగు</button>
+          <button type="button" id="global-lang-kn" class="btn-pill" style="flex:0 0 auto;padding:3px 9px;font-size:.72rem;" onclick="setPortalLang('kn')">ಕನ್ನಡ</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:3px;flex-wrap:wrap;">
+          <span class="top-util-lbl" style="font-size:.72rem;color:#ffe082;align-self:center;margin-left:6px;margin-right:2px;" data-lbl="topModeLbl">👁️ Mode:</span>
+          <button type="button" id="theme-btn-classic" class="btn-pill active-nav" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('classic')" title="Classic Royal">☀️</button>
+          <button type="button" id="theme-btn-sepia" class="btn-pill" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('sepia')" title="Sepia Comfort">📜</button>
+          <button type="button" id="theme-btn-night" class="btn-pill" style="flex:0 0 auto;padding:3px 8px;font-size:.7rem;" onclick="setReadingTheme('night')" title="Night Reading">🌙</button>
+          <button type="button" id="btn-push-alerts" class="btn-pill svms-alerts-btn" onclick="toggleSvmsPushAlerts(this)" data-lbl="pushAlertsBtn" title="Enable Festival & Daily Alerts">🔔 Alerts</button>
+          <button type="button" id="btn-pwa-install" class="btn-pill" style="display:none;flex:0 0 auto;padding:3px 10px;font-size:.72rem;background:linear-gradient(135deg,#ffd700,#d4af37);color:#2b0409;font-weight:700;" onclick="triggerPwaInstall()" data-lbl="installAppBtn">📲 Install App</button>
+          <button type="button" id="btn-mobile-menu-toggle" class="btn-pill" onclick="toggleSvmsMobileMenu()" aria-expanded="false">☰ Menu</button>
+        </div>
       </div>
-      <div class="top-bar-row">
-        <button id="nav-btn-home" class="btn-pill active-nav" onclick="showPage('home')">🏠 Home</button>
-        <button id="nav-btn-welcome" class="btn-pill" onclick="openWelcomeScreen()">🏛️ Welcome</button>
-        <button id="nav-btn-panchangam" class="btn-pill" onclick="showPage('panchangam')">📅 Panchangam</button>
-        <button id="nav-btn-teertha" class="btn-pill" onclick="showPage('teertha')">🛕 Teertha Yatra</button>
-        <button id="nav-btn-sankalpam" class="btn-pill" onclick="showPage('sankalpam')">🕉️ Seva</button>
-        <button id="nav-btn-pitru" class="btn-pill" onclick="showPage('pitru')">🪔 Pitru</button>
-        <button class="btn-pill" style="flex:0 0 auto;padding:6px 10px;" onclick="playLinkBellAudio()" title="Play Bell">🔔</button>
-      </div>
-      <div class="top-bar-row">
-        <button id="nav-btn-sadhana" class="btn-pill" onclick="showPage('sadhana')" data-lbl="navSadhana">🪔 Sadhana</button>
-        <button id="nav-btn-japa" class="btn-pill" onclick="showPage('japa')">📿 Japa</button>
-        <button id="nav-btn-yajna" class="btn-pill" onclick="showPage('yajna')">🔥 Yajna</button>
-        <button id="nav-btn-ask" class="btn-pill" onclick="showPage('ask')">🙏 Ask Acharya</button>
-        <button id="nav-btn-library" class="btn-pill" onclick="showPage('library')">📚 Library</button>
-        <button id="nav-btn-channel" class="btn-pill" style="background:#b71c1c;color:#fff;" onclick="showPage('channel')">▶️ Our Channel</button>
-        <button id="account-nav-btn" class="btn-pill" onclick="showPage('account')">👤 Login / Account</button>
-        <button id="nav-btn-adminwa" class="btn-pill" style="background:#1b5e20;color:#fff;" onclick="contactAdminWhatsApp()">💬 Admin</button>
-        <button id="edit-mode-btn" class="btn-pill" style="background:#4a2c0f;" onclick="showPage('admin')">✎ Edit</button>
+      <div id="svms-nav-drawer-wrap" class="svms-nav-drawer-wrap">
+        <div class="top-bar-row">
+          <button id="nav-btn-home" class="btn-pill active-nav" onclick="showPage('home')">🏠 Home</button>
+          <button id="nav-btn-welcome" class="btn-pill" onclick="openWelcomeScreen()">🏛️ Welcome</button>
+          <button id="nav-btn-panchangam" class="btn-pill" onclick="showPage('panchangam')">📅 Panchangam</button>
+          <button id="nav-btn-teertha" class="btn-pill" onclick="showPage('teertha')">🛕 Teertha Yatra</button>
+          <button id="nav-btn-sankalpam" class="btn-pill" onclick="showPage('sankalpam')">🕉️ Seva</button>
+          <button id="nav-btn-pitru" class="btn-pill" onclick="showPage('pitru')">🪔 Pitru</button>
+          <button class="btn-pill" style="flex:0 0 auto;padding:6px 10px;" onclick="playLinkBellAudio()" title="Play Bell">🔔</button>
+        </div>
+        <div class="top-bar-row">
+          <button id="nav-btn-sadhana" class="btn-pill" onclick="showPage('sadhana')" data-lbl="navSadhana">🪔 Sadhana</button>
+          <button id="nav-btn-japa" class="btn-pill" onclick="showPage('japa')">📿 Japa</button>
+          <button id="nav-btn-yajna" class="btn-pill" onclick="showPage('yajna')">🔥 Yajna</button>
+          <button id="nav-btn-ask" class="btn-pill" onclick="showPage('ask')">🙏 Ask Acharya</button>
+          <button id="nav-btn-library" class="btn-pill" onclick="showPage('library')">📚 Library</button>
+          <button id="nav-btn-channel" class="btn-pill" style="background:#b71c1c;color:#fff;" onclick="showPage('channel')">▶️ Our Channel</button>
+          <button id="account-nav-btn" class="btn-pill" onclick="showPage('account')">👤 Login / Account</button>
+          <button id="nav-btn-adminwa" class="btn-pill" style="background:#1b5e20;color:#fff;" onclick="contactAdminWhatsApp()">💬 Admin</button>
+          <button id="edit-mode-btn" class="btn-pill" style="background:#4a2c0f;" onclick="showPage('admin')">✎ Edit</button>
+        </div>
       </div>
     </div>
 
@@ -1362,6 +1390,55 @@
             <div class="v20-kpi-card"><div class="v20-kpi-num" id="kpi-qa-pend">—</div><div class="v20-kpi-lbl">🙏 Pending Qs</div></div>
             <div class="v20-kpi-card"><div class="v20-kpi-num" id="kpi-subs">—</div><div class="v20-kpi-lbl">📜 5:30 AM Subs</div></div>
             <div class="v20-kpi-card"><div class="v20-kpi-num" id="kpi-cities">—</div><div class="v20-kpi-lbl">🌍 Cities (User+)</div></div>
+          </div>
+        </div>
+
+        <!-- [SVMS-V21][ADMIN-SECTION: MOBILE-APP-PUSH-NOTIFICATIONS-AND-530AM-AUTO-ALERT] -->
+        <div class="admin-section-box" style="background:#fffdf7;border-color:#6a1b9a;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <strong style="color:#6a1b9a;">🔔 Mobile App Push Notifications & 5:30 AM Auto-Alert (OneSignal):</strong>
+            <span id="ed-os-key-status" style="font-size:.74rem;font-weight:700;padding:3px 9px;border-radius:12px;background:#fff3cd;color:#5e0814;border:1px solid #d4af37;">Checking Key...</span>
+          </div>
+          <div style="font-size:.75rem;color:#555;margin:4px 0 8px;">Send instant festival / Ekadashi alerts to all subscribed Android & iPhone PWA devices (shows in phone top notification bar with Swami icon!).</div>
+
+          <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px;">
+            <button type="button" class="wow-preset-btn" style="padding:4px 10px;font-size:.73rem;" onclick="fillAdminPushPreset('ekadashi')">🌙 Ekadashi Template</button>
+            <button type="button" class="wow-preset-btn" style="padding:4px 10px;font-size:.73rem;" onclick="fillAdminPushPreset('festival')">🎉 Festival Template</button>
+            <button type="button" class="wow-preset-btn" style="padding:4px 10px;font-size:.73rem;" onclick="fillAdminPushPreset('aradhana')">🙏 Aradhana Template</button>
+          </div>
+
+          <div class="admin-labels-grid">
+            <div class="admin-lbl-item" style="grid-column:span 2;"><label>Notification Title *</label><input type="text" id="adm-push-title" placeholder="e.g., 🌙 రేపు సర్వేషామేకాదశి — SVMS"></div>
+            <div class="admin-lbl-item"><label>Click URL (Optional)</label><input type="text" id="adm-push-url" placeholder="https://smvseva.github.io/SVMS/"></div>
+            <div class="admin-lbl-item" style="grid-column:span 2;"><label>Notification Message *</label><textarea id="adm-push-msg" rows="2" placeholder="Write festival / tithi / parana timing alert message..."></textarea></div>
+            <div class="admin-lbl-item"><label>Optional Poster Image URL</label><input type="text" id="adm-push-img" placeholder="Optional Drive / image link"></div>
+          </div>
+
+          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
+            <button type="button" class="btn-pill" style="background:#6a1b9a;color:#fff;flex:0 0 auto;padding:7px 16px;" onclick="adminSendInstantPush(this)">🚀 Send Instant Push Now</button>
+            <button type="button" class="btn-pill" style="background:#00695c;color:#fff;flex:0 0 auto;padding:7px 16px;" onclick="adminSendTestMorningPush(this)">🧪 Test 5:30 AM Auto-Alert Now</button>
+          </div>
+          <div id="adm-push-status" style="font-size:.78rem;font-weight:700;margin-top:6px;color:#5e0814;"></div>
+
+          <hr style="margin:12px 0;border:0;border-top:1px dashed #c9a654;">
+          <strong style="font-size:.82rem;color:#5e0814;">⚙️ Zero-Code-Touch OneSignal Configuration (Saved via "Save All Changes"):</strong>
+          <div class="admin-labels-grid" style="margin-top:6px;">
+            <div class="admin-lbl-item"><label>OneSignal App ID</label><input type="text" id="ed-os-appid" placeholder="00070cf3-73dc-4a68-bf93-eabf177e92fe"></div>
+            <div class="admin-lbl-item"><label>OneSignal REST API Key (Private)</label><input type="password" id="ed-os-apikey" placeholder="Paste os_v2_app_... (leave blank to keep saved)"></div>
+            <div class="admin-lbl-item"><label>5:30 AM Daily Auto-Push</label>
+              <select id="ed-os-auto">
+                <option value="ON">ON ✅ (Auto Daily 5:30 AM)</option>
+                <option value="OFF">OFF (Manual Only)</option>
+              </select>
+            </div>
+            <div class="admin-lbl-item"><label>5:30 AM Auto-Alert Language</label>
+              <select id="ed-os-lang">
+                <option value="te">తెలుగు (Telugu)</option>
+                <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                <option value="en">English</option>
+              </select>
+            </div>
+            <div class="admin-lbl-item" style="grid-column:span 2;"><label>Default App URL (on Notification Tap)</label><input type="text" id="ed-os-url" placeholder="https://smvseva.github.io/SVMS/"></div>
           </div>
         </div>
 
@@ -17033,6 +17110,283 @@
     if (isTopWindow && isSecureOrigin && isIosSafariBrowser_() && !isRunningStandalonePwa_()) {
       const btn = document.getElementById('btn-pwa-install');
       if (btn) btn.style.display = 'inline-block';
+    }
+  });
+
+  /* =====================================================================
+   * [SVMS-V21-PUSH-AND-MOBILE-UI][ONESIGNAL WEB PUSH + MOBILE ☰ DRAWER]
+   * ===================================================================== */
+  const V21_DEFAULT_OS_APP_ID = '00070cf3-73dc-4a68-bf93-eabf177e92fe';
+  const V21_DEFAULT_PWA_URL = 'https://smvseva.github.io/SVMS/';
+  const V21_OS_CACHE_KEY = 'svms_v21_push_cfg';
+
+  let v21PushCfg = {
+    appId: V21_DEFAULT_OS_APP_ID,
+    autoMorningPush: true,
+    autoLang: 'te',
+    siteUrl: V21_DEFAULT_PWA_URL,
+    hasOneSignalKey: false
+  };
+
+  try {
+    const cachedPush = JSON.parse(localStorage.getItem(V21_OS_CACHE_KEY) || 'null');
+    if (cachedPush && typeof cachedPush === 'object') v21PushCfg = { ...v21PushCfg, ...cachedPush };
+  } catch (e) {}
+
+  const V21_PUSH_I18N = {
+    en: { pushAlertsBtn: '🔔 Alerts', pushAlertsOnBtn: '🔔 Alerts ON', mobileMenuBtn: '☰ Menu', mobileCloseBtn: '✖ Close' },
+    te: { pushAlertsBtn: '🔔 అలర్ట్స్', pushAlertsOnBtn: '🔔 అలర్ట్స్ ON', mobileMenuBtn: '☰ మెనూ', mobileCloseBtn: '✖ మూయి' },
+    kn: { pushAlertsBtn: '🔔 ಅಲರ್ಟ್ಸ್', pushAlertsOnBtn: '🔔 ಅಲರ್ಟ್ಸ್ ON', mobileMenuBtn: '☰ ಮೆನು', mobileCloseBtn: '✖ ಮುಚ್ಚು' }
+  };
+  ['en', 'te', 'kn'].forEach(l => {
+    GLOBAL_UI_I18N[l] = { ...GLOBAL_UI_I18N[l], ...V21_PUSH_I18N[l] };
+  });
+
+  /* --- Mobile Compact Collapsible Menu --- */
+  function toggleSvmsMobileMenu(forceOpen) {
+    const wrap = document.getElementById('svms-nav-drawer-wrap');
+    const btn = document.getElementById('btn-mobile-menu-toggle');
+    if (!wrap || !btn) return;
+    const shouldOpen = (typeof forceOpen === 'boolean') ? forceOpen : !wrap.classList.contains('open');
+    wrap.classList.toggle('open', shouldOpen);
+    btn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
+    const l = getPortalLang();
+    btn.innerText = shouldOpen ? (V21_PUSH_I18N[l].mobileCloseBtn || '✖ Close') : (V21_PUSH_I18N[l].mobileMenuBtn || '☰ Menu');
+  }
+
+  const _origShowPageV21 = showPage;
+  showPage = function(pageId) {
+    _origShowPageV21(pageId);
+    toggleSvmsMobileMenu(false);
+  };
+
+  /* --- OneSignal v16 Web Push Client Engine --- */
+  let _svmsOsReady = false;
+  let _svmsOsSubscribed = false;
+
+  function updatePushAlertsButtonUI_(isOn) {
+    _svmsOsSubscribed = !!isOn;
+    const btn = document.getElementById('btn-push-alerts');
+    if (!btn) return;
+    const l = getPortalLang();
+    btn.classList.toggle('alerts-on', _svmsOsSubscribed);
+    btn.innerText = _svmsOsSubscribed
+      ? (V21_PUSH_I18N[l].pushAlertsOnBtn || '🔔 Alerts ON')
+      : (V21_PUSH_I18N[l].pushAlertsBtn || '🔔 Alerts');
+  }
+
+  function initSvmsOneSignal_() {
+    let isTopWindow = false;
+    try { isTopWindow = (window.top === window.self); } catch (e) { isTopWindow = false; }
+    const isSecureOrigin = (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+    if (!isTopWindow || !isSecureOrigin) return;
+
+    const appId = (v21PushCfg.appId || V21_DEFAULT_OS_APP_ID).trim();
+    if (!appId) return;
+
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    window.OneSignalDeferred.push(async function(OneSignal) {
+      try {
+        await OneSignal.init({
+          appId: appId,
+          serviceWorkerPath: '/OneSignalSDKWorker.js',
+          serviceWorkerParam: { scope: '/' },
+          notifyButton: { enable: false }
+        });
+        _svmsOsReady = true;
+        updatePushAlertsButtonUI_(!!(OneSignal.User && OneSignal.User.PushSubscription && OneSignal.User.PushSubscription.optedIn));
+        if (OneSignal.User && OneSignal.User.PushSubscription && OneSignal.User.PushSubscription.addEventListener) {
+          OneSignal.User.PushSubscription.addEventListener('change', function(ev) {
+            updatePushAlertsButtonUI_(!!(ev && ev.current && ev.current.optedIn));
+          });
+        }
+      } catch (err) {}
+    });
+  }
+
+  async function toggleSvmsPushAlerts(btn) {
+    const l = getPortalLang();
+    let isTopWindow = false;
+    try { isTopWindow = (window.top === window.self); } catch (e) { isTopWindow = false; }
+    if (!isTopWindow) {
+      showToast(l === 'te' ? '📲 నోటిఫికేషన్స్ కోసం SVMS యాప్‌ను డైరెక్ట్‌గా ఓపెన్ చేయండి!' : (l === 'kn' ? '📲 ನೋಟಿಫಿಕೇಶನ್‌ಗಾಗಿ SVMS ಆ್ಯಪ್ ಅನ್ನು ನೇರವಾಗಿ ತೆರೆಯಿರಿ!' : '📲 Open SVMS App directly to enable push alerts!'));
+      return;
+    }
+    if (isIosSafariBrowser_() && !isRunningStandalonePwa_()) {
+      showToast(l === 'te' ? '📲 iPhone లో ముందు Share (⬆️) → Add to Home Screen చేసి, ఆ యాప్ లో 🔔 అలర్ట్స్ నొక్కండి!' : (l === 'kn' ? '📲 iPhone ನಲ್ಲಿ ಮೊದಲು Share (⬆️) → Add to Home Screen ಮಾಡಿ, ಆ ಆ್ಯಪ್‌ನಲ್ಲಿ 🔔 ಅಲರ್ಟ್ಸ್ ಒತ್ತಿ!' : '📲 On iPhone: First tap Share (⬆️) → Add to Home Screen, then open the app and tap 🔔 Alerts!'));
+      return;
+    }
+    if (!('Notification' in window)) {
+      showToast(l === 'te' ? '⚠️ ఈ బ్రౌజర్‌లో నోటిఫికేషన్స్ సపోర్ట్ లేదు.' : (l === 'kn' ? '⚠️ ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ನೋಟಿಫಿಕೇಶನ್ ಬೆಂಬಲವಿಲ್ಲ.' : '⚠️ Notifications are not supported in this browser.'));
+      return;
+    }
+    if (Notification.permission === 'denied') {
+      showToast(l === 'te' ? '⚠️ నోటిఫికేషన్స్ బ్లాక్‌లో ఉన్నాయి — ఫోన్/బ్రౌజర్ Settings లో Allow చేయండి.' : (l === 'kn' ? '⚠️ ನೋಟಿಫಿಕೇಶನ್ ಬ್ಲಾಕ್ ಆಗಿದೆ — ಬ್ರೌಸರ್ Settings ನಲ್ಲಿ Allow ಮಾಡಿ.' : '⚠️ Notifications are blocked — please allow them in Browser/Site Settings.'));
+      return;
+    }
+
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    window.OneSignalDeferred.push(async function(OneSignal) {
+      try {
+        if (OneSignal.User && OneSignal.User.PushSubscription && OneSignal.User.PushSubscription.optedIn) {
+          updatePushAlertsButtonUI_(true);
+          showToast(l === 'te' ? '✅ SVMS పండుగ & ఉదయం 5:30 AM నోటిఫికేషన్స్ ఇప్పటికే ON లో ఉన్నాయి!' : (l === 'kn' ? '✅ SVMS ಹಬ್ಬ ಮತ್ತು ಬೆಳಗ್ಗೆ 5:30 AM ಅಲರ್ಟ್ಸ್ ಈಗಾಗಲೇ ON ಆಗಿವೆ!' : '✅ SVMS Festival & 5:30 AM Daily Alerts are already ON!'));
+          return;
+        }
+        await OneSignal.Notifications.requestPermission();
+        if (OneSignal.Notifications.permission) {
+          await OneSignal.User.PushSubscription.optIn();
+          updatePushAlertsButtonUI_(true);
+          showToast(l === 'te' ? '🔔 అద్భుతం! SVMS పండుగ & తిథి నోటిఫికేషన్స్ ON అయ్యాయి!' : (l === 'kn' ? '🔔 ಅದ್ಭುತ! SVMS ಹಬ್ಬ ಮತ್ತು ತಿಥಿ ನೋಟಿಫಿಕೇಶನ್ ON ಆಯಿತು!' : '🔔 Awesome! SVMS Festival & Tithi Alerts are now ON!'));
+        } else {
+          showToast(l === 'te' ? '⚠️ నోటిఫికేషన్ అనుమతి ఇవ్వలేదు.' : (l === 'kn' ? '⚠️ ನೋಟಿಫಿಕೇಶನ್ ಅನುಮತಿ ನೀಡಲಿಲ್ಲ.' : '⚠️ Notification permission was not granted.'));
+        }
+      } catch (err) {
+        showToast('⚠️ Push setup error: ' + (err && err.message ? err.message : 'Try again'));
+      }
+    });
+  }
+
+  /* --- Admin Push Notifications Helpers --- */
+  function fillAdminPushPreset(type) {
+    const tEl = document.getElementById('adm-push-title');
+    const mEl = document.getElementById('adm-push-msg');
+    if (!tEl || !mEl) return;
+    if (type === 'ekadashi') {
+      tEl.value = '🌙 సర్వేషామేకాదశి — SVMS పంచాంగం';
+      mEl.value = 'రేపు సర్వేషామేకాదశి ఉపవాసం! హరివాసర & ద్వాదశి పారణి సమయాల కోసం SVMS యాప్ ఓపెన్ చేయండి.';
+    } else if (type === 'festival') {
+      tEl.value = '🎉 శుభ ఉత్సవ శుభాకాంక్షలు — SVMS';
+      mEl.value = 'నేటి పర్వదిన విశేషాలు, ముహూర్తాలు & సంకల్పం వివరాల కోసం SVMS పంచాంగం యాప్ చూడండి.';
+    } else if (type === 'aradhana') {
+      tEl.value = '🙏 శ్రీ గురు ఆరాధన మహోత్సవం — SVMS';
+      mEl.value = 'నేడు పరమపూజ్య గురువుల ఆరాధన! స్తోత్ర పారాయణం & లైవ్ దర్శనం కోసం యాప్ ఓపెన్ చేయండి.';
+    }
+    showToast('✨ Push template filled — edit & click Send!');
+  }
+
+  async function adminSendInstantPush(btn) {
+    const title = (document.getElementById('adm-push-title') ? document.getElementById('adm-push-title').value : '').trim();
+    const message = (document.getElementById('adm-push-msg') ? document.getElementById('adm-push-msg').value : '').trim();
+    const url = (document.getElementById('adm-push-url') ? document.getElementById('adm-push-url').value : '').trim() || v21PushCfg.siteUrl || V21_DEFAULT_PWA_URL;
+    const imageUrl = (document.getElementById('adm-push-img') ? document.getElementById('adm-push-img').value : '').trim();
+    const st = document.getElementById('adm-push-status');
+    if (!title || !message) { showToast('Enter Notification Title & Message'); return; }
+    const res = await postToScript({ action: 'sendAdminPushNotification', pin: verifiedAdminPin, title, message, url, imageUrl }, btn, 'Sending Push...');
+    if (st) st.innerText = res.message || '';
+    showToast(res.message || 'Done');
+  }
+
+  async function adminSendTestMorningPush(btn) {
+    const dt = (document.getElementById('ed-disp-date') && document.getElementById('ed-disp-date').value) || getTodayISTStr();
+    const note = (document.getElementById('ed-disp-note') && document.getElementById('ed-disp-note').value) || '';
+    const st = document.getElementById('adm-push-status');
+    const res = await postToScript({ action: 'sendTestMorningPush', pin: verifiedAdminPin, targetDate: dt, customNote: note.trim() }, btn, 'Sending 5:30 AM Test...');
+    if (st) st.innerText = res.message || '';
+    showToast(res.message || 'Done');
+  }
+
+  /* --- Hook applySettingsToUI, populateAdminEditorFields, saveEditedText & applyGlobalPortalLang --- */
+  const _origApplySettingsV21 = applySettingsToUI;
+  applySettingsToUI = function(s) {
+    if (s && typeof s === 'object') {
+      if (s['Push Config']) {
+        try {
+          const pc = (typeof s['Push Config'] === 'string') ? JSON.parse(s['Push Config']) : s['Push Config'];
+          if (pc && typeof pc === 'object') v21PushCfg = { ...v21PushCfg, ...pc };
+        } catch (e) {}
+      }
+      v21PushCfg.hasOneSignalKey = String(s['Has OneSignal Key'] || '').toUpperCase() === 'YES';
+      try {
+        localStorage.setItem(V21_OS_CACHE_KEY, JSON.stringify({
+          appId: v21PushCfg.appId || V21_DEFAULT_OS_APP_ID,
+          autoMorningPush: v21PushCfg.autoMorningPush !== false,
+          autoLang: v21PushCfg.autoLang || 'te',
+          siteUrl: v21PushCfg.siteUrl || V21_DEFAULT_PWA_URL
+        }));
+      } catch (e) {}
+    }
+    _origApplySettingsV21(s);
+  };
+
+  const _origPopAdminV21 = populateAdminEditorFields;
+  populateAdminEditorFields = function() {
+    _origPopAdminV21();
+    const setV = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+    setV('ed-os-appid', v21PushCfg.appId || V21_DEFAULT_OS_APP_ID);
+    setV('ed-os-apikey', '');
+    setV('ed-os-auto', v21PushCfg.autoMorningPush === false ? 'OFF' : 'ON');
+    setV('ed-os-lang', v21PushCfg.autoLang || 'te');
+    setV('ed-os-url', v21PushCfg.siteUrl || V21_DEFAULT_PWA_URL);
+    setV('adm-push-url', v21PushCfg.siteUrl || V21_DEFAULT_PWA_URL);
+    const st = document.getElementById('ed-os-key-status');
+    if (st) {
+      st.innerText = v21PushCfg.hasOneSignalKey ? '✅ OneSignal Key Saved (Ready)' : '⚠️ Paste REST API Key & Save';
+      st.style.background = v21PushCfg.hasOneSignalKey ? '#e8f5e9' : '#fff3cd';
+      st.style.color = v21PushCfg.hasOneSignalKey ? '#1b5e20' : '#b71c1c';
+    }
+  };
+
+  const _origSaveV21 = saveEditedText;
+  saveEditedText = async function(btn) {
+    const getV = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
+    const newPushCfg = {
+      appId: getV('ed-os-appid') || V21_DEFAULT_OS_APP_ID,
+      autoMorningPush: getV('ed-os-auto') !== 'OFF',
+      autoLang: getV('ed-os-lang') || 'te',
+      siteUrl: getV('ed-os-url') || V21_DEFAULT_PWA_URL,
+      iconUrl: 'https://smvseva.github.io/SVMS/icon-192.png'
+    };
+    const typedOsKey = getV('ed-os-apikey');
+
+    const origPost = postToScript;
+    postToScript = async function(payload, b, t) {
+      if (payload && payload.action === 'saveContent') {
+        payload.pushConfig = newPushCfg;
+        payload.oneSignalApiKey = typedOsKey ? typedOsKey : '__KEEP__';
+      }
+      return await origPost(payload, b, t);
+    };
+    try {
+      const res = await _origSaveV21(btn);
+      v21PushCfg = { ...v21PushCfg, ...newPushCfg };
+      if (typedOsKey) v21PushCfg.hasOneSignalKey = true;
+      try { localStorage.setItem(V21_OS_CACHE_KEY, JSON.stringify(newPushCfg)); } catch (e) {}
+      const st = document.getElementById('ed-os-key-status');
+      if (st && v21PushCfg.hasOneSignalKey) {
+        st.innerText = '✅ OneSignal Key Saved (Ready)';
+        st.style.background = '#e8f5e9';
+        st.style.color = '#1b5e20';
+      }
+      const keyInput = document.getElementById('ed-os-apikey');
+      if (keyInput) keyInput.value = '';
+      return res;
+    } finally {
+      postToScript = origPost;
+    }
+  };
+
+  const _origApplyGlobalV21 = applyGlobalPortalLang;
+  applyGlobalPortalLang = function(lang) {
+    _origApplyGlobalV21(lang);
+    updatePushAlertsButtonUI_(_svmsOsSubscribed);
+    const wrap = document.getElementById('svms-nav-drawer-wrap');
+    const mBtn = document.getElementById('btn-mobile-menu-toggle');
+    if (mBtn && wrap) {
+      const l = getPortalLang();
+      mBtn.innerText = wrap.classList.contains('open')
+        ? (V21_PUSH_I18N[l].mobileCloseBtn || '✖ Close')
+        : (V21_PUSH_I18N[l].mobileMenuBtn || '☰ Menu');
+    }
+  };
+
+  window.addEventListener('load', function() {
+    initSvmsOneSignal_();
+    updatePushAlertsButtonUI_(_svmsOsSubscribed);
+    const mBtn = document.getElementById('btn-mobile-menu-toggle');
+    if (mBtn) {
+      const l = getPortalLang();
+      mBtn.innerText = V21_PUSH_I18N[l].mobileMenuBtn || '☰ Menu';
     }
   });
 </script>
