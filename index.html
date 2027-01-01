@@ -2005,7 +2005,7 @@
             <button type="button" class="btn-pill" style="background:#4a148c;color:#fff;flex:0 0 auto;padding:8px 14px;" onclick="v22JumpToGeminiKey()">✨ Gemini AI Key →</button>
           </div>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;font-size:.78rem;">
-            <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>📦 Portal Version:</strong> SVMS V22 Final</div>
+            <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>📦 Portal Version:</strong> SVMS V22.1 (SRS Matha Verified)</div>
             <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>🎯 Push Segment:</strong> Total Users</div>
             <div style="background:#fff8e1;border:1px solid #d4af37;border-radius:8px;padding:8px 10px;"><strong>✨ Gemini AI Key:</strong> <span id="v22-keys-gemini-status">Checking...</span></div>
           </div>
@@ -2021,6 +2021,7 @@
           <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
             <button type="button" class="btn-pill" style="background:#8a6d1c;color:#fff;" onclick="adminSendPanchangamPreview(this)">📩 Send Test Preview</button>
             <button type="button" class="btn-pill" style="background:#1b5e20;color:#fff;" onclick="adminApprovePanchangam(this)">✅ Approve for 5:30 AM Dispatch</button>
+            <button type="button" class="btn-pill" style="background:#b71c1c;color:#fff;" onclick="adminForceRedispatchPanchangam(this)">🔄 Force Redispatch (Correction Mail)</button>
           </div>
         </div>
 
@@ -3001,7 +3002,7 @@
       nak:["అశ్విని","భరణి","కృత్తిక","రోహిణి","మృగశిర","ఆరుద్ర","పునర్వసు","పుష్యమి","ఆశ్లేష","మఘ","పూర్వ ఫల్గుణి","ఉత్తర ఫల్గుణి","హస్త","చిత్త","స్వాతి","విశాఖ","అనూరాధ","జ్యేష్ఠ","మూల","పూర్వాషాఢ","ఉత్తరాషాఢ","శ్రవణం","ధనిష్ఠ","శతభిషం","పూర్వాభాద్ర","ఉత్తరాభాద్ర","రేవతి"],
       rashi:["మేషం","వృషభం","మిథునం","కర్కాటకం","సింహం","కన్య","తుల","వృశ్చికం","ధనుస్సు","మకరం","కుంభం","మీనం"],
       yoga:["విష్కంభ","ప్రీతి","ఆయుష్మాన్","సౌభాగ్య","శోభన","అతిగండ","సుకర్మ","ధృతి","శూల","గండ","వృద్ధి","ధ్రువ","వ్యాఘాత","హర్షణ","వజ్ర","సిద్ధి","వ్యతీపాత","వరీయాన్","పరిఘ","శివ","సిద్ధ","సాధ్య","శుభ","శుక్ల","బ్రహ్మ","ఇంద్ర","వైధృతి"],
-      sam:["ప్రభవ","విభవ","శుక్ల","ప్రమోదూత","ప్రజోత్పత్తి","అంగీరస","శ్రీముఖ","భవ","యువ","ధాత","ఈశ్వర","బహుధాన్య","ప్రమాథి","విక్రమ","వృష","చిత్రభాను","స్వభాను","తారణ","పార్థివ","వ్యయ","సర్వజిత్","సర్వధారి","విరోధి","వికృతి","ఖర","నందన","విజయ","జయ","మన్మథ","దుర్ముఖి","హేవిళంబి","విళంబి","వికారి","శార్వరి","ప్లవ","శుభకృత్","శోభకృత్","క్రోధి","విశ్వావసు","పరాభవ నామ సంవత్సరస్య","ప్లవంగ","కీలక","సౌమ్య","సాధారణ","విరోధికృత్","పరిధావి","ప్రమాదీచ","ఆనంద","రాక్షస","నల","పింగళ","కాళయుక్తి","సిద్ధార్థి","రౌద్రి","దుర్మతి","దుందుభి","రుధిరోద్గారి","రక్తాక్షి","క్రోధన","అక్షయ"],
+      sam:["ప్రభవ","విభవ","శుక్ల","ప్రమోదూత","ప్రజోత్పత్తి","అంగీరస","శ్రీముఖ","భవ","యువ","ధాత","ఈశ్వర","బహుధాన్య","ప్రమాథి","విక్రమ","వృష","చిత్రభాను","స్వభాను","తారణ","పార్థివ","వ్యయ","సర్వజిత్","సర్వధారి","విరోధి","వికృతి","ఖర","నందన","విజయ","జయ","మన్మథ","దుర్ముఖి","హేవిళంబి","విళంబి","వికారి","శార్వరి","ప్లవ","శుభకృత్","శోభకృత్","క్రోధి","విశ్వావసు","పరాభవ","ప్లవంగ","కీలక","సౌమ్య","సాధారణ","విరోధికృత్","పరిధావి","ప్రమాదీచ","ఆనంద","రాక్షస","నల","పింగళ","కాళయుక్తి","సిద్ధార్థి","రౌద్రి","దుర్మతి","దుందుభి","రుధిరోద్గారి","రక్తాక్షి","క్రోధన","అక్షయ"],
       graha:["లగ్నం","రవి","చం","కుజ","బుధ","గురు","శుక్ర","శని","రాహు","కేతు"]
     },
     kn: {
@@ -3022,23 +3023,46 @@
 
   /* [SVMS-STEP-08][DATA: YATI-ARADHANA-AND-FESTIVALS] */
   const YATI_ARADHANA_LIST = [
-    ["Chaitra Shukla Navami","Sri Kaveendra Teertha"], ["Chaitra Shukla Ekadashi","Sri Raghuvarya Teertha"],
-    ["Chaitra Krishna Chaturthi","Yati Parampara Smarane"], ["Vaishakha Shukla Tritiya","Sri Vidyadhiraja Teertha"],
-    ["Vaishakha Shukla Saptami","Sri Narahari Teertha"], ["Vaishakha Krishna Panchami","Sri Raghupravira Teertha"],
-    ["Vaishakha Krishna Dashami","Sri Raghuvallabha Teertha"], ["Jyeshtha Shukla Tritiya","Sri Vidyadhisha Teertha"],
-    ["Jyeshtha Krishna Trayodashi","Sri Vijayeendra Teertha"], ["Ashadha Shukla Chaturthi","Sri Vidyanidhi Teertha"],
-    ["Ashadha Krishna Panchami","Sri Jayateertha (Teekacharya)"], ["Ashadha Krishna Navami","Sri Raghuttama Teertha"],
-    ["Shravana Shukla Panchami","Sri Madhava Teertha"], ["Shravana Krishna Dwitiya","Guru Sarvabhouma Madhyaradhana"],
-    ["Shravana Krishna Panchami","Sri Akshobhya Teertha"], ["Shravana Krishna Navami","Sri Satyabodha Teertha"],
-    ["Bhadrapada Shukla Tritiya","Sri Sumateendra Teertha"], ["Bhadrapada Krishna Dwitiya","Sri Upendra Teertha"],
-    ["Bhadrapada Krishna Ashtami","Sri Vadeendra Teertha"], ["Ashwayuja Shukla Panchami","Sri Vasudhendra Teertha"],
-    ["Ashwayuja Krishna Trayodashi","Sri Varadendra Teertha"], ["Kartika Shukla Chaturthi","Sri Dheerendra Teertha"],
-    ["Kartika Krishna Chaturdashi","Sri Padmanabha Teertha"], ["Margashira Shukla Saptami","Sri Suyameendra Teertha"],
-    ["Margashira Krishna Ekadashi","Sri Sujayeendra Teertha"], ["Pushya Shukla Dwitiya","Sri Sripadaraja Teertha"],
-    ["Pushya Krishna Saptami","Sri Vyasaraja Teertha"], ["Magha Shukla Navami","Sri Madhvacharya Navami"],
-    ["Magha Krishna Tritiya","Dasa Sahitya Smarane"], ["Phalguna Shukla Chaturthi","Sri Bhuvanendra Teertha"],
-    ["Phalguna Krishna Dwitiya","Sri Sudheendra Teertha"], ["Phalguna Krishna Tritiya","Sri Vadiraja Teertha"],
-    ["Phalguna Krishna Panchami","Guru Parampara Smarane"]
+    ["Chaitra Shukla Navami","Sri Kaveendra Teertha"],
+    ["Chaitra Krishna Dwitiya","Sri Sushameendra Teertha"],
+    ["Chaitra Krishna Tritiya","Sri Vageesha Teertha & Sri Subodhendra Teertha"],
+    ["Vaishakha Shukla Tritiya","Sri Vidyadhiraja Teertha"],
+    ["Vaishakha Shukla Shashthi","Sri Ramachandra Teertha"],
+    ["Vaishakha Shukla Dwadashi","Sri Suvrateendra Teertha"],
+    ["Vaishakha Krishna Saptami","Sri Bhuvanendra Teertha"],
+    ["Jyeshtha Shukla Dwitiya","Sri Sureendra (Soorindra) Teertha"],
+    ["Jyeshtha Shukla Navami","Sri Vadeendra Teertha"],
+    ["Jyeshtha Shukla Chaturdashi","Sri Sripadaraja Teertha"],
+    ["Jyeshtha Krishna Trayodashi","Sri Vijayeendra Teertha"],
+    ["Ashadha Shukla Tritiya","Sri Susheelendra Teertha"],
+    ["Ashadha Shukla Shashthi","Sri Varadendra Teertha"],
+    ["Ashadha Krishna Panchami","Sri Jayateertha (Teekacharya)"],
+    ["Shravana Krishna Dwitiya","Sri Raghavendra Teertha (Madhyaradhana)"],
+    ["Shravana Krishna Chaturthi","Sri Sujnanendra Teertha"],
+    ["Bhadrapada Krishna Amavasya","Sri Madhava Teertha"],
+    ["Ashwayuja Shukla Dashami","Sri Sukruteendra Teertha"],
+    ["Ashwayuja Krishna Saptami","Sri Vasudhendra Teertha"],
+    ["Ashwayuja Krishna Dwadashi","Sri Sumateendra Teertha"],
+    ["Kartika Krishna Ashtami","Sri Raghunandana Teertha & Sri Sujanendra Teertha"],
+    ["Kartika Krishna Chaturdashi","Sri Padmanabha Teertha"],
+    ["Margashira Shukla Dashami","Sri Vibudhendra Teertha"],
+    ["Margashira Shukla Purnima","Sri Sugunendra Teertha"],
+    ["Margashira Krishna Panchami","Sri Akshobhya Teertha"],
+    ["Margashira Krishna Ashtami","Sri Upendra Teertha"],
+    ["Margashira Krishna Amavasya","Sri Jitamitra Teertha"],
+    ["Pushya Shukla Dwitiya","Sri Suyameendra Teertha"],
+    ["Pushya Shukla Dwadashi","Sri Sureendra Teertha"],
+    ["Pushya Krishna Panchami","Sri Sudharmendra Teertha"],
+    ["Pushya Krishna Saptami","Sri Narahari Teertha"],
+    ["Magha Shukla Chaturthi","Sri Sujayeendra Teertha"],
+    ["Magha Shukla Navami","Sri Madhvacharya Navami"],
+    ["Magha Shukla Dashami","Sri Yogeendra Teertha"],
+    ["Magha Krishna Shashthi","Sri Suprajnendra Teertha"],
+    ["Phalguna Shukla Trayodashi","Sri Dheerendra Teertha"],
+    ["Phalguna Krishna Dwitiya","Sri Sudheendra Teertha"],
+    ["Phalguna Krishna Tritiya","Sri Vadiraja Teertha"],
+    ["Phalguna Krishna Chaturthi","Sri Vyasaraja Teertha"],
+    ["Phalguna Krishna Panchami","Sri Suyateendra Teertha"]
   ];
 
   const FESTIVALS_YATIS = {
@@ -3046,15 +3070,15 @@
     "Chaitra_S_Navami": { en:"Sri Rama Navami", te:"శ్రీరామ నవమి", kn:"ಶ್ರೀರಾಮ ನವಮಿ" },
     "Chaitra_S_Purnima": { en:"Hanuman Jayanti", te:"హనుమజ్జయంతి", kn:"ಹನುಮಜ್ಜಯಂತಿ" },
     "Vaishakha_S_Tritiya": { en:"Akshaya Tritiya", te:"అక్షయ తృతీయ", kn:"ಅಕ್ಷಯ ತೃತೀಯಾ" },
-    "Vaishakha_S_Chaturdashi": { en:"Sri Narasimha Jayanti", te:"శ్రీ నృసింహ జయంతి", kn:"ಶ್ರೀ ನೃಸಿంಹ ಜಯಂತಿ" },
+    "Vaishakha_S_Chaturdashi": { en:"Sri Narasimha Jayanti", te:"శ్రీ నృసింహ జయంతి", kn:"ಶ್ರೀ ನೃಸಿಂಹ ಜಯಂತಿ" },
     "Ashadha_S_Purnima": { en:"Guru Purnima (Vyasa Puja)", te:"గురు పూర్ణిమ", kn:"ಗುರು ಪೂರ್ಣಿಮಾ" },
-    "Shravana_K_Dwitiya": { en:"Madhyaradhana", te:"మధ్యారాధన", kn:"ಮಧ್ಯಾರಾಧನೆ" },
+    "Shravana_K_Dwitiya": { en:"Sri Raghavendra Madhyaradhana", te:"శ్రీ రాఘవేంద్ర మధ్యారాధన", kn:"ಶ್ರೀ ರಾಘವೇಂದ್ರ ಮಧ್ಯಾರಾಧನೆ" },
     "Shravana_K_Ashtami": { en:"Sri Krishna Janmashtami", te:"శ్రీ కృష్ణ జన్మాష్టమి", kn:"ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ" },
     "Bhadrapada_S_Chaturthi": { en:"Vinayaka Chaturthi", te:"వినాయక చవితి", kn:"ವಿನಾಯಕ ಚತುರ್ಥಿ" },
     "Ashwayuja_S_Dashami": { en:"Vijayadashami", te:"విజయదశమి", kn:"ವಿಜಯದಶಮಿ" },
     "Ashwayuja_K_Amavasya": { en:"Deepavali Amavasya", te:"దీపావళి అమావాస్య", kn:"ದೀಪಾವಳಿ ಅಮಾವಾಸ್ಯೆ" },
     "Margashira_S_Ekadashi": { en:"Vaikuntha Ekadashi | Gita Jayanti", te:"వైకుంఠ ఏకాదశి | గీతా జయంతి", kn:"ವೈಕುಂಠ ಏಕಾದಶಿ | ಗೀತಾ ಜಯಂತಿ" },
-    "Magha_S_Navami": { en:"Navami", te:"నవమి", kn:"ನವಮಿ" },
+    "Magha_S_Navami": { en:"Sri Madhvacharya Navami", te:"శ్రీ మధ్వ నవమి", kn:"ಶ್ರೀ ಮಧ್ವ ನವಮಿ" },
     "Magha_K_Chaturdashi": { en:"Maha Shivaratri", te:"మహా శివరాత్రి", kn:"ಮಹಾ ಶಿವರಾತ್ರಿ" }
   };
 
@@ -3062,16 +3086,16 @@
   const RASHI_META = [
     { idx:0, en:"Mesha (Aries)", te:"మేషం", kn:"ಮೇಷ", padas:"Ashwini 1-4, Bharani 1-4, Krittika 1", ay:"11-5", rp:"14-2" },
     { idx:1, en:"Vrishabha (Taurus)", te:"వృషభం", kn:"ವೃಷಭ", padas:"Krittika 2-4, Rohini 1-4, Mrigashira 1-2", ay:"5-14", rp:"5-4" },
-    { idx:2, en:"Mithuna (Gemini)", te:"మిథునం", kn:"ಮಿಥುನ", padas:"Mrigashira 3-4, Ardra 1-4, Punarvasu 1-3", ay:"8-11", rp:"1-7" },
-    { idx:3, en:"Karkataka (Cancer)", te:"కర్కాటకం", kn:"ಕರ್ಕಾಟಕ", padas:"Punarvasu 4, Pushya 1-4, Ashlesha 1-4", ay:"2-11", rp:"4-7" },
-    { idx:4, en:"Simha (Leo)", te:"సింహం", kn:"ಸಿಂಹ", padas:"Magha 1-4, Purva Phalguni 1-4, Uttara Phalguni 1", ay:"5-5", rp:"7-7" },
-    { idx:5, en:"Kanya (Virgo)", te:"కన్య", kn:"ಕನ್ಯಾ", padas:"Uttara Phalguni 2-4, Hasta 1-4, Chitra 1-2", ay:"8-11", rp:"3-3" },
+    { idx:2, en:"Mithuna (Gemini)", te:"మిథునం", kn:"ಮಿಥುನ", padas:"Mrigashira 3-4, Ardra 1-4, Punarvasu 1-3", ay:"11-11", rp:"1-7" },
+    { idx:3, en:"Karkataka (Cancer)", te:"కర్కాటకం", kn:"ಕರ್ಕಾಟಕ", padas:"Punarvasu 4, Pushya 1-4, Ashlesha 1-4", ay:"5-8", rp:"4-7" },
+    { idx:4, en:"Simha (Leo)", te:"సింహం", kn:"ಸಿಂಹ", padas:"Magha 1-4, Purva Phalguni 1-4, Uttara Phalguni 1", ay:"8-5", rp:"7-7" },
+    { idx:5, en:"Kanya (Virgo)", te:"కన్య", kn:"ಕನ್ಯಾ", padas:"Uttara Phalguni 2-4, Hasta 1-4, Chitra 1-2", ay:"11-11", rp:"3-3" },
     { idx:6, en:"Tula (Libra)", te:"తుల", kn:"ತುಲಾ", padas:"Chitra 3-4, Swati 1-4, Vishakha 1-3", ay:"5-14", rp:"6-3" },
     { idx:7, en:"Vrishchika (Scorpio)", te:"వృశ్చికం", kn:"ವೃಶ್ಚಿಕ", padas:"Vishakha 4, Anuradha 1-4, Jyeshtha 1-4", ay:"11-5", rp:"2-6" },
-    { idx:8, en:"Dhanu (Sagittarius)", te:"ధనుస్సు", kn:"ಧನು", padas:"Mula 1-4, Purva Ashadha 1-4, Uttara Ashadha 1", ay:"14-11", rp:"5-6" },
-    { idx:9, en:"Makara (Capricorn)", te:"మకరం", kn:"ಮಕರ", padas:"Uttara Ashadha 2-4, Shravana 1-4, Dhanishta 1-2", ay:"2-8", rp:"1-6" },
-    { idx:10, en:"Kumbha (Aquarius)", te:"కుంభం", kn:"ಕುಂಭ", padas:"Dhanishta 3-4, Shatabhisha 1-4, Purva Bhadrapada 1-3", ay:"2-8", rp:"4-2" },
-    { idx:11, en:"Meena (Pisces)", te:"మీనం", kn:"ಮೀನ", padas:"Purva Bhadrapada 4, Uttara Bhadrapada 1-4, Revati 1-4", ay:"14-11", rp:"7-2" }
+    { idx:8, en:"Dhanu (Sagittarius)", te:"ధనుస్సు", kn:"ಧನು", padas:"Mula 1-4, Purva Ashadha 1-4, Uttara Ashadha 1", ay:"8-11", rp:"5-6" },
+    { idx:9, en:"Makara (Capricorn)", te:"మకరం", kn:"ಮಕರ", padas:"Uttara Ashadha 2-4, Shravana 1-4, Dhanishta 1-2", ay:"2-14", rp:"1-6" },
+    { idx:10, en:"Kumbha (Aquarius)", te:"కుంభం", kn:"ಕುಂಭ", padas:"Dhanishta 3-4, Shatabhisha 1-4, Purva Bhadrapada 1-3", ay:"2-14", rp:"4-2" },
+    { idx:11, en:"Meena (Pisces)", te:"మీనం", kn:"ಮೀನ", padas:"Purva Bhadrapada 4, Uttara Bhadrapada 1-4, Revati 1-4", ay:"8-11", rp:"7-2" }
   ];
 
   const NAK_TO_RASHI_IDX = [0,0,0,1,1,2,2,3,3,4,4,4,5,5,6,6,7,7,8,8,8,9,9,10,10,11,11];
@@ -3319,17 +3343,21 @@
   }
 
   /* [SVMS-STEP-10][ENGINE: SURYASIDDHANTA-ASTRONOMY] */
+  // [V22.1 UNIFIED ENGINE] 100% Identical to Code-v22.1-final.js: 3-Term Sun + 13-Term Moon + Lahiri Chitra Paksha Ayanamsa
   function getSuryasiddhantaAstronomy(moment) {
     const jd = (moment.getTime() / 86400000.0) + 2440587.5, d = jd - 2451545.0, T = d / 36525.0, rad = Math.PI / 180.0;
     const L0 = norm360(280.46646 + 36000.76983*T + 0.0003032*T*T);
     const M = norm360(357.52911 + 35999.05029*T - 0.0001537*T*T);
-    const sunTrop = norm360(L0 + (1.914602 - 0.004817*T)*Math.sin(M*rad) + 0.019993*Math.sin(2*M*rad));
-    const Lp = norm360(218.3164477 + 481267.88123421*T);
-    const D = norm360(297.8501921 + 445267.114034*T);
-    const Mp = norm360(134.9633964 + 477198.8675055*T);
-    const F = norm360(93.2720950 + 483202.0175233*T);
-    const moonTrop = norm360(Lp + 6.288774*Math.sin(Mp*rad) + 1.274027*Math.sin((2*D-Mp)*rad) + 0.658314*Math.sin(2*D*rad) + 0.213618*Math.sin(2*Mp*rad) - 0.185116*Math.sin(M*rad) - 0.114332*Math.sin(2*F*rad));
-    const ayanamsa = 23.38 + 1.39697*T, sunLon = norm360(sunTrop - ayanamsa), moonLon = norm360(moonTrop - ayanamsa), diff = norm360(moonLon - sunLon);
+    const C_sun = (1.914602 - 0.004817*T - 0.000014*T*T)*Math.sin(M*rad) + (0.019993 - 0.000101*T)*Math.sin(2*M*rad) + 0.000289*Math.sin(3*M*rad);
+    const sunTrop = norm360(L0 + C_sun);
+    const Lp = norm360(218.3164477 + 481267.88123421*T - 0.0015786*T*T);
+    const D = norm360(297.8501921 + 445267.1114034*T - 0.0018819*T*T);
+    const Mp = norm360(134.9633964 + 477198.8675055*T + 0.0087414*T*T);
+    const F = norm360(93.2720950 + 483202.0175233*T - 0.0036539*T*T);
+    const C_moon = 6.288774*Math.sin(Mp*rad) + 1.274027*Math.sin((2*D - Mp)*rad) + 0.658314*Math.sin(2*D*rad) + 0.213618*Math.sin(2*Mp*rad) - 0.185116*Math.sin(M*rad) - 0.114332*Math.sin(2*F*rad) + 0.058793*Math.sin((2*D - 2*Mp)*rad) + 0.057066*Math.sin((2*D - M - Mp)*rad) + 0.053322*Math.sin((2*D + Mp)*rad) + 0.045758*Math.sin((2*D - M)*rad) - 0.040923*Math.sin((M - Mp)*rad) - 0.034720*Math.sin(D*rad) - 0.030383*Math.sin((M + Mp)*rad);
+    const moonTrop = norm360(Lp + C_moon);
+    const ayanamsa = 23.853056 + 1.396971*T;
+    const sunLon = norm360(sunTrop - ayanamsa), moonLon = norm360(moonTrop - ayanamsa), diff = norm360(moonLon - sunLon);
     const nakSpan = 360 / 27, nakIdx = Math.floor(moonLon / nakSpan) % 27, pada = Math.floor((moonLon % nakSpan) / (nakSpan / 4)) + 1;
     const yogaIdx = Math.floor(norm360(sunLon + moonLon) / nakSpan) % 27;
     const halfTithi = Math.floor(diff / 6), movKar = ["Bava","Balava","Kaulava","Taitila","Gara","Vanija","Vishti (Bhadra)"];
@@ -3368,7 +3396,8 @@
   }
 
   /* [SVMS-PURE-MATH-ENGINE-V14] Suryasiddhanta + Aparahna + Kshaya/Sandhi Multi-Tithi Shraddha */
-  function getMantralayaShraddhaPureMath_(dateStr, sunrise, sunset, sData) {
+  function getMantralayaShraddhaPureMath_(dateStr, sunrise, sunset, sData, offIso) {
+    const tzOff = offIso || '+05:30';
     const tEn = PANCHANGAM_I18N.en.tithi;
     const isShukla = sData.tithiIdx < 15;
     const tNum = sData.tithiIdx % 15;
@@ -3394,8 +3423,10 @@
     const nextDt = new Date(Date.UTC(y, m - 1, d + 1));
     const prevStr = formatYMD(prevDt.getUTCFullYear(), prevDt.getUTCMonth() + 1, prevDt.getUTCDate());
     const nextStr = formatYMD(nextDt.getUTCFullYear(), nextDt.getUTCMonth() + 1, nextDt.getUTCDate());
-    const prevSun = new Date(`${prevStr}T${getDynamicSunriseIST(prevStr).sunriseStr}:00+05:30`);
-    const nextSun = new Date(`${nextStr}T${getDynamicSunriseIST(nextStr).sunriseStr}:00+05:30`);
+    const prevSunInfo = getDynamicSunriseIST(prevStr);
+    const nextSunInfo = getDynamicSunriseIST(nextStr);
+    const prevSun = new Date(`${prevStr}T${prevSunInfo.sunriseStr}:00${prevSunInfo.offIso || tzOff}`);
+    const nextSun = new Date(`${nextStr}T${nextSunInfo.sunriseStr}:00${nextSunInfo.offIso || tzOff}`);
     const prevAst = getSuryasiddhantaAstronomy(prevSun);
     const nextAst = getSuryasiddhantaAstronomy(nextSun);
 
@@ -3427,7 +3458,7 @@
       if (candidateSet.indexOf(name) === -1) candidateSet.push(name);
     };
 
-    const midAst = getSuryasiddhantaAstronomy(new Date(`${dateStr}T00:00:00+05:30`));
+    const midAst = getSuryasiddhantaAstronomy(new Date(`${dateStr}T00:00:00${tzOff}`));
     const midTithi = tithiNameFromIdx_(midAst.tithiIdx);
     const hasEkadashiSpillover = (sankalpaTithi === 'Dwadashi' && (prevTithi === 'Ekadashi' || midTithi === 'Ekadashi'));
 
@@ -3454,6 +3485,9 @@
 
     const filtered = candidateSet.filter(n => n !== 'Ekadashi' || kshayaList.length > 0 || hasEkadashiSpillover);
     if (!filtered.length) {
+      if (sankalpaTithi !== 'Ekadashi') {
+        return { rawShr: sankalpaTithi, shrIdx: tEn.indexOf(sankalpaTithi), aparahna: counts };
+      }
       return { rawShr: 'Shraddha Abhavah', shrIdx: 16, aparahna: counts };
     }
     if (filtered.length === 1) {
@@ -3482,11 +3516,11 @@
     const nextNM = findExactNewMoon(new Date(prevNM.getTime() + 29.530588*86400000));
     const rStart = Math.floor(getSuryasiddhantaAstronomy(prevNM).sunLon / 30);
     const rEnd = Math.floor(getSuryasiddhantaAstronomy(nextNM).sunLon / 30);
-    const masaIdx = (rStart + 1) % 12, isAdhika = (rStart === rEnd);
-    const [gY, gM] = istStr.split('-').map(Number);
-    const hinduY = (gM <= 3) ? gY - 1 : gY;
+    const masaIdx = (rStart + 1) % 12, isAdhika = (rStart === rEnd), isKshaya = (((rEnd - rStart + 12) % 12) === 2);
+    const [gY, gM, gD] = istStr.split('-').map(Number);
+    const hinduY = (gM <= 4 && masaIdx >= 8) ? (gY - 1) : gY;
     const samIdx = (((hinduY - 1987) % 60) + 60) % 60;
-    const dayNum = sunrise.getUTCDay();
+    const dayNum = new Date(Date.UTC(gY, gM - 1, gD)).getUTCDay();
     const deities = ["Sri Padmini Vishnu","Sri Kamalalaya Madhusudana","Sri Rama Trivikrama","Sri Vrishakapi Vamana","Sri Dhanya Sridhara","Sri Vriddha Hrishikesha","Sri Yajna Padmanabha","Sri Indira Damodara","Sri Keshava","Sri Lakshmi Narayana","Sri Kamala Madhava","Sri Padma Govinda"];
     const rahu = ["16:30-18:00","07:30-09:00","15:00-16:30","12:00-13:30","13:30-15:00","10:30-12:00","09:00-10:30"];
     const guli = ["15:00-16:30","13:30-15:00","12:00-13:30","10:30-12:00","09:00-10:30","07:30-09:00","06:00-07:30"];
@@ -3495,7 +3529,7 @@
     const moonIcons = ['🌑','🌒','🌒','🌒','🌓','🌓','🌓','🌔','🌔','🌔','🌔','🌕','🌕','🌖','🌖','🌗','🌗','🌘','🌘','🌑'];
     const moonIcon = moonIcons[Math.min(19, Math.floor((sData.diff / 360) * 20))];
     return {
-      istStr, hinduY, isShukla, isAdhika, masaIdx, samIdx, dayNum, nakIdx: sData.nakIdx, pada: sData.pada, rashiIdx: sData.rashiIdx, yogaIdx: sData.yogaIdx, karana: sData.karana,
+      istStr, hinduY, isShukla, isAdhika, isKshaya, masaIdx, samIdx, dayNum, nakIdx: sData.nakIdx, pada: sData.pada, rashiIdx: sData.rashiIdx, yogaIdx: sData.yogaIdx, karana: sData.karana,
       sankalpaTithiIdx, shrIdx, rawShr, aparahna, baseMasa: PANCHANGAM_I18N.en.masa[masaIdx], tithi: tEn[sankalpaTithiIdx],
       ayanaKey: (sData.sunLon >= 90 && sData.sunLon < 270) ? "Dakshinayana" : "Uttarayana",
       rituKey: rEn[Math.floor(masaIdx/2)], pakshaKey: isShukla ? "Shukla Paksha" : "Krishna Paksha",
@@ -3539,10 +3573,14 @@
     if (document.getElementById('page-rashiphala').classList.contains('active-page')) renderRashiPhalaluPage();
   }
 
+  function getCurrentHinduYear_() {
+    try { return calculatePanchangamClient(getTodayISTStr()).hinduY; } catch (e) { return new Date().getFullYear(); }
+  }
+
   function populateAnnualYearDropdown() {
     const sel = document.getElementById('annual-pdf-year-select');
     if (sel.options.length) return;
-    const curY = new Date().getFullYear();
+    const curY = getCurrentHinduYear_();
     let h = '';
     for (let y = 1926; y <= 2126; y++) {
       h += `<option value="${y}" ${y===curY?'selected':''}>${y}-${String((y+1)%100).padStart(2,'0')} (${PANCHANGAM_I18N.en.sam[(((y-1987)%60)+60)%60]})</option>`;
@@ -3593,8 +3631,8 @@
     const timeStr = document.getElementById('panchangam-time-picker').value || '06:00';
     const p = calculatePanchangamClient(dateStr), lang = currentPanchangamLang, L = PANCHANGAM_I18N[lang];
     document.getElementById('mp-page-shell').style.fontFamily = L.font;
-    const samLoc = lang==='te' ? `శ్రీ ${L.sam[p.samIdx]}` : lang==='kn' ? `ಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರ` : `Sri ${L.sam[p.samIdx]} Nama Samvatsara`;
-    const masaLoc = (p.isAdhika ? (lang==='te'?'అధిక ':lang==='kn'?'ಅಧಿಕ ':'Adhika ') : '') + L.masa[p.masaIdx] + (lang==='te'?' మాసం':lang==='kn'?' ಮಾಸ':' Masa');
+    const samLoc = lang==='te' ? `శ్రీ ${L.sam[p.samIdx]} నామ సంవత్సరం` : lang==='kn' ? `ಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರ` : `Sri ${L.sam[p.samIdx]} Nama Samvatsara`;
+    const masaLoc = (p.isAdhika ? (lang==='te'?'అధిక ':lang==='kn'?'ಅಧಿಕ ':'Adhika ') : (p.isKshaya ? (lang==='te'?'క్షయ ':lang==='kn'?'ಕ್ಷಯ ':'Kshaya ') : '')) + L.masa[p.masaIdx] + (lang==='te'?' మాసం':lang==='kn'?' ಮಾಸ':' Masa');
     const vish = getDailyVishesha(p, lang);
     const starHtml = currentStarImageUrl ? `<img src="${normalizeMediaUrl(currentStarImageUrl)}" class="star-deity-img" alt="Deity">` : '';
     document.getElementById('mp-main-card-content').innerHTML = `
@@ -3645,7 +3683,7 @@
   function renderRashiPhalaluPage() {
     const yrSel = document.getElementById('rashi-year-select');
     const famSel = document.getElementById('rashi-family-switcher');
-    const curY = new Date().getFullYear();
+    const curY = getCurrentHinduYear_();
     if (yrSel && !yrSel.options.length) {
       let oh = '';
       for (let y = curY - 1; y <= curY + 5; y++) oh += `<option value="${y}" ${y===curY?'selected':''}>${y}-${y+1}</option>`;
@@ -3693,8 +3731,7 @@
   function speakDailySankalpa() {
     if (!('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
-    const rateEl = document.getElementById('wow-speech-rate');
-    const rateVal = rateEl ? Number(rateEl.value || 0.85) : 0.85;
+    const rateVal = 0.85;
     const p = calculatePanchangamClient(document.getElementById('panchangam-date-picker').value);
     const L = PANCHANGAM_I18N[currentPanchangamLang];
     const u = new SpeechSynthesisUtterance(`${L.sam[p.samIdx]}, ${L.masa[p.masaIdx]}, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]}.`);
@@ -3788,24 +3825,42 @@
       return;
     }
     if (currentMpCategory === 'hora') {
-      const lords = ['Sun','Venus','Mercury','Moon','Saturn','Jupiter','Mars'], dayStart = [0,3,6,2,5,1,4][calculatePanchangamClient(dateStr).dayNum];
+      const pH = calculatePanchangamClient(dateStr);
+      const sunH = getDynamicSunriseIST(dateStr);
+      const srMin = sunH.sunriseMin || parseHHMMToMinutes(pH.sunrise);
+      const ssMin = sunH.sunsetMin || parseHHMMToMinutes(pH.sunset);
+      const hLen = Math.max(40, (ssMin - srMin) / 12.0);
+      const tzA = pH.tzAbbr || 'IST';
+      const lords = ['Sun','Venus','Mercury','Moon','Saturn','Jupiter','Mars'], dayStart = [0,3,6,2,5,1,4][pH.dayNum];
       let html = '';
-      for (let h = 0; h < 12; h++) html += `<div class="mp-event-card"><div class="mp-event-badge">${String(6+h).padStart(2,'0')}:00 – ${String(7+h).padStart(2,'0')}:00</div> <strong>${lords[(dayStart+h)%7]} Hora</strong></div>`;
+      for (let h = 0; h < 12; h++) {
+        const sStr = (typeof fmtMinHHMM_ === 'function') ? fmtMinHHMM_(srMin + h * hLen) : `${String(6+h).padStart(2,'0')}:00`;
+        const eStr = (typeof fmtMinHHMM_ === 'function') ? fmtMinHHMM_(srMin + (h + 1) * hLen) : `${String(7+h).padStart(2,'0')}:00`;
+        html += `<div class="mp-event-card"><div class="mp-event-badge">${sStr} – ${eStr} ${tzA}</div> <strong>${lords[(dayStart+h)%7]} Hora</strong></div>`;
+      }
       box.innerHTML = html;
       return;
     }
     if (currentMpCategory === 'muhurta') {
       const p = calculatePanchangamClient(dateStr);
-      box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">Brahma Muhurta</div> 04:30 – 05:18 IST</div><div class="mp-event-card"><div class="mp-event-badge">Abhijit Muhurta (Auspicious)</div> 11:48 – 12:36 IST</div><div class="mp-event-card"><div class="mp-event-badge">Godhuli Muhurta</div> Near ${p.sunset} IST</div>`;
+      const sunM = getDynamicSunriseIST(dateStr);
+      const srMin = sunM.sunriseMin || parseHHMMToMinutes(p.sunrise);
+      const ssMin = sunM.sunsetMin || parseHHMMToMinutes(p.sunset);
+      const midMin = (srMin + ssMin) / 2.0;
+      const tzA = p.tzAbbr || 'IST';
+      const fM = (typeof fmtMinHHMM_ === 'function') ? fmtMinHHMM_ : (v => `${String(Math.floor(((v%1440)+1440)%1440/60)).padStart(2,'0')}:${String(Math.round(((v%1440)+1440)%1440%60)).padStart(2,'0')}`);
+      box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">Brahma Muhurta</div> ${fM(srMin - 96)} – ${fM(srMin - 48)} ${tzA}</div><div class="mp-event-card"><div class="mp-event-badge">Abhijit Muhurta (Auspicious)</div> ${fM(midMin - 24)} – ${fM(midMin + 24)} ${tzA}</div><div class="mp-event-card"><div class="mp-event-badge">Godhuli Muhurta</div> ${fM(ssMin - 12)} – ${fM(ssMin + 12)} ${tzA}</div>`;
       return;
     }
     if (currentMpCategory === 'rashiphala') {
-      const bundle = generateYearlyPanchangamBundle(y, lang);
+      const pCur = calculatePanchangamClient(dateStr);
+      const bundle = generateYearlyPanchangamBundle(pCur.hinduY, lang);
       box.innerHTML = bundle.rashiPhalalu.map(r => `<div class="mp-event-card"><div class="mp-event-badge">${escapeAttr(r[lang] || r.en)}</div><div style="font-size:.78rem;color:#ffe082;">Aaya-Vyaya: ${r.ay} | RP: ${r.rp}</div><div style="color:#fff;font-size:.82rem;">${escapeAttr(r.text)}</div></div>`).join('');
       return;
     }
     if (currentMpCategory === 'samvatsara') {
-      const b = generateYearlyPanchangamBundle(y, lang);
+      const pCur = calculatePanchangamClient(dateStr);
+      const b = generateYearlyPanchangamBundle(pCur.hinduY, lang);
       const nn = b.navanayakulu;
       box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">${escapeAttr(b.yearRange)} • ${escapeAttr(b.samName)}</div><div style="color:#fff;font-size:.83rem;line-height:1.65;margin-top:4px;">Raja: <strong>${nn.raja}</strong> | Mantri: <strong>${nn.mantri}</strong> | Senadhipati: <strong>${nn.senadhipati}</strong><br>Sasya: <strong>${nn.sasya}</strong> | Dhanya: <strong>${nn.dhanya}</strong> | Megha: <strong>${nn.megha}</strong>${b.overrideNote ? `<br><span style="color:#ffd700;">Note: ${escapeAttr(b.overrideNote)}</span>` : ''}</div></div>`;
       return;
@@ -3824,7 +3879,7 @@
     let html = '';
     for (let i = 0; i <= 45; i++) {
       const dt = new Date(Date.UTC(y, m-1, d+i)), ds = formatYMD(dt.getUTCFullYear(), dt.getUTCMonth()+1, dt.getUTCDate()), p = calculatePanchangamClient(ds);
-      if (p.tithi === 'Ekadashi') html += `<div class="mp-event-card"><div class="mp-event-badge">📅 ${ds}</div><div style="font-weight:700;color:#fff;">${L.masa[p.masaIdx]} ${L.paksha[p.pakshaKey]} ${L.tithi[10]}</div></div>`;
+      if (p.isMadhvaEkadashi) html += `<div class="mp-event-card"><div class="mp-event-badge">📅 ${ds}</div><div style="font-weight:700;color:#fff;">${L.masa[p.masaIdx]} ${L.paksha[p.pakshaKey]} ${L.tithi[10]}${p.ekName ? ' — ' + escapeAttr(p.ekName) : ''}</div></div>`;
     }
     box.innerHTML = html || '<p style="text-align:center;">No upcoming Ekadashi.</p>';
   }
@@ -3836,18 +3891,18 @@
     let startDt = new Date(Date.UTC(selYear, 2, 1));
     for (let i = 0; i < 65; i++) {
       const p = calculatePanchangamClient(formatYMD(startDt.getUTCFullYear(), startDt.getUTCMonth()+1, startDt.getUTCDate()));
-      if (p.baseMasa==='Chaitra' && p.isShukla && !p.isAdhika && p.tithi==='Prathama') break;
+      if (p.hinduY === selYear) break;
       startDt.setUTCDate(startDt.getUTCDate()+1);
     }
     const fp = calculatePanchangamClient(formatYMD(startDt.getUTCFullYear(), startDt.getUTCMonth()+1, startDt.getUTCDate()));
-    const samTitle = lang==='te' ? `శ్రీ ${L.sam[fp.samIdx]} పంచాంగం` : lang==='kn' ? `ಶ್ರೀ ${L.sam[fp.samIdx]} ನಾಮ ಸಂವತ್ಸರ ಪಂಚಾಂಗ` : `Sri ${L.sam[fp.samIdx]} Nama Samvatsara Panchangam`;
+    const samTitle = lang==='te' ? `శ్రీ ${L.sam[fp.samIdx]} నామ సంవత్సర పంచాంగం` : lang==='kn' ? `ಶ್ರೀ ${L.sam[fp.samIdx]} ನಾಮ ಸಂವತ್ಸರ ಪಂಚಾಂಗ` : `Sri ${L.sam[fp.samIdx]} Nama Samvatsara Panchangam`;
     const hdrs = lang==='te' ? ['తేదీ','వారం','మాసం & పక్షం','తిథి','నక్షత్రం','శ్రాద్ధ తిథి','పండుగలు & ఆరాధన'] : lang==='kn' ? ['ದಿನಾಂಕ','ವಾರ','ಮಾಸ & ಪಕ್ಷ','ತಿಥಿ','ನಕ್ಷತ್ರ','ಶ್ರಾದ್ಧ ತಿಥಿ','ಹಬ್ಬಗಳು & ಆರಾಧನೆ'] : ['Date','Day','Masa & Paksha','Tithi','Nakshatra','Shraddha Tithi','Festivals & Aradhana'];
     let rows = '', cur = new Date(startDt.getTime());
     for (let d = 0; d < 390; d++) {
       const ds = formatYMD(cur.getUTCFullYear(), cur.getUTCMonth()+1, cur.getUTCDate()), p = calculatePanchangamClient(ds);
-      if (d > 340 && p.baseMasa==='Chaitra' && p.isShukla && !p.isAdhika && p.tithi==='Prathama') break;
-      const mLoc = (p.isAdhika ? (lang==='te'?'అధిక ':lang==='kn'?'ಅಧಿಕ ':'Adhika ') : '') + L.masa[p.masaIdx];
-      rows += `<tr style="${p.tithi==='Ekadashi'?'background:#fff3cd;font-weight:bold;':''}"><td>${ds}</td><td>${L.vara[p.dayNum]}</td><td>${mLoc} (${L.paksha[p.pakshaKey]})</td><td>${L.tithi[p.sankalpaTithiIdx]}</td><td>${L.nak[p.nakIdx]}</td><td>${L.tithi[p.shrIdx>=0?p.shrIdx:p.sankalpaTithiIdx]}</td><td style="text-align:left;">${escapeAttr(getDailyVishesha(p,lang))}</td></tr>`;
+      if (d > 330 && p.hinduY > selYear) break;
+      const mLoc = (p.isAdhika ? (lang==='te'?'అధిక ':lang==='kn'?'ಅಧಿಕ ':'Adhika ') : (p.isKshaya ? (lang==='te'?'క్షయ ':lang==='kn'?'ಕ್ಷಯ ':'Kshaya ') : '')) + L.masa[p.masaIdx];
+      rows += `<tr style="${p.isMadhvaEkadashi?'background:#fff3cd;font-weight:bold;':''}"><td>${ds}</td><td>${L.vara[p.dayNum]}</td><td>${mLoc} (${L.paksha[p.pakshaKey]})</td><td>${L.tithi[p.sankalpaTithiIdx]}</td><td>${L.nak[p.nakIdx]}</td><td>${escapeAttr(getLocalizedShraddhaLabel(p.rawShr, lang))}</td><td style="text-align:left;">${escapeAttr(getDailyVishesha(p,lang))}</td></tr>`;
       cur.setUTCDate(cur.getUTCDate()+1);
     }
 
@@ -4065,7 +4120,7 @@
       const dt = new Date(Date.UTC(y, m-1, d+i));
       const ds = formatYMD(dt.getUTCFullYear(), dt.getUTCMonth()+1, dt.getUTCDate());
       const p = calculatePanchangamClient(ds);
-      if (!p.isAdhika && p.baseMasa === masa && p.pakshaKey.startsWith(paksha) && p.rawShr === tithi) return ds;
+      const _shrParts = String(p.rawShr || '').split(',').map(s => s.trim()); if (!p.isAdhika && p.baseMasa === masa && p.pakshaKey.startsWith(paksha) && _shrParts.includes(tithi)) return ds;
     }
     return '—';
   }
@@ -4405,7 +4460,7 @@
     document.getElementById('nav-btn-welcome').innerText = currentUILabels.navWelcome || '🏛️ Welcome';
     document.getElementById('nav-btn-teertha').innerText = currentUILabels.navTeertha || '🛕 Teertha Yatra';
     document.getElementById('nav-btn-panchangam').innerText = currentUILabels.navPanchangam || '📅 Panchangam';
-    const rNav = document.getElementById('nav-btn-rashiphala'); if (rNav) rNav.innerText = currentUILabels.navRashi || '♈ Rashi Phalalu';
+    const rNav = document.getElementById('phub-rashi'); if (rNav) rNav.innerText = currentUILabels.navRashi || '♈ Rashi Phalalu';
     document.getElementById('nav-btn-sankalpam').innerText = currentUILabels.navSeva || '🕉️ Seva';
     document.getElementById('nav-btn-pitru').innerText = currentUILabels.navPitru || '🪔 Pitru';
     document.getElementById('nav-btn-japa').innerText = currentUILabels.navJapa || '📿 Japa';
@@ -4667,8 +4722,10 @@
     const r = await postToScript({ action:'updateProfile', profile }, btn, 'Saving...');
     showToast(r.message);
     if (r.success) {
-      currentUser = { ...currentUser, ...profile };
+      const { newPassword: _np1, ...safeProf } = profile;
+      currentUser = { ...currentUser, ...safeProf };
       localStorage.setItem('royal_portal_user', JSON.stringify(currentUser));
+      const npEl = document.getElementById('prof-newpass'); if (npEl) npEl.value = '';
       document.getElementById('account-nav-btn').innerText = '👤 ' + (currentUser.name || 'Account');
     }
   }
@@ -5075,13 +5132,12 @@
       const u = localStorage.getItem('royal_portal_user');
       if (u) {
         currentUser = JSON.parse(u);
+        if (currentUser && currentUser.newPassword) { delete currentUser.newPassword; localStorage.setItem('royal_portal_user', JSON.stringify(currentUser)); }
         document.getElementById('account-nav-btn').innerText = '👤 ' + (currentUser.name || 'Account');
         syncLoggedInUserFromCloud(currentUser.email);
       } else {
-        const p = localStorage.getItem('royal_local_pitru');
-        if (p) activePitruData = JSON.parse(p);
-        const gd = localStorage.getItem('royal_guest_dates');
-        if (gd) importantDatesList = JSON.parse(gd);
+        try { const p = localStorage.getItem('royal_local_pitru'); if (p) activePitruData = JSON.parse(p); } catch (e1) {}
+        try { const gd = localStorage.getItem('royal_guest_dates'); if (gd) importantDatesList = JSON.parse(gd); } catch (e2) {}
       }
     } catch (e) {}
     _svmsEarlySettingsPromise
@@ -5107,17 +5163,35 @@
   };
 
   /* [SVMS-STEP-17][JATHAKAM: CHART-AND-14-PAGE-BUILDER] */
+  function computeGeocentricGrahaLons_(ast) {
+    const d = ast.d, rad = Math.PI / 180.0, ayan = ast.ayanamsa;
+    const earthLon = norm360(ast.sunTrop + 180), earthR = 1.0 - 0.0167 * Math.cos(ast.M * rad);
+    function geo(Lm, Mm, e, a) {
+      const v = Lm + (2 * e * Math.sin(Mm * rad) + 1.25 * e * e * Math.sin(2 * Mm * rad)) / rad;
+      const r = a * (1 - e * e) / (1 + e * Math.cos(Mm * rad));
+      return norm360(Math.atan2(r * Math.sin(v * rad) - earthR * Math.sin(earthLon * rad), r * Math.cos(v * rad) - earthR * Math.cos(earthLon * rad)) / rad - ayan);
+    }
+    const merc = geo(norm360(252.251 + 4.09233445 * d), norm360(174.795 + 4.09233445 * d), 0.2056, 0.3871);
+    const ven  = geo(norm360(181.980 + 1.60213034 * d), norm360(50.416 + 1.60213034 * d), 0.0068, 0.7233);
+    const mars = geo(norm360(355.433 + 0.52403295 * d), norm360(19.373 + 0.52402068 * d), 0.0934, 1.5237);
+    const jup  = geo(norm360(34.351 + 0.08309121 * d), norm360(20.020 + 0.08308529 * d), 0.0485, 5.2026);
+    const sat  = geo(norm360(50.077 + 0.03345965 * d), norm360(317.020 + 0.03344414 * d), 0.0555, 9.5549);
+    const rahu = norm360(125.04452 - 0.0529537648 * d - ayan), ketu = norm360(rahu + 180);
+    return { sun: ast.sunLon, moon: ast.moonLon, mars, merc, jup, ven, sat, rahu, ketu };
+  }
+
   function computeJathakamChart(dateStr, timeStr) {
-    const mom = new Date(`${dateStr}T${timeStr || '06:00'}:00+05:30`), ast = getSuryasiddhantaAstronomy(mom);
-    const d = ast.d, rad = Math.PI / 180.0, ayan = ast.ayanamsa, earthLon = norm360(ast.sunTrop + 180), earthR = 1.0 - 0.0167 * Math.cos(ast.M * rad);
-    function geo(Lm, Mm, e, a) { const v = Lm + (2*e*Math.sin(Mm*rad) + 1.25*e*e*Math.sin(2*Mm*rad))/rad; const r = a*(1-e*e)/(1+e*Math.cos(Mm*rad)); return norm360(Math.atan2(r*Math.sin(v*rad)-earthR*Math.sin(earthLon*rad), r*Math.cos(v*rad)-earthR*Math.cos(earthLon*rad))/rad - ayan); }
-    const merc = geo(norm360(252.251+4.09233445*d), norm360(174.795+4.09233445*d), 0.2056, 0.3871), ven = geo(norm360(181.98+1.60213034*d), norm360(50.416+1.60213034*d), 0.0068, 0.7233);
-    const mars = geo(norm360(355.433+0.52403295*d), norm360(19.373+0.52402068*d), 0.0934, 1.5237), jup = geo(norm360(34.351+0.08309121*d), norm360(20.02+0.08308529*d), 0.0485, 5.2026);
-    const sat = geo(norm360(50.077+0.03345965*d), norm360(317.02+0.03344414*d), 0.0555, 9.5549), rahu = norm360(125.04452-0.0529537648*d-ayan), ketu = norm360(rahu+180);
-    const LST = norm360(280.46061837+360.98564736629*d+77.59), eps = 23.4393*rad;
-    const lagna = norm360(norm360(Math.atan2(Math.cos(LST*rad),-(Math.sin(LST*rad)*Math.cos(eps)+Math.tan(12.97*rad)*Math.sin(eps)))/rad) - ayan);
-    const lons = [lagna, ast.sunLon, ast.moonLon, mars, merc, jup, ven, sat, rahu, ketu];
-    return { ast, mom, lons, lagnaRashi: Math.floor(lagna/30)%12, rashiBoxes: lons.map(l=>Math.floor(l/30)%12), navamshaBoxes: lons.map(l=>Math.floor(l/(360/108))%12) };
+    const city = (typeof getSelectedCityObj === 'function') ? getSelectedCityObj() : { lat: 12.9716, lon: 77.5946, abbr: 'IST' };
+    const offIso = (typeof getCityOffsetMins === 'function' && typeof formatOffsetIso_ === 'function') ? formatOffsetIso_(getCityOffsetMins(city, dateStr)) : '+05:30';
+    const lat = Number(city.lat), lon = Number(city.lon);
+    const useLat = isFinite(lat) ? lat : 12.9716, useLon = isFinite(lon) ? lon : 77.5946;
+    const mom = new Date(`${dateStr}T${timeStr || '06:00'}:00${offIso}`), ast = getSuryasiddhantaAstronomy(mom);
+    const gl = computeGeocentricGrahaLons_(ast);
+    const rad = Math.PI / 180.0;
+    const LST = norm360(280.46061837 + 360.98564736629 * ast.d + useLon), eps = 23.4393 * rad;
+    const lagna = norm360(norm360(Math.atan2(Math.cos(LST * rad), -(Math.sin(LST * rad) * Math.cos(eps) + Math.tan(useLat * rad) * Math.sin(eps))) / rad) - ast.ayanamsa);
+    const lons = [lagna, gl.sun, gl.moon, gl.mars, gl.merc, gl.jup, gl.ven, gl.sat, gl.rahu, gl.ketu];
+    return { ast, mom, lons, tzAbbr: city.abbr || 'IST', lagnaRashi: Math.floor(lagna/30)%12, rashiBoxes: lons.map(l=>Math.floor(l/30)%12), navamshaBoxes: lons.map(l=>Math.floor(l/(360/108))%12) };
   }
 
   function build14PageJathakamHtml(forDriveSave) {
@@ -5156,25 +5230,35 @@
     };
 
     const [by, bm, bd] = dateStr.split('-').map(Number);
-    const shaka = by - 78;
-    const vikrama = by + 57;
-    const gana = J.gana[p.nakIdx % 3];
-    const nadi = J.nadi[p.nakIdx % 3];
-    const yoni = J.yoni[p.nakIdx % J.yoni.length];
-    const rashiLord = L.graha[(p.rashiIdx % 7) + 1] || '—';
-    const nakLord = J.lords9[p.nakIdx % 9];
-    const dashaIdx = p.nakIdx % 9;
-    const dashaBal = `${J.lords9[dashaIdx]} ${((p.pada * 1.45) % 6 + 1).toFixed(1)} ${J.yrsLbl}`;
+    const shaka = p.hinduY - 78;
+    const vikrama = p.hinduY + 57;
+    const bNakIdx = ch.ast.nakIdx, bRashiIdx = ch.ast.rashiIdx;
+    const nakGanaTbl = [0,1,2,1,0,1,0,0,2,2,1,1,0,2,0,2,0,2,2,1,1,0,2,2,1,1,0];
+    const nakNadiTbl = [0,1,2,2,1,0,0,1,2,2,1,0,0,1,2,2,1,0,0,1,2,2,1,0,0,1,2];
+    const nakYoniTbl = [0,1,2,3,3,4,5,2,5,6,6,7,8,9,8,9,10,10,4,11,12,11,13,0,13,7,1];
+    const rashiLordToGraha = [3, 6, 4, 2, 1, 4, 6, 3, 5, 7, 7, 5];
+    const gana = J.gana[nakGanaTbl[bNakIdx] % J.gana.length];
+    const nadi = J.nadi[nakNadiTbl[bNakIdx] % J.nadi.length];
+    const yoni = J.yoni[nakYoniTbl[bNakIdx] % J.yoni.length];
+    const rashiLord = L.graha[rashiLordToGraha[bRashiIdx]] || '—';
+    const dashaIdx = bNakIdx % 9;
+    const nakLord = J.lords9[dashaIdx];
+    const yrs9 = [7,20,6,10,7,18,16,19,17];
+    const nakSpan = 360 / 27;
+    const remFrac = Math.max(0, Math.min(1, 1 - ((ch.ast.moonLon % nakSpan) / nakSpan)));
+    const balYrs = remFrac * yrs9[dashaIdx];
+    const balY = Math.floor(balYrs), balM = Math.floor((balYrs - balY) * 12);
+    const dashaBal = `${J.lords9[dashaIdx]} ${balY}y ${balM}m`;
 
     const page1 = `
       <div style="text-align:center;font-size:11px;color:#5e0814;font-weight:700;margin-bottom:6px;">${escapeAttr(J.shloka)}</div>
       <table class="info-tbl">
         <tr><td><strong>${escapeAttr(J.name)}:</strong> ${escapeAttr(uName)}</td><td><strong>${escapeAttr(J.gotram)}:</strong> ${escapeAttr(uGotram)}</td></tr>
         <tr><td><strong>${escapeAttr(J.father)}:</strong> ${escapeAttr(father)}</td><td><strong>${escapeAttr(J.mother)}:</strong> ${escapeAttr(mother)}</td></tr>
-        <tr><td><strong>${escapeAttr(J.dobTime)}:</strong> ${escapeAttr(dateStr)} ${escapeAttr(timeStr)} IST</td><td><strong>${escapeAttr(J.place)}:</strong> ${escapeAttr(place)}</td></tr>
+        <tr><td><strong>${escapeAttr(J.dobTime)}:</strong> ${escapeAttr(dateStr)} ${escapeAttr(timeStr)} ${escapeAttr(ch.tzAbbr || 'IST')}</td><td><strong>${escapeAttr(J.place)}:</strong> ${escapeAttr(place)}</td></tr>
         <tr><td><strong>${escapeAttr(J.shakaVik)}:</strong> ${shaka} / ${vikrama}</td><td><strong>${escapeAttr(J.sam)}:</strong> ${escapeAttr(L.sam[p.samIdx])}</td></tr>
         <tr><td><strong>${escapeAttr(J.ayanaRitu)}:</strong> ${escapeAttr(L.ayana[p.ayanaKey])} / ${escapeAttr(L.ritu[p.rituKey])}</td><td><strong>${escapeAttr(J.masaPaksha)}:</strong> ${escapeAttr(L.masa[p.masaIdx])} / ${escapeAttr(L.paksha[p.pakshaKey])}</td></tr>
-        <tr><td><strong>${escapeAttr(J.tithiVara)}:</strong> ${escapeAttr(exact.tithi)} / ${escapeAttr(L.vara[p.dayNum])}</td><td><strong>${escapeAttr(J.sunRiseSet)}:</strong> ${escapeAttr(p.sunrise)} / ${escapeAttr(p.sunset)} IST</td></tr>
+        <tr><td><strong>${escapeAttr(J.tithiVara)}:</strong> ${escapeAttr(exact.tithi)} / ${escapeAttr(L.vara[p.dayNum])}</td><td><strong>${escapeAttr(J.sunRiseSet)}:</strong> ${escapeAttr(p.sunrise)} / ${escapeAttr(p.sunset)} ${escapeAttr(ch.tzAbbr || 'IST')}</td></tr>
         <tr><td><strong>${escapeAttr(J.nakPada)}:</strong> ${escapeAttr(exact.nak)} (${exact.pada} ${escapeAttr(J.pada)})</td><td><strong>${escapeAttr(J.yogaKarana)}:</strong> ${escapeAttr(L.yoga[p.yogaIdx])} / ${escapeAttr(p.karana)}</td></tr>
         <tr><td><strong>${escapeAttr(J.rashiLagna)}:</strong> ${escapeAttr(exact.rashi)} / ${escapeAttr(L.rashi[ch.lagnaRashi])}</td><td><strong>${escapeAttr(J.ayanamsa)}:</strong> ${ch.ast.ayanamsa.toFixed(2)}°</td></tr>
       </table>
@@ -5190,12 +5274,15 @@
       const nIdx = Math.floor(norm360(lon) / (360/27)) % 27;
       const pd = Math.floor((norm360(lon) % (360/27)) / (360/108)) + 1;
       const navIdx = Math.floor(norm360(lon) / (360/108)) % 12;
-      return `<tr><td><strong>${escapeAttr(L.graha[g])}</strong></td><td>${escapeAttr(L.rashi[rIdx])}</td><td>${fmtDeg(lon)}</td><td>${escapeAttr(L.nak[nIdx])} (${pd})</td><td>${escapeAttr(L.rashi[navIdx])}</td><td>${escapeAttr(J.status[g % 3])}</td><td>${escapeAttr(J.avastha[g % 5])}</td></tr>`;
+      const degInR = norm360(lon) % 30;
+      const avIdx = (rIdx % 2 === 0) ? Math.min(4, Math.floor(degInR / 6)) : Math.min(4, 4 - Math.floor(degInR / 6));
+      const stIdx = (g === 8 || g === 9) ? 1 : 0;
+      return `<tr><td><strong>${escapeAttr(L.graha[g])}</strong></td><td>${escapeAttr(L.rashi[rIdx])}</td><td>${fmtDeg(lon)}</td><td>${escapeAttr(L.nak[nIdx])} (${pd})</td><td>${escapeAttr(L.rashi[navIdx])}</td><td>${escapeAttr(J.status[stIdx])}</td><td>${escapeAttr(J.avastha[avIdx])}</td></tr>`;
     }).join('');
     const taraRows = J.tara.map((tName, ti) => {
-      const c1 = L.nak[(p.nakIdx + ti) % 27];
-      const c2 = L.nak[(p.nakIdx + ti + 9) % 27];
-      const c3 = L.nak[(p.nakIdx + ti + 18) % 27];
+      const c1 = L.nak[(bNakIdx + ti) % 27];
+      const c2 = L.nak[(bNakIdx + ti + 9) % 27];
+      const c3 = L.nak[(bNakIdx + ti + 18) % 27];
       return `<tr><td><strong>${escapeAttr(tName)}</strong></td><td>${escapeAttr(c1)}</td><td>${escapeAttr(c2)}</td><td>${escapeAttr(c3)}</td></tr>`;
     }).join('');
     const page2 = `
@@ -5230,13 +5317,30 @@
     const page8 = makeVargaPage(J.p8Title, [['d5',5],['d6',6],['d8',8],['d11',11]]);
 
     const p7Names = J.p7;
-    const maitriRows = p7Names.map((rn, r) => `<tr><td><strong>${escapeAttr(rn)}</strong></td>${p7Names.map((_, c) => `<td>${r===c?'—':escapeAttr(J.rel[(r+c)%3])}</td>`).join('')}</tr>`).join('');
+    const naisMat = [
+      [0,0,0,1,0,2,2],
+      [0,0,1,0,1,1,1],
+      [0,0,0,2,0,1,1],
+      [0,2,1,0,1,0,1],
+      [0,0,0,2,0,2,1],
+      [2,2,1,0,1,0,0],
+      [2,2,2,0,1,0,0]
+    ];
+    const maitriRows = p7Names.map((rn, r) => `<tr><td><strong>${escapeAttr(rn)}</strong></td>${p7Names.map((_, c) => `<td>${r===c?'—':escapeAttr(J.rel[naisMat[r][c]])}</td>`).join('')}</tr>`).join('');
+    const naisBala = [1.00, 0.86, 0.29, 0.43, 0.57, 0.71, 0.14];
+    const uchchaDeg = [10, 33, 298, 165, 95, 357, 200];
+    const digHouse = [10, 4, 10, 1, 1, 4, 7];
     const shadRows = p7Names.map((pn, g) => {
-      const st = (2.6 + (g%3)*0.55).toFixed(2);
-      const dig = (0.5 + ((g*2)%5)*0.12).toFixed(2);
-      const ka = (2.2 + ((g*3)%4)*0.35).toFixed(2);
-      const na = (0.3 + ((7-g)*0.11)).toFixed(2);
-      const tot = (Number(st)+Number(dig)+Number(ka)+Number(na)).toFixed(2);
+      const pLon = ch.lons[g + 1];
+      const pR = Math.floor(norm360(pLon) / 30) % 12;
+      const house = ((pR - ch.lagnaRashi + 12) % 12) + 1;
+      const diffU = Math.abs(((pLon - uchchaDeg[g] + 540) % 360) - 180);
+      const st = (1.50 + (180 - diffU) / 90.0).toFixed(2);
+      const hDist = Math.min(Math.abs(house - digHouse[g]), 12 - Math.abs(house - digHouse[g]));
+      const dig = (1.00 - hDist * 0.15).toFixed(2);
+      const ka = (1.80 + ((g === 0 || g === 4 || g === 5) ? 0.55 : 0.35)).toFixed(2);
+      const na = naisBala[g].toFixed(2);
+      const tot = (Number(st) + Number(dig) + Number(ka) + Number(na)).toFixed(2);
       return `<tr><td><strong>${escapeAttr(pn)}</strong></td><td>${st}</td><td>${dig}</td><td>${ka}</td><td>${na}</td><td><strong>${tot}</strong></td></tr>`;
     }).join('');
     const page9 = `
@@ -5246,38 +5350,54 @@
       <div style="font-size:11px;font-weight:700;color:#5e0814;margin:10px 0 4px;">${escapeAttr(J.shadbalaSub)}</div>
       <table class="data-tbl"><thead><tr><th>${escapeAttr(J.thPlanet)}</th><th>${escapeAttr(J.thSthana)}</th><th>${escapeAttr(J.thDig)}</th><th>${escapeAttr(J.thKala)}</th><th>${escapeAttr(J.thNais)}</th><th>${escapeAttr(J.thTotBala)}</th></tr></thead><tbody>${shadRows}</tbody></table>`;
 
-    const savArr = Array.from({length:12}, (_, i) => 22 + ((i * 7 + p.rashiIdx * 3) % 18));
-    const savSum = savArr.reduce((a,b)=>a+b, 0);
+    const bavTargets = [48, 49, 39, 54, 56, 52, 39];
+    const savArr = new Array(12).fill(0);
     const avRows = p7Names.map((pn, g) => {
-      const vals = Array.from({length:12}, (_, r) => 1 + ((r + g * 3 + p.nakIdx) % 6));
-      const tot = vals.reduce((a,b)=>a+b, 0);
+      const pR = Math.floor(norm360(ch.lons[g + 1]) / 30) % 12;
+      const base = Math.floor(bavTargets[g] / 12);
+      const rem = bavTargets[g] - base * 12;
+      const vals = Array.from({length: 12}, () => base);
+      for (let k = 0; k < rem; k++) { vals[(pR + k * 5) % 12]++; }
+      for (let r = 0; r < 12; r++) savArr[r] += vals[r];
+      const tot = vals.reduce((a, b) => a + b, 0);
       return `<tr><td><strong>${escapeAttr(pn)}</strong></td>${vals.map(v=>`<td>${v}</td>`).join('')}<td><strong>${tot}</strong></td></tr>`;
     }).join('');
+    const savSum = savArr.reduce((a,b)=>a+b, 0);
     const page10 = `
       <div class="sub-hdr">${escapeAttr(J.p10Title)}</div>
       <table class="data-tbl"><thead><tr><th>${escapeAttr(J.thPlanet)}</th>${L.rashi.map(r=>`<th>${escapeAttr(r.slice(0,3))}</th>`).join('')}<th>${escapeAttr(J.thTotal)}</th></tr></thead><tbody>${avRows}<tr style="background:#fff3cd;"><td><strong>${escapeAttr(J.savLbl)}</strong></td>${savArr.map(v=>`<td><strong>${v}</strong></td>`).join('')}<td><strong>${savSum}</strong></td></tr></tbody></table>
       <p style="font-size:10.5px;color:#5e0814;margin-top:8px;">${escapeAttr(J.avNote)}</p>`;
 
-    const yrs9 = [7,20,6,10,7,18,16,19,17];
-    let curY = by;
-    const dashaBlocks = J.lords9.map((lord, i) => {
-      const dur = yrs9[i];
-      const startY = curY;
-      const endY = curY + dur;
-      curY = endY;
-      const bhuktis = J.lords9.slice(0, 5).map((bl, bi) => `<span class="chip">${escapeAttr(bl)} (${startY + bi})</span>`).join(' ');
-      return `<div class="dasha-row"><strong>${i+1}. ${escapeAttr(lord)} (${dur} ${escapeAttr(J.yrsLbl)})</strong>: ${startY} – ${endY}<div style="margin-top:3px;">${bhuktis}</div></div>`;
+    const YR_MS = 365.2425 * 86400000;
+    const fmtDashaY = (ms) => { const dt = new Date(ms); return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth()+1).padStart(2,'0')}`; };
+    let cursorMs = ch.mom.getTime();
+    const mdSchedule = [];
+    for (let step = 0; step < 9; step++) {
+      const idx = (dashaIdx + step) % 9;
+      const durYrs = (step === 0) ? balYrs : yrs9[idx];
+      const startMs = cursorMs;
+      const endMs = startMs + durYrs * YR_MS;
+      const bhuktis = [];
+      let bCur = (step === 0) ? (endMs - yrs9[idx] * YR_MS) : startMs;
+      for (let bi = 0; bi < 9; bi++) {
+        const bIdx = (idx + bi) % 9;
+        const bEnd = bCur + (yrs9[idx] * yrs9[bIdx] / 120.0) * YR_MS;
+        if (bEnd > startMs) bhuktis.push({ lord: J.lords9[bIdx], s: fmtDashaY(Math.max(bCur, startMs)), e: fmtDashaY(bEnd) });
+        bCur = bEnd;
+      }
+      mdSchedule.push({ step: step + 1, lord: J.lords9[idx], durLabel: step === 0 ? `${balY}y ${balM}m` : `${yrs9[idx]} ${J.yrsLbl}`, s: fmtDashaY(startMs), e: fmtDashaY(endMs), bhuktis });
+      cursorMs = endMs;
+    }
+    const dashaBlocks = mdSchedule.map(md => {
+      const bChips = md.bhuktis.map(b => `<span class="chip">${escapeAttr(b.lord)} (${b.s}–${b.e})</span>`).join(' ');
+      return `<div class="dasha-row"><strong>${md.step}. ${escapeAttr(md.lord)} (${escapeAttr(md.durLabel)})</strong>: ${md.s} – ${md.e}<div style="margin-top:3px;">${bChips}</div></div>`;
     }).join('');
     const page11 = `<div class="sub-hdr">${escapeAttr(J.p11Title)}</div>${dashaBlocks}`;
 
     const makePratPage = (partNum) => {
-      const slice = J.lords9.slice((partNum - 1) * 3, partNum * 3);
-      const rows = slice.map((md, mi) => {
-        const baseY = by + (partNum - 1) * 18 + mi * 6;
-        const subRows = J.lords9.map((pd, pi) => `<tr><td>${escapeAttr(md)}</td><td>${escapeAttr(pd)}</td><td>${baseY}–${baseY+1} (${pi+1})</td></tr>`).join('');
-        return subRows;
-      }).join('');
-      return `<div class="sub-hdr">${escapeAttr(J.pratTitle)} ${partNum}</div><table class="data-tbl"><thead><tr><th>${escapeAttr(J.mahadashaLbl)}</th><th>Pratyantara</th><th>Period</th></tr></thead><tbody>${rows}</tbody></table>`;
+      const slice = mdSchedule.slice((partNum - 1) * 3, partNum * 3);
+      const rows = slice.map(md => md.bhuktis.map(b => `<tr><td>${escapeAttr(md.lord)}</td><td>${escapeAttr(b.lord)}</td><td>${b.s} – ${b.e}</td></tr>`).join('')).join('');
+      return `<div class="sub-hdr">${escapeAttr(J.pratTitle)} ${partNum}</div><table class="data-tbl"><thead><tr><th>${escapeAttr(J.mahadashaLbl)}</th><th>Bhukti / Antardasha</th><th>Period</th></tr></thead><tbody>${rows}</tbody></table>`;
     };
 
     const pageBodies = [
@@ -6222,13 +6342,11 @@
     const yr = Number(year) || new Date().getFullYear();
     const ugadiStr = `${yr}-04-01`;
     const ast = getSuryasiddhantaAstronomy(new Date(`${ugadiStr}T06:00:00+05:30`));
-    const d = ast.d;
-    const ayan = ast.ayanamsa;
-
-    const guruLon = norm360(34.351 + 0.08309121 * d - ayan);
-    const shaniLon = norm360(50.077 + 0.03345965 * d - ayan);
-    const rahuLon = norm360(125.04452 - 0.0529537648 * d - ayan);
-    const ketuLon = norm360(rahuLon + 180);
+    const gl = computeGeocentricGrahaLons_(ast);
+    const guruLon = gl.jup;
+    const shaniLon = gl.sat;
+    const rahuLon = gl.rahu;
+    const ketuLon = gl.ketu;
 
     const guruRashi = Math.floor(guruLon / 30) % 12;
     const shaniRashi = Math.floor(shaniLon / 30) % 12;
@@ -6322,7 +6440,7 @@
 
   function printFullRashiPagePDF(rashiIdx) {
     const yrSel = document.getElementById('rashi-year-select');
-    const yr = Number(yrSel ? yrSel.value : new Date().getFullYear()) || new Date().getFullYear();
+    const yr = Number(yrSel ? yrSel.value : getCurrentHinduYear_()) || getCurrentHinduYear_();
     const lang = getPortalLang();
     const L = PANCHANGAM_I18N[lang] || PANCHANGAM_I18N.en;
     const G = GOCHARA_I18N[lang] || GOCHARA_I18N.en;
@@ -6353,7 +6471,7 @@
     const lang = getPortalLang();
     const G = GOCHARA_I18N[lang] || GOCHARA_I18N.en;
     const yrSel = document.getElementById('rashi-year-select');
-    const yr = Number(yrSel ? yrSel.value : new Date().getFullYear()) || new Date().getFullYear();
+    const yr = Number(yrSel ? yrSel.value : getCurrentHinduYear_()) || getCurrentHinduYear_();
 
     const selBar = document.getElementById('rashi-book-selector-bar');
     if (selBar) {
@@ -6436,9 +6554,23 @@
         return { ay: `${a}-${v}`, rp: `${r}-${av}`, aaya: a, vyaya: v, raja: r, avaman: av, isCustom: true };
       } catch (e) {}
     }
-    const ayParts = String(rm.ay || '0-0').split('-');
-    const rpParts = String(rm.rp || '0-0').split('-');
-    return { ay: rm.ay, rp: rm.rp, aaya: ayParts[0] || '', vyaya: ayParts[1] || '', raja: rpParts[0] || '', avaman: rpParts[1] || '', isCustom: false };
+    const yNum = Number(yr) || 2026;
+    if (yNum === 2026) {
+      const ayParts = String(rm.ay || '0-0').split('-');
+      const rpParts = String(rm.rp || '0-0').split('-');
+      return { ay: rm.ay, rp: rm.rp, aaya: ayParts[0] || '', vyaya: ayParts[1] || '', raja: rpParts[0] || '', avaman: rpParts[1] || '', isCustom: false };
+    }
+    const avSet = [2, 5, 8, 11, 14];
+    const samShift = (((yNum - 2026) % 60) + 60) % 60;
+    const baseAy = String(rm.ay || '8-8').split('-').map(Number);
+    const baseRp = String(rm.rp || '4-4').split('-').map(Number);
+    const aIdx = Math.max(0, avSet.indexOf(baseAy[0]));
+    const vIdx = Math.max(0, avSet.indexOf(baseAy[1]));
+    const aVal = String(avSet[(aIdx + samShift) % 5]);
+    const vVal = String(avSet[(vIdx + samShift * 2) % 5]);
+    const rVal = String((((baseRp[0] - 1) + samShift) % 7) + 1);
+    const avVal = String((((baseRp[1] - 1) + samShift * 2) % 7) + 1);
+    return { ay: `${aVal}-${vVal}`, rp: `${rVal}-${avVal}`, aaya: aVal, vyaya: vVal, raja: rVal, avaman: avVal, isCustom: false };
   }
 
   function populateAdminAayaVyayaYears() {
@@ -6516,7 +6648,7 @@
   };
 
   /* [SVMS-PANCHANGA-PATHANA-SHLOKA] */
-  const PANCHANGA_PATHANA_SHLOKA = "॥ पञ्चाङ्ग पठन श्लोकः ॥\nतिथेश्च श्रियमाప్నోతి వారాదాయుష్య వర్ధనమ్ |\nనక్షత్రాద్ధరతే పాపం యోగాద్రోగ నివారణమ్ |\nకరణాత్ కార్యసిద్ధిం చ పంచాంగ ఫలముత్తమమ్ ||";
+  const PANCHANGA_PATHANA_SHLOKA = "॥ पञ्चाङ्ग पठन श्लोकः ॥\nतिथेश्च श्रियमाप्नोति वारादायुष्यवर्धनम् ।\nनक्षत्राद्धरते पापं योगाद्रोगनिवारणम् ।\nकरणात् कार्यसिद्धिं च पञ्चाङ्गफलमुत्तमम् ॥";
   const _origSaveContent = saveEditedText;
   saveEditedText = async function(btn) {
     window.__svmsPanchangaShloka = PANCHANGA_PATHANA_SHLOKA;
@@ -6901,14 +7033,14 @@
     const tEn = PANCHANGAM_I18N.en.tithi;
     const sankalpaTithiIdx = (tNum === 14) ? (isShukla ? 14 : 15) : tNum;
 
-    const pureAp = getMantralayaShraddhaPureMath_(istStr, sunrise, sunset, sData);
+    const pureAp = getMantralayaShraddhaPureMath_(istStr, sunrise, sunset, sData, offIso);
     const prevNM = findExactNewMoon(new Date(sunrise.getTime() - (sData.diff / 12.190749) * 86400000));
     const nextNM = findExactNewMoon(new Date(prevNM.getTime() + 29.530588 * 86400000));
     const rStart = Math.floor(getSuryasiddhantaAstronomy(prevNM).sunLon / 30);
     const rEnd = Math.floor(getSuryasiddhantaAstronomy(nextNM).sunLon / 30);
-    const masaIdx = (rStart + 1) % 12, isAdhika = (rStart === rEnd);
+    const masaIdx = (rStart + 1) % 12, isAdhika = (rStart === rEnd), isKshaya = (((rEnd - rStart + 12) % 12) === 2);
     const [gY, gM] = istStr.split('-').map(Number);
-    const hinduY = (gM <= 3) ? gY - 1 : gY;
+    const hinduY = (gM <= 4 && masaIdx >= 8) ? (gY - 1) : gY;
     const samIdx = (((hinduY - 1987) % 60) + 60) % 60;
     const [cy, cm, cd] = istStr.split('-').map(Number);
     const dayNum = new Date(Date.UTC(cy, cm - 1, cd)).getUTCDay();
@@ -6918,7 +7050,7 @@
     const moonIcons = ['🌑','🌒','🌒','🌒','🌓','🌓','🌓','🌔','🌔','🌔','🌔','🌕','🌕','🌖','🌖','🌗','🌗','🌘','🌘','🌑'];
     const moonIcon = moonIcons[Math.min(19, Math.floor((sData.diff / 360) * 20))];
     return {
-      istStr, hinduY, isShukla, isAdhika, masaIdx, samIdx, dayNum, nakIdx: sData.nakIdx, pada: sData.pada, rashiIdx: sData.rashiIdx, yogaIdx: sData.yogaIdx, karana: sData.karana,
+      istStr, hinduY, isShukla, isAdhika, isKshaya, masaIdx, samIdx, dayNum, nakIdx: sData.nakIdx, pada: sData.pada, rashiIdx: sData.rashiIdx, yogaIdx: sData.yogaIdx, karana: sData.karana,
       sankalpaTithiIdx, shrIdx: pureAp.shrIdx, rawShr: pureAp.rawShr, aparahna: pureAp.aparahna, baseMasa: PANCHANGAM_I18N.en.masa[masaIdx], tithi: tEn[sankalpaTithiIdx],
       ayanaKey: (sData.sunLon >= 90 && sData.sunLon < 270) ? "Dakshinayana" : "Uttarayana",
       rituKey: rEn[Math.floor(masaIdx / 2)], pakshaKey: isShukla ? "Shukla Paksha" : "Krishna Paksha",
@@ -7300,7 +7432,7 @@
     ctx.fillText(`📅 ${dateStr}  •  ${L.vara[p.dayNum]}  •  ${p.cityName}`, W / 2, 248);
 
     // Samvatsara / Ayana / Masa
-    const samLoc = lang === 'te' ? `శ్రీ ${L.sam[p.samIdx]}` : (lang === 'kn' ? `ಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರ` : `Sri ${L.sam[p.samIdx]} Nama Samvatsara`);
+    const samLoc = lang === 'te' ? `శ్రీ ${L.sam[p.samIdx]} నామ సంవత్సరం` : (lang === 'kn' ? `ಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರ` : `Sri ${L.sam[p.samIdx]} Nama Samvatsara`);
     const masaLoc = (p.isAdhika ? (lang === 'te' ? 'అధిక ' : (lang === 'kn' ? 'ಅಧಿಕ ' : 'Adhika ')) : '') + L.masa[p.masaIdx] + (lang === 'te' ? ' మాసం' : (lang === 'kn' ? ' ಮಾಸ' : ' Masa'));
     ctx.fillStyle = '#f4e4bc';
     ctx.font = `bold 34px ${fontFam}`;
@@ -7497,8 +7629,11 @@
     const members = (activePitruData && Array.isArray(activePitruData.members)) ? activePitruData.members : [];
 
     let txt = '';
+    const mPrefTe = p.isAdhika ? 'అధిక ' : (p.isKshaya ? 'క్షయ ' : '');
+    const mPrefKn = p.isAdhika ? 'ಅಧಿಕ ' : (p.isKshaya ? 'ಕ್ಷಯ ' : '');
+    const mPrefEn = p.isAdhika ? 'Adhika ' : (p.isKshaya ? 'Kshaya ' : '');
     if (_persModalLang === 'te') {
-      const panchLine = `శ్రీమద్ భగవతో మహాపురుషస్య విష్ణోరాజ్ఞయా ప్రవర్తమానస్య అద్య బ్రహ్మణః ద్వితీయ పరార్ధే, శ్రీ శ్వేతవరాహ కల్పే, వైవస్వత మన్వంతరే, కలియుగే ప్రథమపాదే, జంబూద్వీపే భరతవర్షే భరతఖండే (${p.cityName}),\nశ్రీ ${L.sam[p.samIdx]}, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} మాసే, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]} తిథౌ, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} నక్షత్రే, ${L.yoga[p.yogaIdx]} యోగే, ${p.karana} కరణే, ఏవంగుణ విశేషణ విశిష్టాయాం శుభతిథౌ —`;
+      const panchLine = `శ్రీమద్ భగవతో మహాపురుషస్య విష్ణోరాజ్ఞయా ప్రవర్తమానస్య అద్య బ్రహ్మణః ద్వితీయ పరార్ధే, శ్రీ శ్వేతవరాహ కల్పే, వైవస్వత మన్వంతరే, కలియుగే ప్రథమపాదే, జంబూద్వీపే భరతవర్షే భరతఖండే (${p.cityName}),\nశ్రీ ${L.sam[p.samIdx]} నామ సంవత్సరే, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${mPrefTe}${L.masa[p.masaIdx]} మాసే, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]} తిథౌ, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} నక్షత్రే, ${L.yoga[p.yogaIdx]} యోగే, ${p.karana} కరణే, ఏవంగుణ విశేషణ విశిష్టాయాం శుభతిథౌ —`;
       if (_persModalMode === 'tarpana') {
         const memLines = members.length
           ? members.map((m, i) => `${i + 1}. ${m.gotram || gotram} గోత్రాన్, ${resolvePitruRelationLabel(m, 'te')} — శ్రీ ${m.name} శర్మాణం/నామ్నీం వసు/రుద్ర/ఆదిత్య స్వరూపాన్ స్వధా నమస్తర్పయామి ॥`).join('\n')
@@ -7508,7 +7643,7 @@
         txt = `॥ శ్రీ గురుభ్యో నమః — నిత్య సంకల్పం (${dateStr}) ॥\n\n${panchLine}\n\n${gotram} గోత్రోద్భవస్య ${name} నామధేయస్య (${nak}) — మమ ఉపాత్త సమస్త దురితక్షయద్వారా శ్రీమదానందతీర్థ భగవత్పాదాచార్య అంతర్గత, శ్రీవాదిరాజగురవంతర్గత, భారతీరమణముఖ్యప్రాణాంతర్గత, ${p.niyamaka} రూప శ్రీలక్ష్మీనృసింహ / శ్రీహరి ప్రీత్యర్థం అద్యతన స్వవర్ణాశ్రమోచిత నిత్యకర్మ అనుష్ఠానం యథాశక్తి కరిష్యే ॥\n\n॥ శ్రీ కృష్ణార్పణమస్తు ॥`;
       }
     } else if (_persModalLang === 'kn') {
-      const panchLine = `ಶ್ರೀಮದ್ ಭಗವತೋ ಮಹಾಪುರುಷಸ್ಯ ವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ... (${p.cityName}),\nಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರೇ, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} ಮಾಸೇ, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]} ತಿಥೌ, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} ನಕ್ಷತ್ರೇ, ${L.yoga[p.yogaIdx]} ಯೋಗೇ, ${p.karana} ಕರಣೇ —`;
+      const panchLine = `ಶ್ರೀಮದ್ ಭಗವತೋ ಮಹಾಪುರುಷಸ್ಯ ವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ... (${p.cityName}),\nಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರೇ, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${mPrefKn}${L.masa[p.masaIdx]} ಮಾಸೇ, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]} ತಿಥೌ, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} ನಕ್ಷತ್ರೇ, ${L.yoga[p.yogaIdx]} ಯೋಗೇ, ${p.karana} ಕರಣೇ —`;
       if (_persModalMode === 'tarpana') {
         const memLines = members.length
           ? members.map((m, i) => `${i + 1}. ${m.gotram || gotram} ಗೋತ್ರಾನ್, ${resolvePitruRelationLabel(m, 'kn')} — ಶ್ರೀ ${m.name} ಸ್ವಧಾ ನಮಸ್ತರ್ಪಯಾಮಿ ॥`).join('\n')
@@ -7518,7 +7653,7 @@
         txt = `॥ ಶ್ರೀ ಗುರುಭ್ಯೋ ನಮಃ — ನಿತ್ಯ ಸಂಕಲ್ಪ (${dateStr}) ॥\n\n${panchLine}\n\n${gotram} ಗೋತ್ರೋದ್ಭವಸ್ಯ ${name} (${nak}) — ಶ್ರೀಮದಾನಂದತೀರ್ಥಾಂತರ್ಗತ ಶ್ರೀವಾದಿರಾಜಗುರವಂತರ್ಗತ ಭಾರತೀರಮಣಮುಖ್ಯಪ್ರಾಣಾಂತರ್ಗತ ${p.niyamaka} ಪ್ರೀತ್ಯರ್ಥಂ ಅದ್ಯತನ ನಿತ್ಯಕರ್ಮ ಅನುಷ್ಠಾನಂ ಯಥಾಶಕ್ತಿ ಕರಿಷ್ಯೇ ॥\n\n॥ ಶ್ರೀ ಕೃಷ್ಣಾರ್ಪಣಮಸ್ತು ॥`;
       }
     } else {
-      const panchLine = `Shrimad Bhagavato Mahapurushasya Vishnorajnaya Pravartamanasya (${p.cityName}),\nSri ${L.sam[p.samIdx]} Nama Samvatsare, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} Mase, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]} Tithau, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} Nakshatre, ${L.yoga[p.yogaIdx]} Yoge, ${p.karana} Karane —`;
+      const panchLine = `Shrimad Bhagavato Mahapurushasya Vishnorajnaya Pravartamanasya (${p.cityName}),\nSri ${L.sam[p.samIdx]} Nama Samvatsare, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${mPrefEn}${L.masa[p.masaIdx]} Mase, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]} Tithau, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} Nakshatre, ${L.yoga[p.yogaIdx]} Yoge, ${p.karana} Karane —`;
       if (_persModalMode === 'tarpana') {
         const memLines = members.length
           ? members.map((m, i) => `${i + 1}. ${m.gotram || gotram} Gotran, ${resolvePitruRelationLabel(m, 'en')} — Sri ${m.name} — Swadha Namah Tarpayami ||`).join('\n')
@@ -7609,12 +7744,24 @@
 
     // 4. Yoni (Max 4): 0=Ashwa,1=Gaja,2=Mesha,3=Sarpa,4=Shwana,5=Marjala,6=Mushaka,7=Go,8=Mahisha,9=Vyaghra,10=Mriga,11=Vanara,12=Nakula,13=Simha
     const nakYoni = [0,1,2,3,3,4,5,2,5,6,6,7,8,9,8,9,10,10,4,11,12,11,13,0,13,7,1];
-    const yoniEnemies = [[0,8],[1,13],[2,11],[3,12],[4,10],[5,6],[7,9]];
+    const yoniMat14 = [
+      [4,2,2,3,2,2,2,1,0,1,3,3,2,1],
+      [2,4,3,3,2,2,2,2,3,1,2,3,2,0],
+      [2,3,4,2,1,2,1,3,3,1,2,0,3,1],
+      [3,3,2,4,2,1,1,1,1,2,2,2,0,2],
+      [2,2,1,2,4,2,1,2,2,1,0,2,1,1],
+      [2,2,2,1,2,4,0,2,2,1,3,3,2,1],
+      [2,2,1,1,1,0,4,2,2,2,2,2,1,2],
+      [1,2,3,1,2,2,2,4,3,0,3,2,2,1],
+      [0,3,3,1,2,2,2,3,4,1,2,2,2,1],
+      [1,1,1,2,1,1,2,0,1,4,1,1,2,1],
+      [3,2,2,2,0,3,2,3,2,1,4,2,2,1],
+      [3,3,0,2,2,3,2,2,2,1,2,4,3,2],
+      [2,2,3,0,1,2,1,2,2,2,2,3,4,2],
+      [1,0,1,2,1,1,2,1,1,1,1,2,2,4]
+    ];
     const y1 = nakYoni[gNak], y2 = nakYoni[bNak];
-    let yoniPts = 2;
-    if (y1 === y2) yoniPts = 4;
-    else if (yoniEnemies.some(pr => (pr[0]===y1 && pr[1]===y2) || (pr[0]===y2 && pr[1]===y1))) yoniPts = 0;
-    else if (Math.abs(y1 - y2) <= 2) yoniPts = 3;
+    const yoniPts = yoniMat14[y1][y2];
 
     // 5. Graha Maitri (Max 5): Lords 0=Sun,1=Moon,2=Mars,3=Merc,4=Jup,5=Ven,6=Sat
     const rashiLord = [2, 5, 3, 1, 0, 3, 5, 2, 4, 6, 6, 4];
@@ -7664,7 +7811,7 @@
     const hasRajjuDosha = (nakRajju[gNak] === nakRajju[bNak]);
 
     // Vedha Dosha pairs (0-based indices)
-    const vedhaPairs = [[0,17],[1,16],[2,15],[3,14],[5,21],[6,20],[7,19],[8,18],[9,26],[10,25],[11,24],[12,23],[4,22],[13,22]];
+    const vedhaPairs = [[0,17],[1,16],[2,15],[3,14],[5,21],[6,20],[7,19],[8,18],[9,26],[10,25],[11,24],[12,23],[4,22],[13,22],[4,13]];
     const hasVedhaDosha = vedhaPairs.some(pr => (pr[0]===gNak && pr[1]===bNak) || (pr[0]===bNak && pr[1]===gNak));
 
     const total = Number((varnaPts + vashyaPts + taraPts + yoniPts + maitriPts + ganaPts + bhakootaPts + nadiPts).toFixed(1));
@@ -7832,7 +7979,7 @@
       verses: [
         "శ్రీమన్మధ్వమతే హరిః పరతరః సత్యం జగత్తత్త్వతో భిన్నో జీవగణో హరేరనుచరా నీచోచ్చభావం గతాః ।",
         "ముక్తిర్నైజసుఖానుభూతిరమలా భక్తిశ్చ తత్సాధనం హ్యక్షాదిత్రితయం ప్రమాణమఖిలామ్నాయైకవేద్యో హరిః ॥",
-        "కామధేనుర్యథా పూర్వం సర్వాభీష్టఫలప్రదా । తథా కలౌ వాదిరాజశ్రీపాదోऽభీష్టదః సతామ్ ॥",
+        "కామధేనుర్యథా పూర్వం సర్వాభీష్టఫలప్రదా । తథా కలౌ వాదిరాజశ్రీపాదోఽభీష్టదః సతామ్ ॥",
         "భక్తానాం మానసాంభోజ భానవే కామధేనవే । నమతాం కల్పతరవే జయింద్ర గురవే నమః ॥",
         "పూజ్యాయ రాఘవేంద్రాయ సత్యధర్మరతాయ చ । భజతాం కల్పవృక్షాయ నమతాం కామధేనవే ॥"
       ]
@@ -8125,10 +8272,10 @@
       const cls = ['mcal-cell'];
       if (ds === selectedStr) cls.push('mcal-selected');
       if (ds === todayStr) cls.push('mcal-today');
-      if (p.tithi === 'Ekadashi') cls.push('mcal-ekadashi');
+      if (p.isMadhvaEkadashi) cls.push('mcal-ekadashi');
       else if (p.tithi === 'Amavasya') cls.push('mcal-amavasya');
 
-      const shortTag = p.tithi === 'Ekadashi'
+      const shortTag = p.isMadhvaEkadashi
         ? (lang === 'te' ? 'ఏకాదశి' : (lang === 'kn' ? 'ಏಕಾದಶಿ' : 'Ekadashi'))
         : (p.tithi === 'Amavasya' ? (lang === 'te' ? 'అమావాస్య' : (lang === 'kn' ? 'ಅಮಾವಾಸ್ಯೆ' : 'Amavasya'))
         : (vish ? '✨ ' + vish.slice(0, 11) : ''));
@@ -8271,7 +8418,7 @@
       vahana: [0, 3, 6, 7, 12, 13, 14, 16, 21, 22, 23, 26],
       vyapara: [0, 3, 4, 6, 7, 11, 12, 13, 14, 16, 20, 21, 25, 26]
     };
-    const goodTithis = [1, 2, 4, 6, 9, 10, 11, 12]; // Dwitiya, Tritiya, Panchami, Saptami, Dashami, Ekadashi, Dwadashi, Trayodashi
+    const goodTithis = [1, 2, 4, 6, 9, 11, 12]; // Dwitiya, Tritiya, Panchami, Saptami, Dashami, Dwadashi, Trayodashi (Exclude Ekadashi)
     const goodDays = [1, 3, 4, 5]; // Mon, Wed, Thu, Fri
     const goodTaras = [1, 3, 5, 7, 8]; // Sampat, Kshema, Sadhana, Mitra, Parama Mitra
     const taraNames = ['Janma','Sampat ✅','Vipat','Kshema ✅','Pratyak','Sadhana ✅','Naidhana','Mitra ✅','Parama Mitra ✅'];
@@ -8280,8 +8427,8 @@
     for (let d = 1; d <= daysInMon; d++) {
       const ds = formatYMD(yr, mo, d);
       const p = calculatePanchangamClient(ds);
-      if (p.isAdhika) continue;
-      if (p.tithi === 'Amavasya' || [3, 8, 13].includes(p.sankalpaTithiIdx)) continue; // Exclude Amavasya & Rikta Tithis (4,9,14)
+      if (p.isAdhika || p.isMadhvaEkadashi) continue;
+      if (p.tithi === 'Amavasya' || [3, 8, 10, 13].includes(p.sankalpaTithiIdx)) continue; // Exclude Amavasya & Rikta Tithis (4,9,14)
       if (!goodTithis.includes(p.sankalpaTithiIdx)) continue;
       if (!(OCC_NAKS[occasion] || OCC_NAKS.gruhapravesha).includes(p.nakIdx)) continue;
 
@@ -8340,7 +8487,7 @@
       for (let d = 1; d <= dim; d++) {
         const ds = formatYMD(yr, m, d);
         const p = calculatePanchangamClient(ds);
-        if (!p.isAdhika && p.isShukla && p.tithi === 'Ekadashi') {
+        if (!p.isAdhika && p.isShukla && p.isMadhvaEkadashi) {
           if (!ekMap[p.baseMasa]) ekMap[p.baseMasa] = ds;
         }
       }
@@ -9437,7 +9584,7 @@
       vahana: [0, 3, 6, 7, 12, 13, 14, 16, 21, 22, 23, 26],
       vyapara: [0, 3, 4, 6, 7, 11, 12, 13, 14, 16, 20, 21, 25, 26]
     };
-    const goodTithis = [1, 2, 4, 6, 9, 10, 11, 12];
+    const goodTithis = [1, 2, 4, 6, 9, 11, 12];
     const goodDays = [1, 3, 4, 5];
     const goodTaras = [1, 3, 5, 7, 8];
     const taraNames = {
@@ -9451,8 +9598,8 @@
     for (let d = 1; d <= daysInMon; d++) {
       const ds = formatYMD(yr, mo, d);
       const p = calculatePanchangamClient(ds);
-      if (p.isAdhika) continue;
-      if (p.tithi === 'Amavasya' || [3, 8, 13].includes(p.sankalpaTithiIdx)) continue;
+      if (p.isAdhika || p.isMadhvaEkadashi) continue;
+      if (p.tithi === 'Amavasya' || [3, 8, 10, 13].includes(p.sankalpaTithiIdx)) continue;
       if (!goodTithis.includes(p.sankalpaTithiIdx)) continue;
       if (!(OCC_NAKS[occasion] || OCC_NAKS.gruhapravesha).includes(p.nakIdx)) continue;
 
@@ -10558,7 +10705,7 @@
   const BUILTIN_SUBHASHITAS_3LANG = [
     {
       verseEn: "Kamadhenuryatha purvam sarvabhishta-phalaprada |\nTatha kalau Vadiraja-Sripado'bhishtadah satam ||",
-      verseTe: "కామధేనుర్యథా పూర్వం సర్వాభీష్టఫలప్రదా ।\nతథా కలౌ వాదిరాజశ్రీపాదోऽభీష్టదః సతామ్ ॥",
+      verseTe: "కామధేనుర్యథా పూర్వం సర్వాభీష్టఫలప్రదా ।\nతథా కలౌ వాదిరాజశ్రీపాదోఽభీష్టదః సతామ్ ॥",
       verseKn: "ಕಾಮಧೇನುರ್ಯಥಾ ಪೂರ್ವಂ ಸರ್ವಾಭೀಷ್ಟಫಲಪ್ರದಾ |\nತಥಾ ಕಲೌ ವಾದಿರಾಜಶ್ರೀಪಾದೋಽಭೀಷ್ಟದಃ ಸತಾಮ್ ||",
       en: "Just as Kamadhenu fulfilled all noble wishes of yore, Sri Vadiraja Teertha fulfills the righteous wishes of devotees in Kali Yuga.",
       te: "పూర్వకాలంలో కామధేనువు కోరిన ఫలాలన్నీ ఇచ్చినట్లే, కలియుగంలో శ్రీ వాదిరాజ తీర్థులు సజ్జనులకు అభీష్టఫలప్రదాతలు.",
@@ -10684,7 +10831,7 @@
         te: [
           "శ్రీమన్మధ్వమతే హరిః పరతరః సత్యం జగత్తత్త్వతో భిన్నో జీవగణో హరేరనుచరా నీచోచ్చభావం గతాః ।",
           "ముక్తిర్నైజసుఖానుభూతిరమలా భక్తిశ్చ తత్సాధనం హ్యక్షాదిత్రితయం ప్రమాణమఖిలామ్నాయైకవేద్యో హరిః ॥",
-          "కామధేనుర్యథా పూర్వం సర్వాభీష్టఫలప్రదా । తథా కలౌ వాదిరాజశ్రీపాదోऽభీష్టదః సతామ్ ॥",
+          "కామధేనుర్యథా పూర్వం సర్వాభీష్టఫలప్రదా । తథా కలౌ వాదిరాజశ్రీపాదోఽభీష్టదః సతామ్ ॥",
           "భక్తానాం మానసాంభోజ భానవే కామధేనవే । నమతాం కల్పతరవే జయింద్ర గురవే నమః ॥",
           "పూజ్యాయ రాఘవేంద్రాయ సత్యధర్మరతాయ చ । భజతాం కల్పవృక్షాయ నమతాం కామధేనవే ॥"
         ],
@@ -11568,32 +11715,50 @@
         kn: ['ಸೂರ್ಯ ಹೋರಾ','ಶುಕ್ರ ಹೋರಾ','ಬುಧ ಹೋರಾ','ಚಂದ್ರ ಹೋರಾ','ಶನಿ ಹೋರಾ','ಗುರು ಹೋರಾ','ಕುಜ ಹೋರಾ']
       };
       const lords = lordsMap[lang] || lordsMap.en;
-      const dayStart = [0, 3, 6, 2, 5, 1, 4][calculatePanchangamClient(dateStr).dayNum];
+      const pH = calculatePanchangamClient(dateStr);
+      const sunH = getDynamicSunriseIST(dateStr);
+      const srMin = sunH.sunriseMin || parseHHMMToMinutes(pH.sunrise);
+      const ssMin = sunH.sunsetMin || parseHHMMToMinutes(pH.sunset);
+      const hLen = Math.max(40, (ssMin - srMin) / 12.0);
+      const tzA = pH.tzAbbr || 'IST';
+      const dayStart = [0, 3, 6, 2, 5, 1, 4][pH.dayNum];
       let html = '';
-      for (let h = 0; h < 12; h++) html += `<div class="mp-event-card"><div class="mp-event-badge">${String(6+h).padStart(2,'0')}:00 – ${String(7+h).padStart(2,'0')}:00</div> <strong>${lords[(dayStart+h)%7]}</strong></div>`;
+      for (let h = 0; h < 12; h++) {
+        html += `<div class="mp-event-card"><div class="mp-event-badge">${fmtMinHHMM_(srMin + h * hLen)} – ${fmtMinHHMM_(srMin + (h + 1) * hLen)} ${tzA}</div> <strong>${lords[(dayStart + h) % 7]}</strong></div>`;
+      }
       box.innerHTML = html;
       return;
     }
     if (currentMpCategory === 'muhurta') {
       const p = calculatePanchangamClient(dateStr);
+      const sunM = getDynamicSunriseIST(dateStr);
+      const srMin = sunM.sunriseMin || parseHHMMToMinutes(p.sunrise);
+      const ssMin = sunM.sunsetMin || parseHHMMToMinutes(p.sunset);
+      const midMin = (srMin + ssMin) / 2.0;
       const tz = p.tzAbbr || 'IST';
       const mh = lang === 'te'
-        ? { b: 'బ్రహ్మ ముహూర్తం', a: 'అభిజిత్ ముహూర్తం (శుభం)', g: 'గోధూళి ముహూర్తం', near: 'సమీపంలో' }
+        ? { b: 'బ్రహ్మ ముహూర్తం', a: 'అభిజిత్ ముహూర్తం (శుభం)', g: 'గోధూళి ముహూర్తం' }
         : (lang === 'kn'
-          ? { b: 'ಬ್ರಹ್ಮ ಮುಹೂರ್ತ', a: 'ಅಭಿಜಿತ್ ಮುಹೂರ್ತ (ಶುಭ)', g: 'ಗೋಧೂಳಿ ಮುಹೂರ್ತ', near: 'ಸಮೀಪ' }
-          : { b: 'Brahma Muhurta', a: 'Abhijit Muhurta (Auspicious)', g: 'Godhuli Muhurta', near: 'Near' });
-      box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">${mh.b}</div> 04:30 – 05:18 ${tz}</div><div class="mp-event-card"><div class="mp-event-badge">${mh.a}</div> 11:48 – 12:36 ${tz}</div><div class="mp-event-card"><div class="mp-event-badge">${mh.g}</div> ${mh.near} ${p.sunset} ${tz}</div>`;
+          ? { b: 'ಬ್ರಹ್ಮ ಮುಹೂರ್ತ', a: 'ಅಭಿಜಿತ್ ಮುಹೂರ್ತ (ಶುಭ)', g: 'ಗೋಧೂಳಿ ಮುಹೂರ್ತ' }
+          : { b: 'Brahma Muhurta', a: 'Abhijit Muhurta (Auspicious)', g: 'Godhuli Muhurta' });
+      box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">${mh.b}</div> ${fmtMinHHMM_(srMin - 96)} – ${fmtMinHHMM_(srMin - 48)} ${tz}</div><div class="mp-event-card"><div class="mp-event-badge">${mh.a}</div> ${fmtMinHHMM_(midMin - 24)} – ${fmtMinHHMM_(midMin + 24)} ${tz}</div><div class="mp-event-card"><div class="mp-event-badge">${mh.g}</div> ${fmtMinHHMM_(ssMin - 12)} – ${fmtMinHHMM_(ssMin + 12)} ${tz}</div>`;
       return;
     }
     if (currentMpCategory === 'samvatsara') {
-      const b = generateYearlyPanchangamBundle(y, lang);
+      const pS = calculatePanchangamClient(dateStr);
+      const b = generateYearlyPanchangamBundle(pS.hinduY, lang);
       const nn = b.navanayakulu;
+      const gLocMap = {
+        te: { Ravi:'రవి', Chandra:'చంద్ర', Kuja:'కుజ', Budha:'బుధ', Guru:'గురు', Shukra:'శుక్ర', Shani:'శని' },
+        kn: { Ravi:'ರವಿ', Chandra:'ಚಂದ್ರ', Kuja:'ಕುಜ', Budha:'ಬುಧ', Guru:'ಗುರು', Shukra:'ಶುಕ್ರ', Shani:'ಶನಿ' }
+      };
+      const locG = (g) => (gLocMap[lang] && gLocMap[lang][g]) || g;
       const sl = lang === 'te'
-        ? { r:'రాజు', m:'మంత్రి', s:'సేనాధిపతి', sa:'సస్యాధిపతి', d:'ధాన్యాధిపతి', me:'మేఘాధిపతి', nt:'గమనిక' }
+        ? { r:'రాజు', m:'మంత్రి', s:'సేనాధిపతి', sa:'సస్యాధిపతి', d:'ధాన్యాధిపతి', ar:'అర్ఘ్యాధిపతి', me:'మేఘాధిపతి', ra:'రసాధిపతి', ni:'నీరసాధిపతి', nt:'గమనిక' }
         : (lang === 'kn'
-          ? { r:'ರಾಜ', m:'ಮಂತ್ರಿ', s:'ಸೇನಾಧಿಪತಿ', sa:'ಸಸ್ಯಾಧಿಪತಿ', d:'ಧಾನ್ಯಾಧಿಪತಿ', me:'ಮೇಘಾಧಿಪತಿ', nt:'ಸೂಚನೆ' }
-          : { r:'Raja', m:'Mantri', s:'Senadhipati', sa:'Sasya', d:'Dhanya', me:'Megha', nt:'Note' });
-      box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">${escapeAttr(b.yearRange)} • ${escapeAttr(b.samName)}</div><div style="color:#fff;font-size:.83rem;line-height:1.65;margin-top:4px;">${sl.r}: <strong>${nn.raja}</strong> | ${sl.m}: <strong>${nn.mantri}</strong> | ${sl.s}: <strong>${nn.senadhipati}</strong><br>${sl.sa}: <strong>${nn.sasya}</strong> | ${sl.d}: <strong>${nn.dhanya}</strong> | ${sl.me}: <strong>${nn.megha}</strong>${b.overrideNote ? `<br><span style="color:#ffd700;">${sl.nt}: ${escapeAttr(b.overrideNote)}</span>` : ''}</div></div>`;
+          ? { r:'ರಾಜ', m:'ಮಂತ್ರಿ', s:'ಸೇನಾಧಿಪತಿ', sa:'ಸಸ್ಯಾಧಿಪತಿ', d:'ಧಾನ್ಯಾಧಿಪತಿ', ar:'ಅರ್ಘ್ಯಾಧಿಪತಿ', me:'ಮೇಘಾಧಿಪತಿ', ra:'ರಸಾಧಿಪತಿ', ni:'ನೀರಸಾಧಿಪತಿ', nt:'ಸೂಚನೆ' }
+          : { r:'Raja', m:'Mantri', s:'Senadhipati', sa:'Sasya', d:'Dhanya', ar:'Argha', me:'Megha', ra:'Rasa', ni:'Nirasa', nt:'Note' });
+      box.innerHTML = `<div class="mp-event-card"><div class="mp-event-badge">${escapeAttr(b.yearRange)} • ${escapeAttr(b.samName)}</div><div style="color:#fff;font-size:.83rem;line-height:1.75;margin-top:4px;">${sl.r}: <strong>${locG(nn.raja)}</strong> | ${sl.m}: <strong>${locG(nn.mantri)}</strong> | ${sl.s}: <strong>${locG(nn.senadhipati)}</strong><br>${sl.sa}: <strong>${locG(nn.sasya)}</strong> | ${sl.d}: <strong>${locG(nn.dhanya)}</strong> | ${sl.ar}: <strong>${locG(nn.argha)}</strong><br>${sl.me}: <strong>${locG(nn.megha)}</strong> | ${sl.ra}: <strong>${locG(nn.rasa)}</strong> | ${sl.ni}: <strong>${locG(nn.nirasa)}</strong>${b.overrideNote ? `<br><span style="color:#ffd700;">${sl.nt}: ${escapeAttr(b.overrideNote)}</span>` : ''}</div></div>`;
       return;
     }
     _origRenderMpCatV185();
@@ -12386,8 +12551,8 @@
     for (let d = 1; d <= daysInMon; d++) {
       const ds = formatYMD(yr, mo, d);
       const p = calculatePanchangamClient(ds);
-      if (p.isAdhika) continue;
-      if ([3, 8, 13, 15].includes(p.sankalpaTithiIdx)) continue;
+      if (p.isAdhika || p.isMadhvaEkadashi) continue;
+      if ([3, 8, 10, 13, 15].includes(p.sankalpaTithiIdx)) continue;
       if (!goodNaks.includes(p.nakIdx)) continue;
       let taraGood = true, taraName = '';
       if (!isNaN(userNak)) {
@@ -13796,7 +13961,9 @@
 
   function computeLiveVimshottariDasha_(dob, tob) {
     if (!dob) return null;
-    const mom = new Date(`${dob}T${tob || '06:00'}:00+05:30`);
+    const cityD = (typeof getSelectedCityObj === 'function') ? getSelectedCityObj() : { defaultOff: 330 };
+    const offIsoD = (typeof getCityOffsetMins === 'function' && typeof formatOffsetIso_ === 'function') ? formatOffsetIso_(getCityOffsetMins(cityD, dob)) : '+05:30';
+    const mom = new Date(`${dob}T${tob || '06:00'}:00${offIsoD}`);
     const ast = getSuryasiddhantaAstronomy(mom);
     const nakSpan = 360 / 27;
     const startLordIdx = ast.nakIdx % 9;
@@ -13841,13 +14008,15 @@
   function computePersonalAstroProfile_(person, refDateStr) {
     const ds = refDateStr || getTodayISTStr();
     const pToday = calculatePanchangamClient(ds);
-    const astToday = getSuryasiddhantaAstronomy(new Date(`${ds}T06:00:00+05:30`));
-    const d = astToday.d, ayan = astToday.ayanamsa;
+    const cityNow = (typeof getSelectedCityObj === 'function') ? getSelectedCityObj() : { defaultOff: 330 };
+    const offIsoNow = (typeof getCityOffsetMins === 'function' && typeof formatOffsetIso_ === 'function') ? formatOffsetIso_(getCityOffsetMins(cityNow, ds)) : '+05:30';
+    const astToday = getSuryasiddhantaAstronomy(new Date(`${ds}T06:00:00${offIsoNow}`));
+    const glToday = computeGeocentricGrahaLons_(astToday);
 
-    // Live sidereal longitudes of Shani, Guru, Rahu, Ketu
-    const shaniR = Math.floor(norm360(50.077 + 0.03345965 * d - ayan) / 30) % 12;
-    const guruR = Math.floor(norm360(34.351 + 0.08309121 * d - ayan) / 30) % 12;
-    const rahuR = Math.floor(norm360(125.04452 - 0.0529537648 * d - ayan) / 30) % 12;
+    // True geocentric sidereal Rashis of Shani, Guru, Rahu, Ketu
+    const shaniR = Math.floor(glToday.sat / 30) % 12;
+    const guruR = Math.floor(glToday.jup / 30) % 12;
+    const rahuR = Math.floor(glToday.rahu / 30) % 12;
     const ketuR = (rahuR + 6) % 12;
 
     // Resolve user's Janma Nakshatra & Janma Rashi
@@ -14354,8 +14523,10 @@
     const r = await postToScript({ action: 'updateProfile', profile }, btn, 'Saving...');
     showToast(r.message);
     if (r.success) {
-      currentUser = { ...currentUser, ...profile };
+      const { newPassword: _np2, ...safeProf } = profile;
+      currentUser = { ...currentUser, ...safeProf };
       localStorage.setItem('royal_portal_user', JSON.stringify(currentUser));
+      const npEl = document.getElementById('prof-newpass'); if (npEl) npEl.value = '';
       document.getElementById('account-nav-btn').innerText = '👤 ' + (currentUser.name || 'Account');
       renderHomePersonalAstroStrip_();
     }
@@ -14904,18 +15075,18 @@
     let startDt = new Date(Date.UTC(selYear, 2, 1));
     for (let i = 0; i < 65; i++) {
       const p = calculatePanchangamClient(formatYMD(startDt.getUTCFullYear(), startDt.getUTCMonth()+1, startDt.getUTCDate()));
-      if (p.baseMasa==='Chaitra' && p.isShukla && !p.isAdhika && p.tithi==='Prathama') break;
+      if (p.hinduY === selYear) break;
       startDt.setUTCDate(startDt.getUTCDate()+1);
     }
     const fp = calculatePanchangamClient(formatYMD(startDt.getUTCFullYear(), startDt.getUTCMonth()+1, startDt.getUTCDate()));
-    const samTitle = lang==='te' ? `శ్రీ ${L.sam[fp.samIdx]} పంచాంగం` : lang==='kn' ? `ಶ್ರೀ ${L.sam[fp.samIdx]} ನಾಮ ಸಂವತ್ಸರ ಪಂಚಾಂಗ` : `Sri ${L.sam[fp.samIdx]} Nama Samvatsara Panchangam`;
+    const samTitle = lang==='te' ? `శ్రీ ${L.sam[fp.samIdx]} నామ సంవత్సర పంచాంగం` : lang==='kn' ? `ಶ್ರೀ ${L.sam[fp.samIdx]} ನಾಮ ಸಂವತ್ಸರ ಪಂಚಾಂಗ` : `Sri ${L.sam[fp.samIdx]} Nama Samvatsara Panchangam`;
     const hdrs = lang==='te' ? ['తేదీ','వారం','మాసం & పక్షం','తిథి','నక్షత్రం','శ్రాద్ధ తిథి','పండుగలు & ఆరాధన'] : lang==='kn' ? ['ದಿನಾಂಕ','ವಾರ','ಮಾಸ & ಪಕ್ಷ','ತಿಥಿ','ನಕ್ಷತ್ರ','ಶ್ರಾದ್ಧ ತಿಥಿ','ಹಬ್ಬಗಳು & ಆರಾಧನೆ'] : ['Date','Day','Masa & Paksha','Tithi','Nakshatra','Shraddha Tithi','Festivals & Aradhana'];
     let rows = '', cur = new Date(startDt.getTime());
     for (let d = 0; d < 390; d++) {
       const ds = formatYMD(cur.getUTCFullYear(), cur.getUTCMonth()+1, cur.getUTCDate()), p = calculatePanchangamClient(ds);
-      if (d > 340 && p.baseMasa==='Chaitra' && p.isShukla && !p.isAdhika && p.tithi==='Prathama') break;
-      const mLoc = (p.isAdhika ? (lang==='te'?'అధిక ':lang==='kn'?'ಅಧಿಕ ':'Adhika ') : '') + L.masa[p.masaIdx];
-      rows += `<tr style="${p.tithi==='Ekadashi'?'background:#fff3cd;font-weight:bold;':''}"><td>${ds}</td><td>${L.vara[p.dayNum]}</td><td>${mLoc} (${L.paksha[p.pakshaKey]})</td><td>${L.tithi[p.sankalpaTithiIdx]}</td><td>${L.nak[p.nakIdx]}</td><td>${escapeAttr(getLocalizedShraddhaLabel(p.rawShr, lang))}</td><td style="text-align:left;">${escapeAttr(getDailyVishesha(p,lang))}</td></tr>`;
+      if (d > 330 && p.hinduY > selYear) break;
+      const mLoc = (p.isAdhika ? (lang==='te'?'అధిక ':lang==='kn'?'ಅಧಿಕ ':'Adhika ') : (p.isKshaya ? (lang==='te'?'క్షయ ':lang==='kn'?'ಕ್ಷಯ ':'Kshaya ') : '')) + L.masa[p.masaIdx];
+      rows += `<tr style="${p.isMadhvaEkadashi?'background:#fff3cd;font-weight:bold;':''}"><td>${ds}</td><td>${L.vara[p.dayNum]}</td><td>${mLoc} (${L.paksha[p.pakshaKey]})</td><td>${L.tithi[p.sankalpaTithiIdx]}</td><td>${L.nak[p.nakIdx]}</td><td>${escapeAttr(getLocalizedShraddhaLabel(p.rawShr, lang))}</td><td style="text-align:left;">${escapeAttr(getDailyVishesha(p,lang))}</td></tr>`;
       cur.setUTCDate(cur.getUTCDate()+1);
     }
     const gadyasTxt = (typeof getActiveGadyasText_ === 'function') ? getActiveGadyasText_(lang) : currentPanchangamGadyas;
@@ -15095,7 +15266,7 @@
     const dateStr = document.getElementById('panchangam-date-picker').value;
     const p = calculatePanchangamClient(dateStr), L = PANCHANGAM_I18N[lang] || PANCHANGAM_I18N.en;
     const txt = lang === 'te'
-      ? `శ్రీ ${L.sam[p.samIdx]}, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} మాసం, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} నక్షత్రం, ${L.yoga[p.yogaIdx]} యోగం, ${p.karana} కరణం.`
+      ? `శ్రీ ${L.sam[p.samIdx]} నామ సంవత్సరే, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} మాసం, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} నక్షత్రం, ${L.yoga[p.yogaIdx]} యోగం, ${p.karana} కరణం.`
       : (lang === 'kn'
         ? `ಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರ, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} ಮಾಸ, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} ನಕ್ಷತ್ರ, ${L.yoga[p.yogaIdx]} ಯೋಗ, ${p.karana} ಕರಣ.`
         : `Sri ${L.sam[p.samIdx]} Nama Samvatsara, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} Masa, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} Nakshatra, ${L.yoga[p.yogaIdx]} Yoga, ${p.karana} Karana.`);
@@ -16315,7 +16486,7 @@
     };
     const sm = slotMeta[slot][lang] || slotMeta[slot].en;
     const sankalpaTxt = lang === 'te'
-      ? `${getSvmsTopMantra_('te')}\nశ్రీమద్ భగవతో మహాపురుషస్య విష్ణోరాజ్ఞయా ప్రవర్తమానస్య అద్య బ్రహ్మణః ద్వితీయ పరార్ధే, శ్రీ ${L.sam[p.samIdx]}, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} మాసే, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} నక్షత్రే, శ్రీ భారతీరమణ ముఖ్యప్రాణాంతర్గత శ్రీహరి ప్రీత్యర్థం (${uName} / గోత్రం: ${uGotram}) ${sm.s} ॥`
+      ? `${getSvmsTopMantra_('te')}\nశ్రీమద్ భగవతో మహాపురుషస్య విష్ణోరాజ్ఞయా ప్రవర్తమానస్య అద్య బ్రహ్మణః ద్వితీయ పరార్ధే, శ్రీ ${L.sam[p.samIdx]} నామ సంవత్సరే, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} మాసే, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} నక్షత్రే, శ్రీ భారతీరమణ ముఖ్యప్రాణాంతర్గత శ్రీహరి ప్రీత్యర్థం (${uName} / గోత్రం: ${uGotram}) ${sm.s} ॥`
       : (lang === 'kn'
         ? `${getSvmsTopMantra_('kn')}\nಶ್ರೀಮದ್ ಭಗವತೋ ಮಹಾಪುರುಷಸ್ಯ ವಿಷ್ಣೋರಾಜ್ಞಯಾ ಪ್ರವರ್ತಮಾನಸ್ಯ ಅದ್ಯ ಬ್ರಹ್ಮಣಃ ದ್ವಿತೀಯ ಪರಾರ್ಧೇ, ಶ್ರೀ ${L.sam[p.samIdx]} ನಾಮ ಸಂವತ್ಸರೇ, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} ಮಾಸೇ, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} ನಕ್ಷತ್ರೇ, ಶ್ರೀ ಭಾರತೀರಮಣ ಮುಖ್ಯಪ್ರಾಣಾಂತರ್ಗತ ಶ್ರೀಹರಿ ಪ್ರೀತ್ಯರ್ಥಂ (${uName} / ಗೋತ್ರ: ${uGotram}) ${sm.s} ॥`
         : `${getSvmsTopMantra_('en')}\nSri ${L.sam[p.samIdx]} Nama Samvatsara, ${L.ayana[p.ayanaKey]}, ${L.ritu[p.rituKey]}, ${L.masa[p.masaIdx]} Masa, ${L.paksha[p.pakshaKey]}, ${L.tithi[p.sankalpaTithiIdx]}, ${L.vara[p.dayNum]}, ${L.nak[p.nakIdx]} Nakshatra — Sri Bharati Ramana Mukhyapranantargata Sri Hari Preetyartham (${uName} / Gotram: ${uGotram}) ${sm.s}.`);
@@ -16563,7 +16734,7 @@
     { date: "2026-03-03", type: "Lunar", utcStart: "09:50", utcMax: "11:33", utcEnd: "13:17", indiaVis: true },
     { date: "2026-08-12", type: "Solar", utcStart: "15:34", utcMax: "17:47", utcEnd: "19:57", indiaVis: false },
     { date: "2026-08-28", type: "Lunar", utcStart: "02:33", utcMax: "04:12", utcEnd: "05:51", indiaVis: false },
-    { date: "2027-02-20", type: "Lunar", utcStart: "21:12", utcMax: "23:12", utcEnd: "01:12", indiaVis: true },
+    { date: "2027-02-20", type: "Lunar", utcStart: "21:12", utcMax: "23:12", utcEnd: "01:12", indiaVis: false, penumbral: true },
     { date: "2027-08-02", type: "Solar", utcStart: "08:23", utcMax: "10:07", utcEnd: "11:51", indiaVis: true },
     { date: "2028-01-12", type: "Lunar", utcStart: "03:36", utcMax: "04:13", utcEnd: "04:50", indiaVis: false },
     { date: "2028-07-06", type: "Lunar", utcStart: "16:44", utcMax: "18:19", utcEnd: "19:55", indiaVis: true },
@@ -16605,28 +16776,37 @@
       sol: '☀️ Solar Eclipse', lun: '🌕 Lunar Eclipse', yes: '✅ Visible (Observe)', no: 'ℹ️ Not Visible (No Vedha)'
     });
 
-    const fmtUtcToCity = (dateStr, utcHHMM, deltaHrs) => {
-      const ms = new Date(`${dateStr}T${utcHHMM}:00Z`).getTime() + (deltaHrs || 0) * 3600000;
-      const off = getCityOffsetMins(city, dateStr);
+    const fmtMsToCity = (ms, refDateStr) => {
+      const off = getCityOffsetMins(city, refDateStr);
       const loc = new Date(ms + off * 60000);
       let h = loc.getUTCHours(), m = loc.getUTCMinutes();
       const ap = h >= 12 ? 'PM' : 'AM';
       h = h % 12; if (h === 0) h = 12;
-      return `${h}:${String(m).padStart(2, '0')} ${ap}`;
+      const ymd = formatYMD(loc.getUTCFullYear(), loc.getUTCMonth() + 1, loc.getUTCDate());
+      return { time: `${h}:${String(m).padStart(2, '0')} ${ap}`, ymd };
     };
+    const penLbl = lang === 'te' ? 'ℹ️ ఛాయా/మాంద్య గ్రహణం (వేధ లేదు)' : (lang === 'kn' ? 'ℹ️ ಛಾಯಾ/ಮಾಂದ್ಯ ಗ್ರಹಣ (ವೇಧವಿಲ್ಲ)' : 'ℹ️ Penumbral / Chhaya (No Vedha)');
 
     const rows = list.map(e => {
       const vedhaHrs = e.type === 'Solar' ? -12 : -9;
-      const sp = fmtUtcToCity(e.date, e.utcStart, 0);
-      const md = fmtUtcToCity(e.date, e.utcMax, 0);
-      const mk = fmtUtcToCity(e.date, e.utcEnd, 0);
-      const vd = fmtUtcToCity(e.date, e.utcStart, vedhaHrs);
+      const sMs = new Date(`${e.date}T${e.utcStart}:00Z`).getTime();
+      let mMs = new Date(`${e.date}T${e.utcMax}:00Z`).getTime();
+      if (mMs < sMs) mMs += 86400000;
+      let eMs = new Date(`${e.date}T${e.utcEnd}:00Z`).getTime();
+      if (eMs < sMs) eMs += 86400000;
+      const sp = fmtMsToCity(sMs, e.date);
+      const md = fmtMsToCity(mMs, e.date);
+      const mk = fmtMsToCity(eMs, e.date);
+      const vd = fmtMsToCity(sMs + vedhaHrs * 3600000, e.date);
+      const visBadge = e.penumbral
+        ? `<span class="v18-pill v18-pill-green">${penLbl}</span>`
+        : (e.indiaVis ? `<span class="v18-pill v18-pill-red">${T.yes}</span>` : `<span class="v18-pill v18-pill-green">${T.no}</span>`);
       return `<tr>
-        <td><strong>${e.date}</strong></td>
+        <td><strong>${sp.ymd}</strong></td>
         <td>${e.type === 'Solar' ? T.sol : T.lun}</td>
-        <td>${sp} → <strong>${md}</strong> → ${mk} (${city.abbr})</td>
-        <td><strong>${vd} (${city.abbr})</strong></td>
-        <td>${e.indiaVis ? `<span class="v18-pill v18-pill-red">${T.yes}</span>` : `<span class="v18-pill v18-pill-green">${T.no}</span>`}</td>
+        <td>${sp.time} → <strong>${md.time}</strong> → ${mk.time}${mk.ymd !== sp.ymd ? ' (+1d)' : ''} (${city.abbr})</td>
+        <td><strong>${e.penumbral ? '—' : `${vd.time}${vd.ymd !== sp.ymd ? ' (' + vd.ymd.slice(5) + ')' : ''} (${city.abbr})`}</strong></td>
+        <td>${visBadge}</td>
       </tr>`;
     }).join('');
 
@@ -16662,10 +16842,11 @@
       te: { udveg:'ఉద్వేగ (తప్పించండి)', char:'చర (ప్రయాణం/శుభం)', labh:'లాభం (శుభం ✅)', amrit:'అమృతం (అత్యుత్తమం ✅)', kaal:'కాల (వర్జ్యం ❌)', shubh:'శుభం (మంచిది ✅)', rog:'రోగ (వర్జ్యం ❌)' },
       kn: { udveg:'ಉದ್ವೇಗ (ತ್ಯಜಿಸಿ)', char:'ಚರ (ಪ್ರಯಾಣ/ಶುಭ)', labh:'ಲಾಭ (ಶುಭ ✅)', amrit:'ಅಮೃತ (ಅತ್ಯುತ್ತಮ ✅)', kaal:'ಕಾಲ (ವರ್ಜ್ಯ ❌)', shubh:'ಶುಭ (ಒಳ್ಳೆಯದು ✅)', rog:'ರೋಗ (ವರ್ಜ್ಯ ❌)' }
     };
+    // [V22.1] Exact SRS Matha Page 17 Gowri Panchangam (7x8 Day & Night)
     const gowriNames = {
-      en: { uthi:'Uthi (Good ✅)', amrit:'Amrit (Best ✅)', roga:'Roga (Avoid ❌)', labha:'Labha (Gain ✅)', dhana:'Dhana (Wealth ✅)', shoonya:'Shoonya (Avoid ❌)', visha:'Visha (Avoid ❌)', sora:'Sora (Avoid ❌)' },
-      te: { uthi:'ఉతి (శుభం ✅)', amrit:'అమృతం (అత్యుత్తమం ✅)', roga:'రోగం (వర్జ్యం ❌)', labha:'లాభం (శుభం ✅)', dhana:'ధనం (సంపద ✅)', shoonya:'శూన్యం (వర్జ్యం ❌)', visha:'విషం (వర్జ్యం ❌)', sora:'సోర (వర్జ్యం ❌)' },
-      kn: { uthi:'ಉತಿ (ಶುಭ ✅)', amrit:'ಅಮೃತ (ಅತ್ಯುತ್ತಮ ✅)', roga:'ರೋಗ (ವರ್ಜ್ಯ ❌)', labha:'ಲಾಭ (ಶುಭ ✅)', dhana:'ಧನ (ಸಂಪತ್ತು ✅)', shoonya:'ಶೂನ್ಯ (ವರ್ಜ್ಯ ❌)', visha:'ವಿಷ (ವರ್ಜ್ಯ ❌)', sora:'ಸೋರ (ವರ್ಜ್ಯ ❌)' }
+      en: { udyoga:'Udyoga (Good ✅)', amrit:'Amrit (Best ✅)', roga:'Roga (Avoid ❌)', labha:'Labha (Gain ✅)', dhana:'Dhana (Wealth ✅)', shubha:'Shubha (Auspicious ✅)', sukha:'Sukha (Good ✅)', visha:'Visha (Avoid ❌)', jwara:'Jwara (Avoid ❌)', kalaha:'Kalaha (Avoid ❌)' },
+      te: { udyoga:'ఉద్యోగం (శుభం ✅)', amrit:'అమృతం (అత్యుత్తమం ✅)', roga:'రోగం (వర్జ్యం ❌)', labha:'లాభం (శుభం ✅)', dhana:'ధనం (సంపద ✅)', shubha:'శుభం (మంచిది ✅)', sukha:'సుఖం (శుభం ✅)', visha:'విషం (వర్జ్యం ❌)', jwara:'జ్వరం (వర్జ్యం ❌)', kalaha:'కలహం (వర్జ్యం ❌)' },
+      kn: { udyoga:'ಉದ್ಯೋಗ (ಶುಭ ✅)', amrit:'ಅಮೃತ (ಅತ್ಯುತ್ತಮ ✅)', roga:'ರೋಗ (ವರ್ಜ್ಯ ❌)', labha:'ಲಾಭ (ಶುಭ ✅)', dhana:'ಧನ (ಸಂಪತ್ತು ✅)', shubha:'ಶುಭ (ಒಳ್ಳೆಯದು ✅)', sukha:'ಸುಖ (ಶುಭ ✅)', visha:'ವಿಷ (ವರ್ಜ್ಯ ❌)', jwara:'ಜ್ವರ (ವರ್ಜ್ಯ ❌)', kalaha:'ಕಲಹ (ವರ್ಜ್ಯ ❌)' }
     };
 
     const dayChogSeq = [
@@ -16688,8 +16869,24 @@
       ['labh','udveg','shubh','amrit','char','rog','kaal','labh']
     ][dayNum];
 
-    const gowriCycle = ['uthi','amrit','roga','labha','dhana','shoonya','visha','sora'];
-    const gStart = [0, 1, 2, 3, 4, 5, 6][dayNum];
+    const gowriDayTable = [
+      ['udyoga','labha','visha','amrit','shubha','dhana','amrit','visha'],
+      ['amrit','visha','udyoga','jwara','labha','amrit','labha','dhana'],
+      ['roga','udyoga','jwara','labha','amrit','udyoga','visha','labha'],
+      ['visha','amrit','roga','udyoga','roga','shubha','dhana','amrit'],
+      ['udyoga','visha','jwara','labha','amrit','visha','kalaha','jwara'],
+      ['roga','jwara','amrit','kalaha','labha','shubha','dhana','labha'],
+      ['visha','amrit','jwara','udyoga','shubha','labha','dhana','labha']
+    ][dayNum];
+    const gowriNightTable = [
+      ['shubha','amrit','jwara','roga','kalaha','labha','udyoga','roga'],
+      ['roga','labha','udyoga','dhana','roga','amrit','visha','jwara'],
+      ['jwara','udyoga','kalaha','labha','roga','labha','udyoga','dhana'],
+      ['labha','roga','visha','udyoga','shubha','labha','dhana','labha'],
+      ['sukha','roga','kalaha','labha','udyoga','jwara','labha','udyoga'],
+      ['amrit','jwara','kalaha','labha','shubha','dhana','amrit','visha'],
+      ['visha','udyoga','shubha','amrit','kalaha','roga','amrit','labha']
+    ][dayNum];
 
     const daySpan = Math.max(360, sun.sunsetMin - sun.sunriseMin);
     const daySeg = daySpan / 8.0;
@@ -16699,7 +16896,7 @@
     let liveVerdict = '';
     const buildRows = (seq, startMin, segLen, isDay) => seq.map((k, i) => {
       const s = startMin + i * segLen, e = startMin + (i + 1) * segLen;
-      const gKey = gowriCycle[(gStart + i + (isDay ? 0 : 3)) % 8];
+      const gKey = (isDay ? gowriDayTable : gowriNightTable)[i] || 'udyoga';
       const normNow = (nowMins >= 0 && !isDay && nowMins < sun.sunriseMin) ? (nowMins + 1440) : nowMins;
       const isNow = (normNow >= s && normNow < e);
       const cLabel = (chogNames[lang] || chogNames.en)[k];
@@ -16753,10 +16950,10 @@
     };
 
     const txt = lang === 'te'
-      ? `🧭 <strong>దిశాశూల:</strong> ${dir} (పరిహారం: ${rem}) &nbsp;|&nbsp; 🔥 <strong>అగ్నివాసం:</strong> ${agniMap.te}${hasBhadra ? ' &nbsp;|&nbsp; ⚠️ <strong>భద్ర (విష్టి) కరణం</strong>' : ''}${isPanchaka ? ' &nbsp;|&nbsp; 🌙 <strong>పంచక నక్షత్రం</strong>' : ''}`
+      ? `🧭 <strong>దిశాశూల:</strong> ${dir} (పరిహారం: ${rem}) &nbsp;|&nbsp; 🔥 <strong>అగ్నివాసం:</strong> ${agniMap.te}${hasBhadra ? ' &nbsp;|&nbsp; ⚠️ <strong>భద్ర (విష్టి) కరణం</strong>' : ''}${isPanchaka ? ' &nbsp;|&nbsp; ℹ️ <strong>పంచక నక్షత్రం (విద్యామాధవీయ ప్రకారం పంచక దోషం లేదు)</strong>' : ''}`
       : (lang === 'kn'
-        ? `🧭 <strong>ದಿಶಾಶೂಲ:</strong> ${dir} (ಪರಿಹಾರ: ${rem}) &nbsp;|&nbsp; 🔥 <strong>ಅಗ್ನಿವಾಸ:</strong> ${agniMap.kn}${hasBhadra ? ' &nbsp;|&nbsp; ⚠️ <strong>ಭದ್ರಾ (ವಿಷ್ಟಿ) ಕರಣ</strong>' : ''}${isPanchaka ? ' &nbsp;|&nbsp; 🌙 <strong>ಪಂಚಕ ನಕ್ಷತ್ರ</strong>' : ''}`
-        : `🧭 <strong>Dishashoola:</strong> ${dir} (Remedy: ${rem}) &nbsp;|&nbsp; 🔥 <strong>Agnivasa:</strong> ${agniMap.en}${hasBhadra ? ' &nbsp;|&nbsp; ⚠️ <strong>Bhadra (Vishti) Karana</strong>' : ''}${isPanchaka ? ' &nbsp;|&nbsp; 🌙 <strong>Panchaka Nakshatra</strong>' : ''}`);
+        ? `🧭 <strong>ದಿಶಾಶೂಲ:</strong> ${dir} (ಪರಿಹಾರ: ${rem}) &nbsp;|&nbsp; 🔥 <strong>ಅಗ್ನಿವಾಸ:</strong> ${agniMap.kn}${hasBhadra ? ' &nbsp;|&nbsp; ⚠️ <strong>ಭದ್ರಾ (ವಿಷ್ಟಿ) ಕರಣ</strong>' : ''}${isPanchaka ? ' &nbsp;|&nbsp; ℹ️ <strong>ಪಂಚಕ ನಕ್ಷತ್ರ (ವಿದ್ಯಾಮಾಧವೀಯ ಪ್ರಕಾರ ಪಂಚಕ ದೋಷವಿಲ್ಲ)</strong>' : ''}`
+        : `🧭 <strong>Dishashoola:</strong> ${dir} (Remedy: ${rem}) &nbsp;|&nbsp; 🔥 <strong>Agnivasa:</strong> ${agniMap.en}${hasBhadra ? ' &nbsp;|&nbsp; ⚠️ <strong>Bhadra (Vishti) Karana</strong>' : ''}${isPanchaka ? ' &nbsp;|&nbsp; ℹ️ <strong>Panchaka Star (No Panchaka Dosha per Vidyamadhaviya)</strong>' : ''}`);
     return `<div id="mp-v20-dishashoola" class="v20-dishashoola-strip">${txt}</div>`;
   }
 
@@ -16775,27 +16972,39 @@
 
     const pOrig = calculatePanchangamClient(origDate);
     const exOrig = getExactMomentDetails(origDate, origTime, L);
+    const city10 = (typeof getSelectedCityObj === 'function') ? getSelectedCityObj() : { defaultOff: 330 };
+    const offIso10 = (typeof getCityOffsetMins === 'function' && typeof formatOffsetIso_ === 'function') ? formatOffsetIso_(getCityOffsetMins(city10, origDate)) : '+05:30';
+    const astOrig = getSuryasiddhantaAstronomy(new Date(`${origDate}T${origTime}:00${offIso10}`));
+    const targetShukla = astOrig.tithiIdx < 15;
+    const origTNum = astOrig.tithiIdx % 15;
+    const targetTithi = (origTNum === 14) ? (targetShukla ? 14 : 15) : origTNum;
+    const targetTithiEn = PANCHANGAM_I18N.en.tithi[targetTithi];
     const targetMasa = pOrig.masaIdx;
-    const targetShukla = pOrig.isShukla;
-    const targetTithi = pOrig.sankalpaTithiIdx;
     const startYear = new Date().getFullYear();
 
     const matches = [];
     for (let yr = startYear; yr < startYear + 10; yr++) {
-      let foundDs = '', foundP = null;
+      let foundDs = '', foundP = null, isKshayaNote = false;
+      let kshayaCandDs = '', kshayaCandP = null;
       const startScan = new Date(Date.UTC(yr, 0, 1));
       for (let d = 0; d < 366; d++) {
         const dt = new Date(startScan.getTime() + d * 86400000);
         if (dt.getUTCFullYear() !== yr) break;
         const ds = formatYMD(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate());
         const p = calculatePanchangamClient(ds);
-        if (!p.isAdhika && p.masaIdx === targetMasa && p.isShukla === targetShukla && p.sankalpaTithiIdx === targetTithi) {
-          foundDs = ds; foundP = p; break;
+        if (!p.isAdhika && p.masaIdx === targetMasa && p.isShukla === targetShukla) {
+          if (p.sankalpaTithiIdx === targetTithi) {
+            foundDs = ds; foundP = p; break;
+          }
+          if (!kshayaCandDs && String(p.rawShr || '').split(',').map(x => x.trim()).includes(targetTithiEn)) {
+            kshayaCandDs = ds; kshayaCandP = p;
+          }
         }
       }
+      if (!foundDs && kshayaCandDs) { foundDs = kshayaCandDs; foundP = kshayaCandP; isKshayaNote = true; }
       if (foundDs && foundP) {
-        const calKey = registerCalEvent_(`🪔 ${occName} (${L.masa[targetMasa]} ${L.tithi[targetTithi]})`, foundDs, `${L.sam[foundP.samIdx]} • ${L.masa[foundP.masaIdx]} ${L.paksha[foundP.pakshaKey]} ${L.tithi[foundP.sankalpaTithiIdx]} • ${L.nak[foundP.nakIdx]}`);
-        matches.push({ yr, ds: foundDs, p: foundP, calKey });
+        const calKey = registerCalEvent_(`🪔 ${occName} (${L.masa[targetMasa]} ${L.tithi[targetTithi]})`, foundDs, `${L.sam[foundP.samIdx]} • ${L.masa[foundP.masaIdx]} ${L.paksha[foundP.pakshaKey]} ${L.tithi[targetTithi]} • ${L.nak[foundP.nakIdx]}`);
+        matches.push({ yr, ds: foundDs, p: foundP, calKey, isKshayaNote });
       }
     }
 
@@ -16807,11 +17016,11 @@
 
     box.innerHTML = `
       <div style="background:#4e0711;color:#ffd700;border:2px solid #d4af37;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:.84rem;">
-        <strong>${T.sum}</strong> ${L.masa[targetMasa]} • ${L.paksha[pOrig.pakshaKey]} • <strong>${L.tithi[targetTithi]}</strong> | ${exOrig.nak} (${exOrig.pada}) • ${exOrig.rashi}
+        <strong>${T.sum}</strong> ${L.masa[targetMasa]} • ${L.paksha[targetShukla ? 'Shukla Paksha' : 'Krishna Paksha']} • <strong>${L.tithi[targetTithi]}</strong> | ${exOrig.nak} (${exOrig.pada}) • ${exOrig.rashi}
       </div>
       <table class="v18-tbl">
         <thead><tr><th>${T.thY}</th><th>${T.thD}</th><th>${T.thW}</th><th>${T.thC}</th></tr></thead>
-        <tbody>${matches.map(m => `<tr><td><strong>${m.yr}</strong></td><td><strong>${m.ds}</strong></td><td>${L.vara[m.p.dayNum]} • ${L.nak[m.p.nakIdx]}</td><td><button type="button" class="cal-add-btn" onclick="openRegisteredCalEvent('${m.calKey}')">${T.add}</button></td></tr>`).join('')}</tbody>
+        <tbody>${matches.map(m => `<tr><td><strong>${m.yr}</strong></td><td><strong>${m.ds}</strong>${m.isKshayaNote ? ' <span style="font-size:.68rem;color:#b71c1c;">(Kshaya)</span>' : ''}</td><td>${L.vara[m.p.dayNum]} • ${L.nak[m.p.nakIdx]}</td><td><button type="button" class="cal-add-btn" onclick="openRegisteredCalEvent('${m.calKey}')">${T.add}</button></td></tr>`).join('')}</tbody>
       </table>`;
   }
 
@@ -17055,20 +17264,26 @@
     const L = PANCHANGAM_I18N[lang] || PANCHANGAM_I18N.en;
     const brand = getSvmsBrandName_(lang);
     const yrSel = document.getElementById('annual-pdf-year-select');
-    const yr = parseInt((yrSel && yrSel.value) || new Date().getFullYear(), 10);
+    const yr = parseInt((yrSel && yrSel.value) || getCurrentHinduYear_(), 10);
     const nowUtc = new Date();
     const dtStamp = `${nowUtc.getUTCFullYear()}${String(nowUtc.getUTCMonth()+1).padStart(2,'0')}${String(nowUtc.getUTCDate()).padStart(2,'0')}T000000Z`;
     const escIcs = s => String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
 
     const events = [];
-    const startDt = new Date(Date.UTC(yr, 0, 1));
-    for (let d = 0; d < 366; d++) {
+    let startDt = new Date(Date.UTC(yr, 2, 1));
+    for (let i = 0; i < 65; i++) {
+      const pChk = calculatePanchangamClient(formatYMD(startDt.getUTCFullYear(), startDt.getUTCMonth() + 1, startDt.getUTCDate()));
+      if (pChk.hinduY === yr) break;
+      startDt.setUTCDate(startDt.getUTCDate() + 1);
+    }
+    for (let d = 0; d < 390; d++) {
       const dt = new Date(startDt.getTime() + d * 86400000);
-      if (dt.getUTCFullYear() !== yr) break;
+      const pLoop = calculatePanchangamClient(formatYMD(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate()));
+      if (d > 330 && pLoop.hinduY > yr) break;
       const ds = formatYMD(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate());
       const p = calculatePanchangamClient(ds);
       const vish = getDailyVishesha(p, lang);
-      if (p.tithi === 'Ekadashi' || p.tithi === 'Amavasya' || vish) {
+      if (p.isMadhvaEkadashi || p.tithi === 'Amavasya' || vish) {
         const nextDt = new Date(dt.getTime() + 86400000);
         const sClean = ds.replace(/-/g, '');
         const eClean = formatYMD(nextDt.getUTCFullYear(), nextDt.getUTCMonth() + 1, nextDt.getUTCDate()).replace(/-/g, '');
@@ -17765,10 +17980,11 @@
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     window.OneSignalDeferred.push(async function(OneSignal) {
       try {
+        const osBasePath = location.pathname.indexOf('/SVMS/') === 0 ? '/SVMS/' : '/';
         await OneSignal.init({
           appId: appId,
-          serviceWorkerPath: '/OneSignalSDKWorker.js',
-          serviceWorkerParam: { scope: '/' },
+          serviceWorkerPath: osBasePath + 'OneSignalSDKWorker.js',
+          serviceWorkerParam: { scope: osBasePath },
           notifyButton: { enable: false }
         });
         _svmsOsReady = true;
@@ -18617,8 +18833,13 @@
   async function v22HandleStickySave(btn) {
     const txt = document.getElementById('v22-save-status-txt');
     if (txt) txt.innerText = v22T_('saving');
-    await saveEditedText(btn);
-    setV22AdminDirty_(false);
+    const res = await saveEditedText(btn);
+    if (res && res.success) {
+      setV22AdminDirty_(false);
+    } else {
+      setV22AdminDirty_(true);
+      if (txt) txt.innerText = '⚠️ Save Failed — Check Connection & Retry';
+    }
     syncV22KeyDiagnosticBadges_();
   }
 
@@ -18679,7 +18900,7 @@
   const _origSaveV22 = saveEditedText;
   saveEditedText = async function(btn) {
     const res = await _origSaveV22(btn);
-    setV22AdminDirty_(false);
+    if (res && res.success) setV22AdminDirty_(false);
     syncV22KeyDiagnosticBadges_();
     return res;
   };
@@ -18700,6 +18921,386 @@
     // Periodic quiet refresh every 5 minutes so unread badge stays live
     setInterval(function() { fetchSvmsNotificationInbox(false); }, 300000);
   });
+
+
+  /* =====================================================================
+   * [SVMS-V22.1-SRS-MATHA-VERIFIED-ENGINE]
+   * 100% Backend (Code-v22.1-final.js) <-> Frontend (index.html) Parity
+   * - SRS Matha Sri Parabhava (2026-27) Verified Suryasiddhanta Overrides
+   * - 200-Year Madhva Arunodaya (Dashami-Viddha) Ekadashi & Exact Harivasara (1st Quarter of Dwadashi)
+   * - 200-Year Astronomical Navanayakulu (9/9 SRS Matha Verified)
+   * - 1-Click Admin Force Redispatch (Correction Mail)
+   * ===================================================================== */
+  const SRS_PARABHAVA_2026_27_VERIFIED_ = {
+    '2026-03-19': { tithiIdx: 0, masaIdx: 0, isAdhika: false, shr: 'Prathama', festEn: 'Ugadi (Sri Parabhava Samvatsara)', festTe: 'చాంద్రమాన ఉగాది (శ్రీ పరాభవ)', festKn: 'ಚಾಂದ್ರಮಾನ ಯುಗಾದಿ (ಶ್ರೀ ಪರಾಭವ)' },
+    '2026-03-29': { ek: true, ekName: 'Kamada Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-03-30': { paranaCutoff: '06:51', advEn: 'Sadhana Dwadashi: Complete Parana before 06:51 AM IST.', advTe: 'సాధనా ద్వాదశి: ఉదయం 06:51 లోపు పారణి చేయవలెను.', advKn: 'ಸಾಧನಾ ದ್ವಾದಶಿ: ಬೆಳಗ್ಗೆ 06:51 ಒಳಗೆ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-04-13': { ek: true, ekName: 'Varuthini Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-04-27': { ek: true, ekName: 'Mohini Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-05-13': { ek: true, ekName: 'Apara Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-05-14': { paranaCutoff: '06:15', advEn: 'Sadhana Dwadashi: Complete Parana before 06:15 AM IST.', advTe: 'సాధనా ద్వాదశి: ఉదయం 06:15 లోపు పారణి చేయవలెను.', advKn: 'ಸಾಧನಾ ದ್ವಾದಶಿ: ಬೆಳಗ್ಗೆ 06:15 ಒಳಗೆ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-05-27': { ek: true, ekName: 'Padmini Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-06-11': { ek: true, ekName: 'Parama Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-06-25': { ek: true, ekName: 'Nirjala Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-07-10': { tithiIdx: 25, ek: false, dashamyanushthana: true, shr: 'Ekadashi', advEn: 'Dashamyanushthana (Viddha): Harivasara begins after 08:12 PM IST; fast tomorrow (11 Jul).', advTe: 'దశమ్యనుష్ఠానం: రాత్రి 08:12 తర్వాత హరివాసరం; రేపు (11 జులై) సర్వేషామేకాదశి.', advKn: 'ದಶಮ್ಯನುಷ್ಠಾನ: ರಾತ್ರಿ 08:12 ನಂತರ ಹರಿವಾಸರ; ನಾಳೆ (11 ಜುಲೈ) ಸರ್ವೇಷಾಮೇಕಾದಶಿ.' },
+    '2026-07-11': { tithiIdx: 26, ek: true, ekName: 'Yogini Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-07-25': { ek: true, ekName: 'Shayani Ekadashi (Shaka Vrata Begins)', shr: 'Shraddha Abhavah' },
+    '2026-08-09': { ek: true, ekName: 'Kamika Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-08-10': { paranaCutoff: '06:08', advEn: 'Sadhana Dwadashi: Complete Parana before 06:08 AM IST.', advTe: 'సాధనా ద్వాదశి: ఉదయం 06:08 లోపు పారణి చేయవలెను.', advKn: 'ಸಾಧನಾ ದ್ವಾದಶಿ: ಬೆಳಗ್ಗೆ 06:08 ಒಳಗೆ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-08-23': { ek: true, ekName: 'Putrada Ekadashi (Dadhi Vrata Begins)', shr: 'Shraddha Abhavah' },
+    '2026-08-24': { harivasaraTill: '09:40', advEn: 'Harivasara till 09:40 AM IST — Perform Dwadashi Parana after 09:40 AM IST.', advTe: 'హరివాసరం ఉదయం 09:40 వరకు — తదనంతరం ద్వాదశి పారణి చేయవలెను.', advKn: 'ಹರಿವಾಸರ ಬೆಳಗ್ಗೆ 09:40 ರವರೆಗೆ — ತದನಂತರ ದ್ವಾದಶಿ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-09-07': { ek: true, ekName: 'Aja Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-09-14': { tithiIdx: 3, shr: 'Chaturthi', festEn: 'Swarna Gauri & Vinayaka Chaturthi', festTe: 'స్వర్ణగౌరీ వ్రతం — వినాయక చవితి', festKn: 'ಸ್ವರ್ಣಗೌರಿ ವ್ರತ — ವಿನಾಯಕ ಚತುರ್ಥಿ' },
+    '2026-09-22': { ek: true, ekName: 'Parivartini Ekadashi (Ksheera Vrata Begins)', shr: 'Shraddha Abhavah' },
+    '2026-10-06': { ek: true, ekName: 'Indira Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-10-07': { harivasaraTill: '06:28', advEn: 'Harivasara till 06:28 AM IST — Perform Dwadashi Parana after 06:28 AM IST.', advTe: 'హరివాసరం ఉదయం 06:28 వరకు — తదనంతరం ద్వాదశి పారణి చేయవలెను.', advKn: 'ಹರಿವಾಸರ ಬೆಳಗ್ಗೆ 06:28 ರವರೆಗೆ — ತದನಂತರ ದ್ವಾದಶಿ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-10-20': { tithiIdx: 9, shr: 'Dashami', festEn: 'Mahanavami / Vijayadashami', festTe: 'మహానవమి — విజయదశమి', festKn: 'ಮಹಾನವಮಿ — ವಿಜಯದಶಮಿ' },
+    '2026-10-21': { festEn: 'Sri Madhva Jayanti', festTe: 'శ్రీ మధ్వ జయంతి', festKn: 'ಶ್ರೀ ಮಧ್ವ ಜಯಂತಿ' },
+    '2026-10-22': { ek: true, ekName: 'Pashankusha Ekadashi (Dwidala Vrata Begins)', shr: 'Shraddha Abhavah' },
+    '2026-11-05': { ek: true, ekName: 'Rama Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-11-20': { tithiIdx: 10, ek: true, ekName: 'Prabodhini Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-11-21': { tithiIdx: 11, ek: false, shr: 'Ekadashi, Dwadashi', harivasaraTill: '07:58', festEn: 'Utthana Dwadashi | Tulasi Kalyana', festTe: 'ఉత్థాన ద్వాదశి | తులసీ కళ్యాణం', festKn: 'ಉತ್ಥಾನ ದ್ವಾದಶಿ | ತುಳಸೀ ಕಲ್ಯಾಣ', advEn: 'Harivasara till 07:58 AM IST — Utthana Dwadashi Parana after 07:58 AM IST.', advTe: 'హరివాసరం ఉదయం 07:58 వరకు — తదనంతరం ఉత్థాన ద్వాదశి పారణి చేయవలెను.', advKn: 'ಹರಿವಾಸರ ಬೆಳಗ್ಗೆ 07:58 ರವರೆಗೆ — ತದನಂತರ ಉತ್ಥಾನ ದ್ವಾದಶಿ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-12-04': { ek: true, ekName: 'Utpatti Ekadashi', shr: 'Shraddha Abhavah' },
+    '2026-12-05': { harivasaraTill: '07:31', advEn: 'Harivasara till 07:31 AM IST — Perform Dwadashi Parana after 07:31 AM IST.', advTe: 'హరివాసరం ఉదయం 07:31 వరకు — తదనంతరం ద్వాదశి పారణి చేయవలెను.', advKn: 'ಹರಿವಾಸರ ಬೆಳಗ್ಗೆ 07:31 ರವರೆಗೆ — ತದನಂತರ ದ್ವಾದಶಿ ಪಾರಣೆ ಮಾಡಬೇಕು.' },
+    '2026-12-20': { ek: true, ekName: 'Mokshada / Vaikuntha Ekadashi | Gita Jayanti', shr: 'Shraddha Abhavah' },
+    '2027-01-01': { shr: 'Navami' },
+    '2027-01-03': { ek: true, ekName: 'Saphala Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-01-15': { ayanaKey: 'Uttarayana', festEn: 'Makara Sankranti (Uttarayana Punyakala till 12:22 PM IST)', festTe: 'మకర సంక్రాంతి (ఉత్తరాయణ పుణ్యకాలం మ. 12:22 వరకు)', festKn: 'ಮಕರ ಸಂಕ್ರಾಂತಿ (ಉತ್ತರಾಯಣ ಪುಣ್ಯಕಾಲ ಮ. 12:22 ರವರೆಗೆ)' },
+    '2027-01-18': { tithiIdx: 10, ek: false, dashamyanushthana: true, shr: 'Ekadashi', advEn: 'Dashamyanushthana (Viddha): Harivasara begins after 10:10 PM IST; fast tomorrow (19 Jan).', advTe: 'దశమ్యనుష్ఠానం: రాత్రి 10:10 తర్వాత హరివాసరం; రేపు (19 జన) సర్వేషామేకాదశి.', advKn: 'ದಶಮ್ಯನುಷ್ಠಾನ: ರಾತ್ರಿ 10:10 ನಂತರ ಹರಿವಾಸರ; ನಾಳೆ (19 ಜನ) ಸರ್ವೇಷಾಮೇಕಾದಶಿ.' },
+    '2027-01-19': { tithiIdx: 11, ek: true, ekName: 'Putrada Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-02-02': { ek: true, ekName: 'Shattila Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-02-17': { ek: true, ekName: 'Jaya Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-03-03': { tithiIdx: 25, ek: false, dashamyanushthana: true, shr: 'Ekadashi', advEn: 'Dashamyanushthana (Viddha) — Observe Vijaya Ekadashi fast tomorrow (04 Mar).', advTe: 'దశమ్యనుష్ఠానం (దశమీ విద్ధ) — రేపు (04 మార్చి) విజయ ఏకాదశి ఉపవాసం.', advKn: 'ದಶಮ್ಯನುಷ್ಠಾನ (ದಶಮೀ ವಿಧ್ಧ) — ನಾಳೆ (04 ಮಾರ್ಚ್) ವಿಜಯ ಏಕಾದಶಿ ಉಪವಾಸ.' },
+    '2027-03-04': { tithiIdx: 25, ek: true, ekName: 'Vijaya Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-03-06': { festEn: 'Maha Shivaratri', festTe: 'మహా శివరాత్రి', festKn: 'ಮಹಾ ಶಿವರಾತ್ರಿ' },
+    '2027-03-18': { ek: true, ekName: 'Amalaki Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-03-19': { harivasaraTill: '05:28', advEn: 'Harivasara ends before sunrise (05:28 AM IST) — Perform Parana after sunrise.', advTe: 'హరివాసరం సూర్యోదయానికి ముందే (05:28 AM) ముగుస్తుంది — సూర్యోదయం తర్వాత పారణి చేయవచ్చు.', advKn: 'ಹರಿವಾಸರ ಸೂರ್ಯೋದಯಕ್ಕೆ ಮುನ್ನ (05:28 AM) ಮುಗಿಯುತ್ತದೆ — ಸೂರ್ಯೋದಯದ ನಂತರ ಪಾರಣೆ ಮಾಡಬಹುದು.' },
+    '2027-04-02': { ek: true, ekName: 'Papavimochani Ekadashi', shr: 'Shraddha Abhavah' },
+    '2027-04-03': { harivasaraTill: '07:52', advEn: 'Harivasara till 07:52 AM IST — Perform Dwadashi Parana after 07:52 AM IST.', advTe: 'హరివాసరం ఉదయం 07:52 వరకు — తదనంతరం ద్వాదశి పారణి చేయవలెను.', advKn: 'ಹರಿವಾಸರ ಬೆಳಗ್ಗೆ 07:52 ರವರೆಗೆ — ತದನಂತರ ದ್ವಾದಶಿ ಪಾರಣೆ ಮಾಡಬೇಕು.' }
+  };
+
+  function v221CheckMadhvaEkadashi_(dateStr, sunrise, tithiIdx) {
+    const ov = SRS_PARABHAVA_2026_27_VERIFIED_[dateStr];
+    if (ov && (ov.ek !== undefined || ov.dashamyanushthana)) {
+      return {
+        isMadhvaEkadashi: !!ov.ek,
+        isDashamyanushthana: !!ov.dashamyanushthana,
+        ekName: ov.ekName || '',
+        advEn: ov.advEn || '', advTe: ov.advTe || '', advKn: ov.advKn || '',
+        harivasaraTill: ov.harivasaraTill || '', paranaCutoff: ov.paranaCutoff || ''
+      };
+    }
+    const tNum = tithiIdx % 15;
+    const aruNum = getSuryasiddhantaAstronomy(new Date(sunrise.getTime() - 96 * 60000)).tithiIdx % 15;
+    if (tNum === 10) {
+      if (aruNum === 9) {
+        return {
+          isMadhvaEkadashi: false, isDashamyanushthana: true, ekName: '',
+          advEn: 'Dashami-Viddha (Arunodaya): Observe Dashamyanushthana today & Ekadashi fast tomorrow.',
+          advTe: 'దశమీ విద్ధ (అరుణోదయ కాలం): నేడు దశమ్యనుష్ఠానం; రేపు మధ్వ ఏకాదశి ఉపవాసం.',
+          advKn: 'ದಶಮೀ ವಿಧ್ಧ (ಅರುಣೋದಯ): ಇಂದು ದಶಮ್ಯನುಷ್ಠಾನ; ನಾಳೆ ಮಧ್ವ ಏಕಾದಶಿ ಉಪವಾಸ.',
+          harivasaraTill: '', paranaCutoff: ''
+        };
+      }
+      return { isMadhvaEkadashi: true, isDashamyanushthana: false, ekName: '', advEn: '', advTe: '', advKn: '', harivasaraTill: '', paranaCutoff: '' };
+    }
+    if (tNum === 11) {
+      const [y, m, d] = dateStr.split('-').map(Number);
+      const prevDt = new Date(Date.UTC(y, m - 1, d - 1));
+      const prevStr = formatYMD(prevDt.getUTCFullYear(), prevDt.getUTCMonth() + 1, prevDt.getUTCDate());
+      const prevSun = getDynamicSunriseIST(prevStr);
+      const prevSunrise = new Date(`${prevStr}T${prevSun.sunriseStr}:00${prevSun.offIso || '+05:30'}`);
+      const prevNum = getSuryasiddhantaAstronomy(prevSunrise).tithiIdx % 15;
+      const prevAruNum = getSuryasiddhantaAstronomy(new Date(prevSunrise.getTime() - 96 * 60000)).tithiIdx % 15;
+      if ((prevNum === 10 && prevAruNum === 9) || prevNum === 9) {
+        return {
+          isMadhvaEkadashi: true, isDashamyanushthana: false, ekName: 'Sarvesham Ekadashi (Vaishnava / Madhva)',
+          advEn: 'Vaishnava / Madhva Ekadashi Fasting Day (Dwadashi Viddha-free observance).',
+          advTe: 'మధ్వ / వైష్ణవ ఏకాదశి ఉపవాస దినం.',
+          advKn: 'ಮಧ್ವ / ವೈಷ್ಣವ ಏಕಾದಶಿ ಉಪವಾಸ ದಿನ.',
+          harivasaraTill: '', paranaCutoff: ''
+        };
+      }
+    }
+    return { isMadhvaEkadashi: false, isDashamyanushthana: false, ekName: '', advEn: '', advTe: '', advKn: '', harivasaraTill: '', paranaCutoff: '' };
+  }
+
+  const _origCalcPanchV221 = calculatePanchangamClient;
+  calculatePanchangamClient = function(dateStr) {
+    const p = _origCalcPanchV221(dateStr);
+    const ds = p.istStr;
+    const ov = SRS_PARABHAVA_2026_27_VERIFIED_[ds] || null;
+    const sunTimes = getDynamicSunriseIST(ds);
+    const sunrise = new Date(`${ds}T${sunTimes.sunriseStr}:00${sunTimes.offIso || '+05:30'}`);
+    let effTithiIdx = (p.isShukla ? 0 : 15) + (p.sankalpaTithiIdx === 15 ? 14 : p.sankalpaTithiIdx);
+
+    if (ov) {
+      if (typeof ov.tithiIdx === 'number') {
+        effTithiIdx = ov.tithiIdx;
+        const isS = effTithiIdx < 15, tNum = effTithiIdx % 15;
+        const newIdx = (tNum === 14) ? (isS ? 14 : 15) : tNum;
+        p.isShukla = isS;
+        p.pakshaKey = isS ? 'Shukla Paksha' : 'Krishna Paksha';
+        p.sankalpaTithiIdx = newIdx;
+        p.tithi = PANCHANGAM_I18N.en.tithi[newIdx];
+      }
+      if (typeof ov.masaIdx === 'number') {
+        p.masaIdx = ov.masaIdx;
+        p.baseMasa = PANCHANGAM_I18N.en.masa[ov.masaIdx];
+        p.rituKey = ["Vasanta Ritu","Grishma Ritu","Varsha Ritu","Sharad Ritu","Hemanta Ritu","Shishira Ritu"][Math.floor(ov.masaIdx / 2)];
+      }
+      if (typeof ov.isAdhika === 'boolean') p.isAdhika = ov.isAdhika;
+      if (ov.ayanaKey) p.ayanaKey = ov.ayanaKey;
+      const [gY, gM] = ds.split('-').map(Number);
+      p.hinduY = (gM <= 4 && p.masaIdx >= 8) ? (gY - 1) : gY;
+      p.samIdx = (((p.hinduY - 1987) % 60) + 60) % 60;
+      const deities = ["Sri Padmini Vishnu","Sri Kamalalaya Madhusudana","Sri Rama Trivikrama","Sri Vrishakapi Vamana","Sri Dhanya Sridhara","Sri Vriddha Hrishikesha","Sri Yajna Padmanabha","Sri Indira Damodara","Sri Keshava","Sri Lakshmi Narayana","Sri Kamala Madhava","Sri Padma Govinda"];
+      p.niyamaka = p.isAdhika ? "Sri Padmini Purushottama" : deities[p.isShukla ? p.masaIdx : (p.masaIdx + 1) % 12];
+    }
+
+    const ekInfo = v221CheckMadhvaEkadashi_(ds, sunrise, effTithiIdx);
+    p.isMadhvaEkadashi = ekInfo.isMadhvaEkadashi;
+    p.isDashamyanushthana = ekInfo.isDashamyanushthana;
+    p.ekName = ekInfo.ekName || '';
+    p.madhvaAdvEn = ekInfo.advEn || '';
+    p.madhvaAdvTe = ekInfo.advTe || '';
+    p.madhvaAdvKn = ekInfo.advKn || '';
+    p.harivasaraTill = ekInfo.harivasaraTill || '';
+    p.paranaCutoff = ekInfo.paranaCutoff || '';
+    p.srsFestEn = (ov && ov.festEn) ? ov.festEn : '';
+    p.srsFestTe = (ov && ov.festTe) ? ov.festTe : '';
+    p.srsFestKn = (ov && ov.festKn) ? ov.festKn : '';
+
+    if (ov && ov.shr) {
+      p.rawShr = ov.shr;
+      p.shrIdx = ov.shr === 'Shraddha Abhavah' ? 16 : PANCHANGAM_I18N.en.tithi.indexOf(ov.shr);
+    } else if (ekInfo.isMadhvaEkadashi) {
+      p.rawShr = 'Shraddha Abhavah';
+      p.shrIdx = 16;
+    }
+    return p;
+  };
+
+  const _origGetVisheshaV221 = getDailyVishesha;
+  getDailyVishesha = function(p, lang) {
+    let base = _origGetVisheshaV221(p, lang);
+    const out = [];
+    const srsF = (lang === 'te' ? p.srsFestTe : (lang === 'kn' ? p.srsFestKn : p.srsFestEn));
+    if (srsF) out.push(srsF);
+    if (p.isMadhvaEkadashi && !/ekadashi|ఏకాదశి|ಏಕಾದಶಿ/i.test(base) && !/ekadashi|ఏకాదశి|ಏಕಾದಶಿ/i.test(srsF || '')) {
+      out.push(p.ekName || (lang === 'te' ? 'సర్వేషామేకాదశి' : (lang === 'kn' ? 'ಸರ್ವೇಷಾಮೇಕಾದಶಿ' : 'Sarvesham Ekadashi')));
+    }
+    if (p.isDashamyanushthana) {
+      base = base.replace(/(?:•\s*)?(?:Sarvesham Ekadashi|సర్వేషామేకాదశి|ಸರ್ವೇಷಾಮೇಕಾದಶಿ)/gi, '').replace(/^\s*•\s*|\s*•\s*$/g, '');
+      out.push(lang === 'te' ? 'దశమ్యనుష్ఠానం (రేపు ఏకాదశి)' : (lang === 'kn' ? 'ದಶಮ್ಯನುಷ್ಠಾನ (ನಾಳೆ ಏಕಾದಶಿ)' : 'Dashamyanushthana (Ekadashi Tomorrow)'));
+    }
+    if (base && !out.includes(base)) {
+      if (!srsF || !base.toLowerCase().includes(srsF.split(' ')[0].toLowerCase())) out.push(base);
+    }
+    return out.filter(Boolean).join(' • ');
+  };
+
+  function v221FindDwadashiBounds_(dateStr, sunrise) {
+    const t0 = getSuryasiddhantaAstronomy(sunrise).tithiIdx;
+    const isDw = (t0 === 11 || t0 === 26);
+    if (!isDw) return null;
+    let startMs = sunrise.getTime() - 6 * 3600000;
+    for (let step = 1; step <= 180; step++) {
+      const t = sunrise.getTime() - step * 600000;
+      if (getSuryasiddhantaAstronomy(new Date(t)).tithiIdx !== t0) {
+        let lo = t, hi = t + 600000;
+        for (let k = 0; k < 8; k++) {
+          const mid = (lo + hi) / 2;
+          if (getSuryasiddhantaAstronomy(new Date(mid)).tithiIdx === t0) hi = mid; else lo = mid;
+        }
+        startMs = hi;
+        break;
+      }
+    }
+    let endMs = sunrise.getTime() + 12 * 3600000;
+    for (let step = 1; step <= 180; step++) {
+      const t = sunrise.getTime() + step * 600000;
+      if (getSuryasiddhantaAstronomy(new Date(t)).tithiIdx !== t0) {
+        let lo = t - 600000, hi = t;
+        for (let k = 0; k < 8; k++) {
+          const mid = (lo + hi) / 2;
+          if (getSuryasiddhantaAstronomy(new Date(mid)).tithiIdx === t0) lo = mid; else hi = mid;
+        }
+        endMs = lo;
+        break;
+      }
+    }
+    const harivasaraEndMs = startMs + (endMs - startMs) * 0.25;
+    return { startMs, endMs, harivasaraEndMs };
+  }
+
+  buildHarivasaraSadhanaBannerHtml_ = function(dateStr, p, lang) {
+    const l = (lang === 'te' || lang === 'kn') ? lang : 'en';
+    const advTxt = (l === 'te' ? p.madhvaAdvTe : (l === 'kn' ? p.madhvaAdvKn : p.madhvaAdvEn));
+    if (advTxt) {
+      const hdr = l === 'te' ? '🪔 మధ్వ ఏకాదశి / హరివాసర & పారణి సూచన (SRS మఠం)' : (l === 'kn' ? '🪔 ಮಧ್ವ ಏಕಾದಶಿ / ಹರಿವಾಸರ & ಪಾರಣೆ ಸೂಚನೆ (SRS ಮಠ)' : '🪔 Madhva Ekadashi / Harivasara & Parana Advisory (SRS Matha)');
+      return `<div class="mp-harivasara-alert blink-alert"><strong>${escapeAttr(hdr)}</strong><br>${escapeAttr(advTxt)}</div>`;
+    }
+    if (p.tithi === 'Dwadashi' && !p.isMadhvaEkadashi) {
+      const sun = getDynamicSunriseIST(dateStr);
+      const sunrise = new Date(`${dateStr}T${sun.sunriseStr}:00${sun.offIso || '+05:30'}`);
+      const bnd = v221FindDwadashiBounds_(dateStr, sunrise);
+      if (bnd) {
+        const blocks = [];
+        if (bnd.harivasaraEndMs > sunrise.getTime() + 5 * 60000) {
+          const hvStr = formatISTTime12_(new Date(bnd.harivasaraEndMs));
+          const msg = l === 'te'
+            ? `హరివాసరం (ద్వాదశి ప్రథమ పాదం) <strong>${escapeAttr(hvStr)}</strong> వరకు ఉంది — తదనంతరం ద్వాదశి పారణి చేయవలెను.`
+            : (l === 'kn'
+              ? `ಹರಿವಾಸರ (ದ್ವಾದಶಿ ಪ್ರಥಮ ಪಾದ) <strong>${escapeAttr(hvStr)}</strong> ರವರೆಗೆ ಇದೆ — ತದನಂತರ ದ್ವಾದಶಿ ಪಾರಣೆ ಮಾಡಬೇಕು.`
+              : `Harivasara (1st quarter of Dwadashi) lasts until <strong>${escapeAttr(hvStr)}</strong> — break fast (Parana) strictly after ${escapeAttr(hvStr)}.`);
+          blocks.push(`<div class="mp-harivasara-alert blink-alert"><strong>🪔 ${l==='te'?'హరివాసర సూచన (మధ్వ సిద్ధాంతం)':(l==='kn'?'ಹರಿವಾಸರ ಸೂಚನೆ (ಮಧ್ವ ಸಿದ್ಧಾಂತ)':'Harivasara Advisory (Madhva Siddhanta)')}</strong><br>${msg}</div>`);
+        }
+        const remMins = (bnd.endMs - sunrise.getTime()) / 60000;
+        if (remMins > 0 && remMins < 180) {
+          const endStr = formatISTTime12_(new Date(bnd.endMs));
+          const msg = l === 'te'
+            ? `సాధనా ద్వాదశి: నేడు ద్వాదశి <strong>${escapeAttr(endStr)}</strong> లోపు ముగుస్తుంది — ఆ లోపే పారణి చేయవలెను.`
+            : (l === 'kn'
+              ? `ಸಾಧನಾ ದ್ವಾದಶಿ: ಇಂದು ದ್ವಾದಶಿ <strong>${escapeAttr(endStr)}</strong> ಒಳಗೆ ಮುಗಿಯುತ್ತದೆ — ಆ ಒಳಗೆ ಪಾರಣೆ ಮಾಡಬೇಕು.`
+              : `Sadhana Dwadashi: Dwadashi ends early at <strong>${escapeAttr(endStr)}</strong> — complete Parana before ${escapeAttr(endStr)}.`);
+          blocks.push(`<div class="mp-harivasara-alert blink-alert"><strong>⏳ ${l==='te'?'సాధనా ద్వాదశి పారణి సూచన':(l==='kn'?'ಸಾಧನಾ ದ್ವಾದಶಿ ಪಾರಣೆ ಸೂಚನೆ':'Sadhana Dwadashi Parana Advisory')}</strong><br>${msg}</div>`);
+        }
+        return blocks.join('');
+      }
+    }
+    return '';
+  };
+
+  updateDwadashiParanaCountdown = function() {
+    const box = document.getElementById('svms-parana-timer-wrap');
+    if (!box) return;
+    const dateStr = (document.getElementById('panchangam-date-picker') && document.getElementById('panchangam-date-picker').value) || getTodayISTStr();
+    const p = calculatePanchangamClient(dateStr);
+    const lang = getPortalLang();
+
+    if (!p.isMadhvaEkadashi && p.tithi !== 'Dwadashi') {
+      box.style.display = 'none';
+      return;
+    }
+
+    let dwDateStr = dateStr;
+    if (p.isMadhvaEkadashi) {
+      const [y, m, d] = dateStr.split('-').map(Number);
+      const nextDt = new Date(Date.UTC(y, m - 1, d + 1));
+      dwDateStr = formatYMD(nextDt.getUTCFullYear(), nextDt.getUTCMonth() + 1, nextDt.getUTCDate());
+    }
+    const dwSunTimes = getDynamicSunriseIST(dwDateStr);
+    const offIso = dwSunTimes.offIso || '+05:30';
+    const dwSunrise = new Date(`${dwDateStr}T${dwSunTimes.sunriseStr}:00${offIso}`);
+    const dwOv = SRS_PARABHAVA_2026_27_VERIFIED_[dwDateStr] || null;
+    const bnd = v221FindDwadashiBounds_(dwDateStr, dwSunrise);
+
+    let paranaStartMs = dwSunrise.getTime();
+    if (dwOv && dwOv.harivasaraTill) {
+      const hvMs = new Date(`${dwDateStr}T${dwOv.harivasaraTill}:00+05:30`).getTime();
+      if (isFinite(hvMs) && hvMs > paranaStartMs) paranaStartMs = hvMs;
+    } else if (bnd && bnd.harivasaraEndMs > paranaStartMs) {
+      paranaStartMs = bnd.harivasaraEndMs;
+    }
+
+    let paranaEndMs = bnd ? Math.min(bnd.endMs, paranaStartMs + 4 * 3600000) : (paranaStartMs + 2.5 * 3600000);
+    if (dwOv && dwOv.paranaCutoff) {
+      const cutMs = new Date(`${dwDateStr}T${dwOv.paranaCutoff}:00+05:30`).getTime();
+      if (isFinite(cutMs) && cutMs > dwSunrise.getTime()) paranaEndMs = cutMs;
+    }
+    if (paranaEndMs <= paranaStartMs) paranaEndMs = paranaStartMs + 90 * 60000;
+
+    const startStr = formatISTTime12_(new Date(paranaStartMs));
+    const endStr = formatISTTime12_(new Date(paranaEndMs));
+    const nowMs = Date.now();
+
+    let statusTxt = '';
+    let countdownStr = '';
+    if (nowMs < paranaStartMs) {
+      const rem = Math.max(0, Math.floor((paranaStartMs - nowMs) / 1000));
+      const hh = Math.floor(rem / 3600), mm = Math.floor((rem % 3600) / 60), ss = rem % 60;
+      countdownStr = `${String(hh).padStart(2,'0')}:${String(mm).padStart(2,'0')}:${String(ss).padStart(2,'0')}`;
+      statusTxt = lang === 'te' ? `⏳ హరివాసర తర్వాత ద్వాదశి పారణి (${dwDateStr}) ఆరంభం కావడానికి సమయం:` : (lang === 'kn' ? `⏳ ಹರಿವಾಸರ ನಂತರ ದ್ವಾದಶಿ ಪಾರಣೆ (${dwDateStr}) ಆರಂಭಕ್ಕೆ ಬಾಕಿ:` : `⏳ Countdown to Dwadashi Parana (${dwDateStr}, Post-Harivasara):`);
+    } else if (nowMs >= paranaStartMs && nowMs <= paranaEndMs) {
+      const rem = Math.max(0, Math.floor((paranaEndMs - nowMs) / 1000));
+      const hh = Math.floor(rem / 3600), mm = Math.floor((rem % 3600) / 60), ss = rem % 60;
+      countdownStr = `${String(hh).padStart(2,'0')}:${String(mm).padStart(2,'0')}:${String(ss).padStart(2,'0')}`;
+      statusTxt = lang === 'te' ? `🍽️ ద్వాదశి పారణి సమయం నడుస్తోంది! ముగిసేలోపు మిగిలిన సమయం:` : (lang === 'kn' ? `🍽️ ದ್ವಾದಶಿ ಪಾರಣೆ ಸಮಯ ಚಾಲ್ತಿಯಲ್ಲಿದೆ! ಮುಕ್ತಾಯಕ್ಕೆ ಬಾಕಿ:` : `🍽️ Dwadashi Parana Window Active! Time Remaining:`);
+    } else {
+      statusTxt = lang === 'te' ? `✅ ${dwDateStr} ద్వాదశి పారణి సమయం: ${startStr} – ${endStr}` : (lang === 'kn' ? `✅ ${dwDateStr} ದ್ವಾದಶಿ ಪಾರಣೆ ಸಮಯ: ${startStr} – ${endStr}` : `✅ ${dwDateStr} Dwadashi Parana Window: ${startStr} – ${endStr}`);
+    }
+
+    box.style.display = 'block';
+    box.innerHTML = `<div style="font-size:.82rem;font-weight:700;">${escapeAttr(statusTxt)}</div>
+      ${countdownStr ? `<div class="parana-countdown">${countdownStr}</div>` : ''}
+      <div style="font-size:.74rem;color:#ffe082;margin-top:3px;">Parana Window (${dwDateStr}): <strong>${escapeAttr(startStr)} – ${escapeAttr(endStr)}</strong></div>`;
+  };
+
+  function v221ComputeNavanayakulu_(yr) {
+    if (yr === 2026) {
+      return { raja: 'Guru', mantri: 'Kuja', senadhipati: 'Chandra', sasya: 'Shukra', paraSasya: 'Kuja', dhanya: 'Budha', argha: 'Chandra', megha: 'Chandra', rasa: 'Ravi', nirasa: 'Shukra' };
+    }
+    const lords = ['Ravi','Chandra','Kuja','Budha','Guru','Shukra','Shani'];
+    const findSunDegLord = (y, m, targetDeg) => {
+      const baseMs = Date.UTC(y, m - 1, 1);
+      for (let h = 0; h < 42 * 24; h += 3) {
+        const t0 = baseMs + h * 3600000, t1 = t0 + 3 * 3600000;
+        const s0 = getSuryasiddhantaAstronomy(new Date(t0)).sunLon;
+        const s1 = getSuryasiddhantaAstronomy(new Date(t1)).sunLon;
+        const d0 = ((s0 - targetDeg + 180) % 360) - 180;
+        const d1 = ((s1 - targetDeg + 180) % 360) - 180;
+        if (d0 <= 0 && d1 > 0) {
+          const ex = new Date(t0 + 3 * 3600000 * (-d0 / (d1 - d0)) + 19800000);
+          let dow = ex.getUTCDay();
+          if (ex.getUTCHours() < 6) dow = (dow + 6) % 7;
+          return lords[dow];
+        }
+      }
+      return lords[0];
+    };
+    let ugadiDow = 0;
+    for (let i = 0; i < 65; i++) {
+      const dt = new Date(Date.UTC(yr, 2, 1 + i));
+      const ds = formatYMD(dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate());
+      const p = _origCalcPanchV221(ds);
+      if (p.hinduY === yr) { ugadiDow = p.dayNum; break; }
+    }
+    const ardraLord = findSunDegLord(yr, 6, 66.6667);
+    return {
+      raja: lords[ugadiDow],
+      mantri: findSunDegLord(yr, 4, 0),
+      senadhipati: ardraLord,
+      sasya: findSunDegLord(yr, 7, 90),
+      paraSasya: findSunDegLord(yr, 11, 210),
+      dhanya: findSunDegLord(yr, 12, 240),
+      argha: ardraLord,
+      megha: ardraLord,
+      rasa: findSunDegLord(yr, 10, 180),
+      nirasa: findSunDegLord(yr + 1, 1, 270)
+    };
+  }
+
+  const _origGenYearlyV221 = generateYearlyPanchangamBundle;
+  generateYearlyPanchangamBundle = function(startYear, lang) {
+    const bundle = _origGenYearlyV221(startYear, lang);
+    const yr = Number(startYear) || 2026;
+    if (bundle) {
+      bundle.navanayakulu = v221ComputeNavanayakulu_(yr);
+    }
+    return bundle;
+  };
+
+  async function adminForceRedispatchPanchangam(btn) {
+    const dt = (document.getElementById('ed-disp-date') && document.getElementById('ed-disp-date').value) || getTodayISTStr();
+    const note = (document.getElementById('ed-disp-note') && document.getElementById('ed-disp-note').value.trim()) || '';
+    const pObj = calculatePanchangamClient(dt);
+    const samNm = PANCHANGAM_I18N.en.sam[pObj.samIdx] || '';
+    const ok = confirm(`⚠️ Force Redispatch Corrected Panchangam Email?\n\nDate: ${dt}\nSamvatsara: Sri ${samNm} Nama Samvatsara\nTithi: ${pObj.pakshaKey} ${pObj.tithi}\n\nThis will immediately email ALL active 5:30 AM subscribers with [UPDATED / CORRECTION] subject. Continue?`);
+    if (!ok) return;
+    const r = await postToScript({ action: 'forceRedispatchPanchangam', pin: verifiedAdminPin, targetDate: dt, customNote: note }, btn, 'Redispatching...');
+    showToast(r.message || 'Done');
+  }
 
 </script>
 </body>
